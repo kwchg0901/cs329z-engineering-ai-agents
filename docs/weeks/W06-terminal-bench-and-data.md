@@ -1,0 +1,69 @@
+# W06 第6周 · Terminal-Bench 客座与 Agent 数据
+
+> Stanford CS329Z: Engineering AI Agents（Fall 2026）
+
+> 覆盖日期：Mon Oct 26 – Wed Oct 28｜资料取自课程官网 https://cs329z.stanford.edu/
+
+英文标题、讲义与阅读条目保留官网原文，中文为导读说明。
+
+## 本周概览
+
+| 日期 | 讲次 | 讲义 | 视频 |
+| --- | --- | --- | --- |
+| Mon Oct 26 | 第1讲 客座讲座：Terminal-Bench | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) | [视频](https://youtu.be/7GW-9ug2nvw) |
+| Wed Oct 28 | 第2讲 Agent 需要什么样的数据 | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | [视频](https://youtu.be/HbgZFwWj4vY) |
+
+## 第1讲｜客座讲座：Terminal-Bench（Mon Oct 26）
+
+**English title**：📺 Guest Lecture: Terminal-Bench
+
+**导读**：Terminal-Bench 两位联合创作者 Ryan Marten 与 Alex Shaw（Laude Institute）讲解：如何在终端环境里对 agent 完成真实任务的能力做基准测试。
+
+**官网摘要（原文）**：Ryan Marten and Alex Shaw (Laude Institute), co-creators of Terminal-Bench, on benchmarking how well AI agents accomplish real-world tasks in a terminal environment.
+
+
+**课程材料**
+
+- Ryan Marten：https://ryanmarten.com
+- Alex Shaw：https://www.alexgshaw.com
+- Slides：https://web.stanford.edu/class/cs329z/slides/lecture10.pdf
+- Video：https://youtu.be/7GW-9ug2nvw
+
+**必读 Readings**
+
+1. [Terminal-Bench project site (leaderboard, tasks, and harness).](https://www.tbench.ai/)
+2. [Merrill et al. "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces." ICLR (2026).](https://arxiv.org/abs/2601.11868)
+
+## 第2讲｜Agent 需要什么样的数据（Wed Oct 28）
+
+**English title**：What Data Do Agents Need?
+
+**Theme**：Data for Agentic Systems
+
+**导读**：Agent 需要的数据：轨迹（traces）、示范与反馈；面向优化与面向评测的数据之别；数据飞轮、合成数据生成，以及从人机交互中采集数据。
+
+**官网摘要（原文）**：Traces, demonstrations, and feedback, data for optimization vs. evaluation, data flywheels, synthetic data generation, and collecting data from human-agent interaction.
+
+
+**课程材料**
+
+- Slides：https://web.stanford.edu/class/cs329z/slides/lecture11.pdf
+- Video：https://youtu.be/HbgZFwWj4vY
+
+**必读 Readings**
+
+1. [Shankar. "Data Flywheels for LLM Applications." (2024).](https://www.sh-reya.com/blog/ai-engineering-flywheel/)
+
+**补充阅读 Additional readings**
+
+1. [Tan et al. "Large Language Models for Data Annotation and Synthesis: A Survey." EMNLP (2024).](https://aclanthology.org/2024.emnlp-main.54/)
+
+## 本周节点
+
+| 事项 | 日期 | 时间（太平洋时间） |
+| --- | --- | --- |
+| HW1 Due | Fri Oct 30 | 11:59 p.m. |
+| [HW2 Released](https://github.com/cs329z/assignment2-harness) | Sun Nov 1 | — |
+
+---
+资料索引：官网 https://cs329z.stanford.edu/ ｜ 课程日历见官网 Logistics 与 Google Calendar。

@@ -1,0 +1,119 @@
+# CS329 白皮书
+
+> 课程：**CS 329Z: Engineering AI Agents**｜Stanford University, Fall 2026
+
+> 官网：https://cs329z.stanford.edu/ ｜ 授课时间：每周一、周三 13:30–14:50（太平洋时间），Skilling Auditorium
+
+> 代码仓库：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents)
+
+## 一、课程定位
+
+CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大模型，转向由 LLM、检索器、工具与优化器共同组成的**复合 AI 系统**。课程覆盖从简单 LLM 流水线，到复合系统，再到自主 agent 的完整谱系。
+
+学生要掌握的不只是“调模型”，而是选问题、拆问题、选组件、收集与整理数据、搭评测，并在真实工程约束下权衡设计取舍。课程路径是先用 **from scratch** 的方式亲手实现核心组件（RAG、工具调用、agent loop），再学习 DSPy 这类框架如何把这些模式抽象掉；全过程由两次应用型作业和一个贯穿全季的项目支撑。
+
+官方原文（Welcome）：
+
+> The shift from monolithic language models to **compound AI systems** — systems with multiple interacting components including LLMs, retrievers, tools, and optimizers — represents a fundamental change in how AI applications are built for people. This course teaches students how to engineer agentic systems: the full spectrum from simple LLM pipelines to compound AI systems to autonomous agents. Students will learn to pick what types of problems to focus on, decompose problems, select appropriate components, collect and curate data, build evaluations, and reason about the design tradeoffs that arise when building these systems in practice.
+
+> Students first build core components (RAG, tool use, agent loops) from scratch, then learn how frameworks like DSPy abstract these patterns. Through two fully applied homework assignments and a quarter-long project, students gain hands-on experience building, optimizing, and evaluating agentic systems.
+
+## 二、授课团队
+
+| 角色 | 姓名 |
+| --- | --- |
+| Instructor | Diyi Yang, Michael Ryan, John Yang |
+| TA | Owen Queen, Anusheh Chaudry, Shreyas Sharma, Houjun Liu |
+
+课程作业、答疑与后勤信息见官网 Logistics 页，课程日期可在 Google Calendar 订阅。
+
+## 三、课程地图
+
+整季内容可以按四条线来读，每周文档里都能对回具体讲义与论文：
+
+| 线索 | 覆盖周次 | 要解决的问题 |
+| --- | --- | --- |
+| 组件与基座 | W1–W3 | Agent 由什么组成；LLM 内部机制、RAG、工具调用如何从零实现 |
+| 系统与设计 | W4–W5 | 设计模式、记忆架构、多智能体协作，以及什么该优化 |
+| 数据与评测 | W6–W9 | 数据从哪来、怎么选、怎么评；judge 与 harness；安全与护栏 |
+| 应用与前沿 | W11–W12 | 编码 agent、主动式个人 agent，以及期末系统交付 |
+
+## 四、全学期课表
+
+| 周 | 日期 | 讲次 | 材料 | 本周文档 |
+| --- | --- | --- | --- | --- |
+| 1 | Wed Sep 23 | 导论：什么是 Agentic（智能体）系统（Foundations & Landscape） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) / [Video](https://youtu.be/DGI4vucR71w) | [W01](https://my.feishu.cn/docx/BxqGdgY9Uosl6wxxrQBck7lMnsd) |
+| 2 | Mon Sep 28 | 面向构建者的 LLM 内部机制 | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) / [Video](https://youtu.be/Vr1NzH8bT44) | [W02](https://my.feishu.cn/docx/SI33dFfecoZAeBxgtH1cZkMLnhe) |
+| 2 | Wed Sep 30 | 检索增强生成（RAG）（Building Blocks） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) / [Video](https://youtu.be/psLc-46GqY0) |  |
+| 3 | Mon Oct 5 | 工具使用与函数调用 | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) / [Video](https://youtu.be/s0S38lz6O7M) | [W03](https://my.feishu.cn/docx/CJXJdlrTEoXUGcxP7UwcSOEJn2f) |
+| 3 | Wed Oct 7 | 框架与编排（Frameworks & Agent Design） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) / [Video](https://youtu.be/q0Q-Hy8TTps) |  |
+| 4 | Mon Oct 12 | Agent 设计模式与脚手架 | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) / [Video](https://youtu.be/JC_pLC5EX_w) | [W04](https://my.feishu.cn/docx/Rvfedqw5YoeODYxTXQGcTBWnnxb) |
+| 4 | Wed Oct 14 | Agent 记忆架构（Memory & Multi-Agent Systems） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) / [Video](https://youtu.be/qh5tP6PBZ6U) |  |
+| 5 | Mon Oct 19 | 多智能体系统 | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) / [Video](https://youtu.be/TlX_ft_PQIM) | [W05](https://my.feishu.cn/docx/TT12dWeAvoXaMMxmKLTcCLLfnGd) |
+| 5 | Wed Oct 21 | 优化（Optimization） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) / [Video](https://youtu.be/e_m99aR7_3Q) |  |
+| 6 | Mon Oct 26 | 客座讲座：Terminal-Bench | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) / [Video](https://youtu.be/7GW-9ug2nvw) | [W06](https://my.feishu.cn/docx/MRywdXqBHo5dV4x5mIWcduXInJd) |
+| 6 | Wed Oct 28 | Agent 需要什么样的数据（Data for Agentic Systems） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) / [Video](https://youtu.be/HbgZFwWj4vY) |  |
+| 7 | Mon Nov 2 | 数据选择与质量 | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) / [Video](https://youtu.be/y2cwbmOy12U) | [W07](https://my.feishu.cn/docx/H5MxdsAkooPeB7x9p4scWlCAn7g) |
+| 7 | Wed Nov 4 | 评测基础与基准设计（Evaluation for Agentic Systems） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) / [Video](https://youtu.be/_iVIugwpiUI) |  |
+| 8 | Mon Nov 9 | 炉边对话：吴恩达 | [Video](https://youtu.be/aDHf1r6ZZRA) | [W08](https://my.feishu.cn/docx/N0vWdRGUJo6GANxY4kucR9S8nuh) |
+| 8 | Wed Nov 11 | LLM-as-Judge 与评测基础设施 | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) / [Video](https://youtu.be/J61-q-mk9y0) |  |
+| 9 | Mon Nov 16 | 客座讲座：SWE-bench | [Video](https://youtu.be/heiGKFgvJvk) | [W09](https://my.feishu.cn/docx/XDhldSm4XoAWQHx1Eurcd5c6ndg) |
+| 9 | Wed Nov 18 | Agent 安全与护栏（Safety） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) / [Video](https://youtu.be/svGRZtwuUs4) |  |
+| 10 | Mon Nov 23 | 停课（感恩节） | — | [W10](https://my.feishu.cn/docx/VceYdkuJUo6DD9xU73kc8pHfnXb) |
+| 10 | Wed Nov 25 | 停课（感恩节） | — |  |
+| 11 | Mon Nov 30 | 编码与软件 Agent（Coding Agents & Proactive Agents） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) / [Video](https://youtu.be/kx6314HoVPI) | [W11](https://my.feishu.cn/docx/TI8AdyWwfozsOCxguL9c951LnMh) |
+| 11 | Wed Dec 2 | 主动式 Agent（个人助理方向） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) |  |
+| — | Wed Dec 9 | 期末项目 Demo Day（Open Problems & Final Demos） | — | [W12](https://my.feishu.cn/docx/I2Sodg6uzoUe60xU5NJcNmD1nDf) |
+
+课表为官网标注的 tentative 版本，会随课程推进增补讲义与视频。
+
+## 五、关键节点
+
+| 周 | 事项 | 日期 | 时间（太平洋时间） |
+| --- | --- | --- | --- |
+| 3 | [HW1 Released](https://github.com/cs329z/assignment1-harness) | Mon Oct 5 | — |
+| 3 | Project Proposal Due | Fri Oct 9 | 11:59 p.m. |
+| 6 | HW1 Due | Fri Oct 30 | 11:59 p.m. |
+| 6 | [HW2 Released](https://github.com/cs329z/assignment2-harness) | Sun Nov 1 | — |
+| 7 | Midpoint Demo Video Due | Fri Nov 6 | 11:59 p.m. |
+| 7 | Midway Report Due | Fri Nov 6 | 11:59 p.m. |
+| 8 | [Paper Video Due (10–15 min)](https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf) | Fri Nov 13 | 11:59 p.m. |
+| 10 | HW2 Task Submission Due (during Thanksgiving Break) | Mon Nov 23 | 11:59 p.m. |
+| 11 | Paper Video Peer Reviews Due (2 videos) | Mon Nov 30 | 11:59 p.m. |
+| 11 | HW2 Peer Reviews Due (3 tasks) | Sat Dec 5 | 11:59 p.m. |
+| Finals | Final System Demo (Demo Day) | Wed Dec 9 | 3:30–6:30 p.m. |
+| Finals | Final Report Due | Fri Dec 11 | 11:59 p.m. |
+
+两项作业的初始代码仓库：[HW1 harness](https://github.com/cs329z/assignment1-harness) ｜ [HW2 harness](https://github.com/cs329z/assignment2-harness)。
+
+## 六、每周文档索引
+
+每个文档汇总该周两讲的讲义、视频、代码、必读与补充阅读，以及落在该周的提交节点。
+
+- [W01 第1周 · 基础与全景：什么是 Agentic 系统](https://my.feishu.cn/docx/BxqGdgY9Uosl6wxxrQBck7lMnsd)
+- [W02 第2周 · LLM 构建基础与 RAG](https://my.feishu.cn/docx/SI33dFfecoZAeBxgtH1cZkMLnhe)
+- [W03 第3周 · 工具调用与框架编排](https://my.feishu.cn/docx/CJXJdlrTEoXUGcxP7UwcSOEJn2f)
+- [W04 第4周 · 设计模式与记忆架构](https://my.feishu.cn/docx/Rvfedqw5YoeODYxTXQGcTBWnnxb)
+- [W05 第5周 · 多智能体与优化](https://my.feishu.cn/docx/TT12dWeAvoXaMMxmKLTcCLLfnGd)
+- [W06 第6周 · Terminal-Bench 客座与 Agent 数据](https://my.feishu.cn/docx/MRywdXqBHo5dV4x5mIWcduXInJd)
+- [W07 第7周 · 数据选择与评测基础](https://my.feishu.cn/docx/H5MxdsAkooPeB7x9p4scWlCAn7g)
+- [W08 第8周 · 吴恩达对话与 LLM-as-Judge](https://my.feishu.cn/docx/N0vWdRGUJo6GANxY4kucR9S8nuh)
+- [W09 第9周 · SWE-bench 客座与 Agent 安全](https://my.feishu.cn/docx/XDhldSm4XoAWQHx1Eurcd5c6ndg)
+- [W10 第10周 · 感恩节停课](https://my.feishu.cn/docx/VceYdkuJUo6DD9xU73kc8pHfnXb)
+- [W11 第11周 · 编码 Agent 与主动式 Agent](https://my.feishu.cn/docx/TI8AdyWwfozsOCxguL9c951LnMh)
+- [W12 期末 · Demo Day 与最终交付](https://my.feishu.cn/docx/I2Sodg6uzoUe60xU5NJcNmD1nDf)
+
+## 七、仓库与同步约定
+
+- GitHub：[https://github.com/kwchg0901/cs329z-engineering-ai-agents](https://github.com/kwchg0901/cs329z-engineering-ai-agents)（私有）
+
+- Gitee：[https://gitee.com/chg0901/cs329z-engineering-ai-agents](https://gitee.com/chg0901/cs329z-engineering-ai-agents)（私有）
+
+- 目录结构：`docs/00-whitepaper.md` 对应本文档，`docs/weeks/W01…W12` 与飞书每周文档一一对应。
+
+- 同步方向：以 Markdown 为唯一源，先在仓库改，再回写飞书同名文档；讲义 PDF 不重复托管，直接指向官网 `web.stanford.edu/class/cs329z/slides/` 链接。
+
+## 八、赞助方
+
+Google ｜ Thinking Machines。
+
