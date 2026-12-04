@@ -31,11 +31,7 @@ docs/
       page_index.git.md     该讲文字版（无图，仓库版）
       page_index.md         该讲图文版（离线包提供，不入库）
       slides/pNNN.png       拆页图（离线包提供，不入库）
-tools/
-  setup-assets.ps1          Windows 一键落位离线包
-  setup-assets.sh           macOS/Linux 一键落位
-  pack-assets.ps1           维护者重新打包
-scripts/                    抽取/回写脚本（本地保留，不入库）
+tools/                      离线包的落位与打包工具（用法见各文件头注释）
 ```
 
 每个周文档的结构固定为：本周概览表 → 本周资料（飞书存档链接）→ 逐讲（中文导读 / 官方英文摘要 / 讲义与视频 / 必读 / 补充阅读）→ 本周节点。讲义 PDF、论文与视频本体放在飞书 Drive，仓库只留索引。
@@ -57,20 +53,6 @@ scripts/                    抽取/回写脚本（本地保留，不入库）
 | W11 | 第11周 · 编码 Agent 与主动式 Agent | [飞书](https://my.feishu.cn/docx/TI8AdyWwfozsOCxguL9c951LnMh) ｜ [md](docs/weeks/W11-coding-and-proactive-agents.md) |
 | W12 | 期末 · Demo Day 与最终交付 | [飞书](https://my.feishu.cn/docx/I2Sodg6uzoUe60xU5NJcNmD1nDf) ｜ [md](docs/weeks/W12-final-demo-day.md) |
 
-## 同步脚本（本地保留，不入库）
-
-抽取、对齐、回写飞书的脚本都在本地 `scripts/`，已被 `.gitignore` 排除：仓库只放 Markdown 与索引，脚本随本机走。换机器时需要自己带一份。
-
-```bash
-python scripts/sync.py                    # 抓官网，重建 docs/ 下的周文档
-python scripts/sync.py --feishu           # 重建后按 docs/feishu-map.json 回写飞书
-python scripts/sync_course_feishu.py      # 中文进阶课：docs/course/*.md → 飞书（按 feishu-map.json 覆盖）
-```
-
-`docs/feishu-map.json` 存每篇周文档的标题、URL 与 document_id；`docs/course/feishu-map.json` 存中文进阶课 6 篇文档的同一套映射。
-
-资料索引部分读取 `D:\Proj\CS329-attachments\upload_manifest.json`（上传清单），把飞书 file_token 与链接自动写进每周文档；换机器可用环境变量 `CS329_ATTACH_DIR` 指到清单所在目录。
-
 ## 中文进阶课（在建）
 
 不是逐讲翻译，而是给学过 LLM 基础的中文学习者重写的工程课，重点放在第 5 讲之后。目录见 [docs/course/README.md](docs/course/README.md)。
@@ -79,7 +61,6 @@ python scripts/sync_course_feishu.py      # 中文进阶课：docs/course/*.md �
 | --- | --- | --- |
 | 总目录 | [CS329 中文进阶课](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m) | [README.md](docs/course/README.md) |
 | 00 改造方案 | [00 课程改造方案](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc) | [00-blueprint.md](docs/course/00-blueprint.md) |
-| 01 工具与流水线 | [01 视频→讲义→笔记](https://my.feishu.cn/docx/QOcJdLTB5oXEuvxKdxXc2cZxnad) | [01-tooling-and-pipeline.md](docs/course/01-tooling-and-pipeline.md) |
 | 02 全页底稿索引 | [全页底稿总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) | [page-index.md](docs/course/page-index.md) |
 | L06 精讲章 | [L06 精讲章](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) | [L06-design-patterns/README.md](docs/course/L06-design-patterns/README.md) |
 | L06 全页底稿 | [L06 全页底稿（86 页）](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) | [page_speech.git.md](docs/course/L06-design-patterns/page_speech.git.md) |
@@ -89,22 +70,11 @@ python scripts/sync_course_feishu.py      # 中文进阶课：docs/course/*.md �
 
 ## 课程资料离线包（图片不入库）
 
-仓库**永远不提交**页面图、PDF、视频（`.gitignore` 已排除 `*.png` / `*.pdf` / `*.mp4` 与 `docs/course/*/slides/`）。想看带图版就装离线包：
+仓库**永远不提交**页面图、PDF、视频（`.gitignore` 已排除 `*.png` / `*.pdf` / `*.mp4` 与 `docs/course/*/slides/`）。想看带图版就装离线包：下载 zip 后在仓库根目录解压即可，`docs/course/<讲>/page_index.md` 里的 `![](slides/pNNN.png)` 就能正常显示。
 
-```powershell
-# Windows：下载 zip 后一条命令落位
-pwsh tools/setup-assets.ps1 -Zip D:\Downloads\cs329-assets-20261204.zip
-# 或直接从 Release 拉
-pwsh tools/setup-assets.ps1 -Url <release-zip-url>
+`tools/` 下另有一键落位工具（Windows 与 macOS/Linux 各一份），会跳过已存在项、只补被 `.gitignore` 排除的素材；用法见文件头注释。
 
-# macOS / Linux
-bash tools/setup-assets.sh --zip ~/Downloads/cs329-assets-20261204.zip
-```
-
-落位后 `docs/course/<讲>/page_index.md` 里的 `![P001](slides/p001.png)` 即可正常显示（图文版 md 也是离线包提供的，仓库里只有无图的 `page_index.git.md`）。
-
-- 包内结构、单讲取用、维护者打包命令：见 [docs/course/ASSETS.md](docs/course/ASSETS.md)
-- 维护者重新打包：`pwsh tools/pack-assets.ps1`（产物在 `_assets/dist/`，同样不入库）
+- 包内结构、单讲取用、打包约定：见 [docs/course/ASSETS.md](docs/course/ASSETS.md)
 - 不想装包也可以从飞书单取：L06 页面图见 [飞书文件夹](https://my.feishu.cn/drive/folder/XXr0fZEcblw14wdi8YBcvsDHnwg)，L11 页面图见 [飞书文件夹](https://my.feishu.cn/drive/folder/J85cfiUnolko9mdqOguczZhwn31)，单讲离线包：[L06（12.3 MB）](https://my.feishu.cn/file/N3mYbOUAtonJSGx8YhjceTovn8f)、[L11（17.6 MB）](https://my.feishu.cn/file/WkjlbD8bToySvHxu1wzceY7Fnmh)，全部讲义 PDF 见上方「01 Slides 讲义」
 
 

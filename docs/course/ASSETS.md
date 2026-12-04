@@ -1,6 +1,6 @@
 # 课程资料离线包（ASSETS）
 
-> 仓库只存 Markdown；页面图、PDF、视频这些"重素材"通过离线包分发。**图片永远不进 git。**
+> 仓库只存 Markdown；页面图、PDF、视频这些“重素材”通过离线包分发。**图片永远不进 git。**
 
 ## 为什么这么设计
 
@@ -19,64 +19,42 @@
 | `README.images.md` | ❌（gitignore） | ✅ | 带图版目录页 |
 | `slides/*.png` | ❌ | ✅ | PDF 拆出的单页图 |
 | `pdf/` 原始讲义与论文 | ❌ | ✅ | 与飞书 Drive 同一批文件 |
-| `tools/setup-assets.*` | ✅ | — | 一键落位脚本 |
 
 命名约定只有一条：**带图的那份加后缀、被 gitignore；仓库里那份不带图**（`page_index.git.md` 用 `.git` 中缀是历史命名，`README.images.md` 用 `.images` 后缀，语义一致：谁进仓库谁不裂图）。
 
-`page_index.md` 里除图片外还有 `file:///D:/...` 的本机导航链接，那些只影响"点链接跳转"，不影响看图。
+`page_index.md` 里除图片外还有 `file:///D:/...` 的本机导航链接，那些只影响“点链接跳转”，不影响看图。
 
-## 获取与落位
+## 怎么取
 
-**方式一：一键（推荐）**
+三种取法，按需要选：
 
-```powershell
-# Windows
-pwsh tools/setup-assets.ps1 -Zip D:\Downloads\cs329-assets-20261204.zip
-pwsh tools/setup-assets.ps1 -Url https://github.com/kwchg0901/cs329z-engineering-ai-agents/releases/download/assets-v1/cs329-assets-20261204.zip
-```
+1. **整包**：下载离线包 zip，解压到仓库根目录，包内结构镜像仓库路径，图片位置自然对上。
+2. **一键落位**：`tools/` 下备了 Windows 与 macOS/Linux 各一份落位工具，只补被 `.gitignore` 排除的素材、不动已跟踪文件、重复执行跳过已存在项；参数见文件头注释。
+3. **只取一讲**：包内每讲是独立目录（`docs/course/<讲>/`），只解压需要的那几讲即可，不必下整包。
 
-```bash
-# macOS / Linux
-bash tools/setup-assets.sh --zip ~/Downloads/cs329-assets-20261204.zip
-bash tools/setup-assets.sh --url https://example.com/cs329-assets-20261204.zip
-```
+包内结构大致如下：
 
-脚本只补被 `.gitignore` 排除的素材，不动仓库已跟踪的文件；重复执行会跳过已存在项（`-Force` / `--force` 覆盖）。PDF 统一落到 `_assets/pdf/`。
+| 路径 | 内容 |
+| --- | --- |
+| `docs/course/<讲>/page_index.md` | 该讲图文版底稿 |
+| `docs/course/<讲>/page_speech.md` | 该讲逐页讲稿（带图） |
+| `docs/course/<讲>/slides/pNNN.png` | 该讲页面图，按页号命名 |
+| `pdf/slides/*.pdf` | 讲义 PDF 原件 |
+| `pdf/readings/*.pdf` | 论文与博客 PDF |
 
-**方式二：手动解压**
+PDF 统一落在 `_assets/pdf/` 一侧，不覆盖仓库目录。
 
-包内结构镜像仓库路径，解压到仓库根目录即可：
+## 打包约定（维护者）
 
-```
-cs329-assets/
-  docs/course/L09-optimization/page_index.md
-  docs/course/L09-optimization/slides/p001.png ... p125.png
-  pdf/slides/*.pdf
-  pdf/readings/*.pdf
-```
-
-**方式三：只取单讲**
-
-不想下 600MB 就只取一讲：包里每讲是独立目录，用 `unzip cs329-assets.zip "cs329-assets/docs/course/L09-*" -d .`。
-
-## 维护者：怎么重新打包
-
-```powershell
-pwsh tools/pack-assets.ps1                      # 全量 → _assets/dist/cs329-assets-YYYYMMDD.zip
-pwsh tools/pack-assets.ps1 -Only L09            # 只打一讲（验证结构，不含 PDF）
-pwsh tools/pack-assets.ps1 -IncludePdf -Only L09  # 单讲 + 全部 PDF
-pwsh tools/pack-assets.ps1 -AttachDir D:\Proj\CS329-attachments
-```
-
-`-AttachDir` 指向 PDF 原件目录（默认 `D:\Proj\CS329-attachments`）。产物落在 `_assets/dist/`，已被 `.gitignore` 排除。
+整包按日期命名，产物落在 `_assets/dist/`，已被 `.gitignore` 排除。支持三种粒度：全量、只打某一讲、单讲外加全部 PDF。打包工具同样在 `tools/` 下，参数见文件头注释。
 
 ## 发布渠道
 
 | 渠道 | 适用 | 备注 |
 | --- | --- | --- |
-| GitHub Release 附件 | 公开分发 | 单文件上限 2GB，600MB 的包可直接放 |
+| 飞书 Drive | 自用/小范围 | 现有 L06、L11 两个单讲包与页面图文件夹，链接见仓库根目录 README |
+| GitHub Release 附件 | 公开分发 | 单文件上限 2GB，整包可直接放 |
 | Gitee Release 附件 | 国内加速 | 有单文件体积限制，超过就只挂 GitHub |
-| 飞书 Drive | 自用/小范围 | 已存三分类目录（01 Slides / 02 Readings / 03 Videos） |
 
 ## 版权与使用范围
 

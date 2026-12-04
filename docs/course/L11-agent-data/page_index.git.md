@@ -12,7 +12,6 @@
 **飞书在线文档**：
 
 - [00 课程改造方案：Agent 工程进阶](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc)
-- [01 视频→讲义→笔记：工具选型与抽取流水线](https://my.feishu.cn/docx/QOcJdLTB5oXEuvxKdxXc2cZxnad)
 - [02 全页底稿总索引（17 份讲义 / 1491 页）](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)
 - [CS329 中文进阶课 · 总目录](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m)
 - [L06 全页底稿：86 页逐页讲稿对齐](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)
