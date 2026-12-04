@@ -21,19 +21,21 @@ Stanford **CS 329Z: Engineering AI Agents**（Fall 2026）的个人学习仓库�
 ```
 docs/
   00-whitepaper.md          课程总览，对应飞书「CS329 白皮书」
-  weeks/
+  weeks/                    按周索引（W01–W12）
     W01-foundations-and-landscape.md
-    W02-llm-builders-and-rag.md
-    W03-tools-and-frameworks.md
-    W04-patterns-and-memory.md
-    W05-multi-agent-and-optimization.md
-    W06-terminal-bench-and-data.md
-    W07-data-selection-and-eval.md
-    W08-andrew-ng-and-judge.md
-    W09-swebench-and-safety.md
-    W10-thanksgiving-recess.md
-    W11-coding-and-proactive-agents.md
-    W12-final-demo-day.md
+    ...
+  course/                   中文进阶课，按讲组织
+    ASSETS.md               离线包说明（图片/PDF 如何取）
+    page-index.git.md       全页底稿总索引（文字版）
+    L09-optimization/
+      page_index.git.md     该讲文字版（无图，仓库版）
+      page_index.md         该讲图文版（离线包提供，不入库）
+      slides/pNNN.png       拆页图（离线包提供，不入库）
+tools/
+  setup-assets.ps1          Windows 一键落位离线包
+  setup-assets.sh           macOS/Linux 一键落位
+  pack-assets.ps1           维护者重新打包
+scripts/                    抽取/回写脚本（本地保留，不入库）
 ```
 
 每个周文档的结构固定为：本周概览表 → 本周资料（飞书存档链接）→ 逐讲（中文导读 / 官方英文摘要 / 讲义与视频 / 必读 / 补充阅读）→ 本周节点。讲义 PDF、论文与视频本体放在飞书 Drive，仓库只留索引。
@@ -55,16 +57,55 @@ docs/
 | W11 | 第11周 · 编码 Agent 与主动式 Agent | [飞书](https://my.feishu.cn/docx/TI8AdyWwfozsOCxguL9c951LnMh) ｜ [md](docs/weeks/W11-coding-and-proactive-agents.md) |
 | W12 | 期末 · Demo Day 与最终交付 | [飞书](https://my.feishu.cn/docx/I2Sodg6uzoUe60xU5NJcNmD1nDf) ｜ [md](docs/weeks/W12-final-demo-day.md) |
 
-## 同步脚本
+## 同步脚本（本地保留，不入库）
+
+抽取、对齐、回写飞书的脚本都在本地 `scripts/`，已被 `.gitignore` 排除：仓库只放 Markdown 与索引，脚本随本机走。换机器时需要自己带一份。
 
 ```bash
-python scripts/sync.py            # 重新抓取官网，重建 docs/ 下的 Markdown
-python scripts/sync.py --feishu   # 重建后按 docs/feishu-map.json 回写飞书同名文档
+python scripts/sync.py                    # 抓官网，重建 docs/ 下的周文档
+python scripts/sync.py --feishu           # 重建后按 docs/feishu-map.json 回写飞书
+python scripts/sync_course_feishu.py      # 中文进阶课：docs/course/*.md → 飞书（按 feishu-map.json 覆盖）
 ```
 
-脚本按官网当前课表重建每周文档，飞书文档 URL 不变；新增讲义、视频或截止日期后跑一次即可。`docs/feishu-map.json` 保存每篇文档的标题、URL 与 document_id。
+`docs/feishu-map.json` 存每篇周文档的标题、URL 与 document_id；`docs/course/feishu-map.json` 存中文进阶课 6 篇文档的同一套映射。
 
 资料索引部分读取 `D:\Proj\CS329-attachments\upload_manifest.json`（上传清单），把飞书 file_token 与链接自动写进每周文档；换机器可用环境变量 `CS329_ATTACH_DIR` 指到清单所在目录。
+
+## 中文进阶课（在建）
+
+不是逐讲翻译，而是给学过 LLM 基础的中文学习者重写的工程课，重点放在第 5 讲之后。目录见 [docs/course/README.md](docs/course/README.md)。
+
+| 文档 | 飞书（正本） | 仓库 Markdown |
+| --- | --- | --- |
+| 总目录 | [CS329 中文进阶课](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m) | [README.md](docs/course/README.md) |
+| 00 改造方案 | [00 课程改造方案](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc) | [00-blueprint.md](docs/course/00-blueprint.md) |
+| 01 工具与流水线 | [01 视频→讲义→笔记](https://my.feishu.cn/docx/QOcJdLTB5oXEuvxKdxXc2cZxnad) | [01-tooling-and-pipeline.md](docs/course/01-tooling-and-pipeline.md) |
+| 02 全页底稿索引 | [全页底稿总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) | [page-index.md](docs/course/page-index.md) |
+| L06 精讲章 | [L06 精讲章](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) | [L06-design-patterns/README.md](docs/course/L06-design-patterns/README.md) |
+| L06 全页底稿 | [L06 全页底稿（86 页）](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) | [page_speech.md](docs/course/L06-design-patterns/page_speech.md) |
+
+图片与整页讲义不在仓库里：页面图、PDF、视频统一走离线包与飞书，见下方「课程资料离线包」。仓库里的 Markdown 只保留图文结构，页面图按需取。
+
+## 课程资料离线包（图片不入库）
+
+仓库**永远不提交**页面图、PDF、视频（`.gitignore` 已排除 `*.png` / `*.pdf` / `*.mp4` 与 `docs/course/*/slides/`）。想看带图版就装离线包：
+
+```powershell
+# Windows：下载 zip 后一条命令落位
+pwsh tools/setup-assets.ps1 -Zip D:\Downloads\cs329-assets-20261204.zip
+# 或直接从 Release 拉
+pwsh tools/setup-assets.ps1 -Url <release-zip-url>
+
+# macOS / Linux
+bash tools/setup-assets.sh --zip ~/Downloads/cs329-assets-20261204.zip
+```
+
+落位后 `docs/course/<讲>/page_index.md` 里的 `![P001](slides/p001.png)` 即可正常显示（图文版 md 也是离线包提供的，仓库里只有无图的 `page_index.git.md`）。
+
+- 包内结构、单讲取用、维护者打包命令：见 [docs/course/ASSETS.md](docs/course/ASSETS.md)
+- 维护者重新打包：`pwsh tools/pack-assets.ps1`（产物在 `_assets/dist/`，同样不入库）
+- 不想装包也可以从飞书单取：L06 页面图见 [飞书文件夹](https://my.feishu.cn/drive/folder/XXr0fZEcblw14wdi8YBcvsDHnwg)，全部讲义 PDF 见上方「01 Slides 讲义」
+
 
 ## 使用约定
 

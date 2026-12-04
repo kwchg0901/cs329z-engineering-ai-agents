@@ -1,1 +1,41 @@
+# 本地工作区
 .work/
+_work/
+_assets/
+
+# 素材包工作区：PDF 原件、拆分图、分发给读者的 zip 都在这里，永不入库
+_assets/
+*.zip
+
+# 脚本只在本地保留，不进仓库
+/scripts/
+
+# 大文件不入库：讲义页图 / PDF / 视频统一放飞书 Drive，仓库只留链接
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.pdf
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.mp3
+
+# 抽取流水线的中间产物
+docs/course/*/slides/
+docs/course/*/audio.wav
+docs/course/*/transcript.json
+docs/course/*/lecture.json
+docs/course/*/page_index.json
+docs/course/*/page_speech.json
+docs/course/*/page_speech.html
+# 图文版（带页面图，file:/// 绝对路径）只在本机/飞书用；仓库只收 page_index.git.md
+docs/course/*/page_index.md
+# 带页面图的逐页底稿同理：本机/飞书用 page_speech.md，仓库收 page_speech.git.md
+docs/course/*/page_speech.md
+docs/course/page-index.local.md
+.feishu_payload.md
+__pycache__/
+*.pyc
