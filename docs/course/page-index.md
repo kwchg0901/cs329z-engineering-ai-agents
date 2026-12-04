@@ -18,12 +18,12 @@
 | L03 | 检索增强生成（RAG）<br>Retrieval-Augmented Generation (RAG) | 63 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L03-rag/page_index.git.md) | 待建 | 有 | — |
 | L04 | 工具使用与函数调用<br>Tool Use & Function Calling | 68 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L04-tool-use/page_index.git.md) | 待建 | 有 | — |
 | L05 | 框架与编排<br>Frameworks & Orchestration | 132 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L05-frameworks/page_index.git.md) | 待建 | 有 | — |
-| L06 | Agent 设计模式与脚手架<br>Agent Design Patterns & Scaffolds | 86 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_speech.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) · [全页底稿](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) | 有 | 有 |
+| L06 | Agent 设计模式与脚手架<br>Agent Design Patterns & Scaffolds | 86 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) · [全页底稿](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) | 有 | 有 |
 | L07 | Agent 记忆架构<br>Agent Memory Architectures | 103 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L07-memory/page_index.git.md) | 待建 | 有 | — |
 | L08 | 多智能体系统<br>Multi-Agent Systems | 92 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L08-multi-agent/page_index.git.md) | 待建 | 有 | — |
 | L09 | 优化<br>Optimization | 125 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L09-optimization/page_index.git.md) | 待建 | 有 | — |
 | L10 | 客座讲座：Terminal-Bench<br>Guest Lecture: Terminal-Bench | 64 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L10-terminal-bench/page_index.git.md) | 待建 | 有 | — |
-| L11 | Agent 需要什么样的数据<br>What Data Do Agents Need? | 75 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_index.git.md) | 待建 | 有 | — |
+| L11 | Agent 需要什么样的数据<br>What Data Do Agents Need? | 75 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) | 有 | — |
 | L12 | 数据选择与质量<br>Data Selection & Quality | 70 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L12-data-selection/page_index.git.md) | 待建 | 有 | — |
 | L13 | 评测基础与基准设计<br>Evaluation Fundamentals & Benchmark Design | 71 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/page_index.git.md) | 待建 | 有 | — |
 | L15 | LLM-as-Judge 与评测基础设施<br>LLM-as-Judge & Evaluation Infrastructure | 88 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L15-llm-as-judge/page_index.git.md) | 待建 | 有 | — |
@@ -41,6 +41,7 @@
 | 02 全页底稿总索引（17 份讲义 / 1491 页） | [BSbEdOp4KoueWpx7ig3c4L6cnpe](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) |
 | L06 精讲章：Agent 设计模式（控制权、行动与上下文） | [Z2y8duZjsoUjiOxgVqHcuouvn0d](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) |
 | L06 全页底稿：86 页逐页讲稿对齐 | [MxMedwAZuogjyRxLCiGcBAren5e](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) |
+| L11 全页底稿：75 页逐页讲稿对齐 | [Cb3JdrdCZomeyBxJWRgcTcI3nVh](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) |
 
 ## 说明
 
