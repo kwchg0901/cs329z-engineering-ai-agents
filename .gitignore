@@ -1,7 +1,11 @@
 # 本地工作区
 .work/
 _work/
-_assets/
+
+# 凭据：真相源是 .env（PAT / token），只留模板入库
+.env
+.env.*
+!.env.example
 
 # 素材包工作区：PDF 原件、拆分图、分发给读者的 zip 都在这里，永不入库
 _assets/
