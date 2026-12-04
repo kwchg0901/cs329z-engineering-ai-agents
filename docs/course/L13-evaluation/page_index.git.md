@@ -12,7 +12,7 @@
 **飞书在线文档**：
 
 - [00 课程改造方案：Agent 工程进阶](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc)
-- [02 全页底稿总索引（17 份讲义 / 1491 页）](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)
+- [01 全页底稿总索引（17 份讲义 / 1491 页）](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)
 - [CS329 中文进阶课 · 总目录](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m)
 - [L01 全页底稿：71 页逐页索引（图文版）](https://my.feishu.cn/docx/CAHFdA34DoVGhdxUZBycWBIQnGL)
 - [L06 全页底稿：86 页逐页讲稿对齐](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)
@@ -24,7 +24,7 @@
 
 | 页 | 标题 |
 | --- | --- |
-| P001 | Evaluation Fundamentals & |
+| P001 | Evaluation Fundamentals & Benchmark Design |
 | P002 | Roadmap |
 | P003 | What is a benchmark? |
 | P004 | What is a benchmark? · Recall everything we’ve discussed so far: |
@@ -98,7 +98,7 @@
 
 ## 逐页
 
-### P001 — Evaluation Fundamentals &
+### P001 — Evaluation Fundamentals & Benchmark Design
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents CS 329Z:Engineering AI Agents Evaluation Fundamentals &  Benchmark Design Diyi Yang, Michael Ryan, John Yang
 

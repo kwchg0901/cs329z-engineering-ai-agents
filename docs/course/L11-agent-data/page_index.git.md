@@ -2,7 +2,7 @@
 
 > What Data Do Agents Need?
 
-**导航**：[全页底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/page-index.md) ｜ [图文版（本地，带页面图）](file:///D:/Proj/HandsOnCS329/docs/course/L11-agent-data/page_index.md)
+**导航**：[全页底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ [图文版（本地，带页面图）](file:///D:/Proj/HandsOnCS329/docs/course/L11-agent-data/page_index.md)
 
 > **全页底稿（文字版）**：该讲 PDF 的每一页都在这里，按页号排列，供检索、引用和写批注。
 > 源文件：`W06-lecture11.pdf`｜页数：75。
@@ -12,7 +12,7 @@
 **飞书在线文档**：
 
 - [00 课程改造方案：Agent 工程进阶](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc)
-- [02 全页底稿总索引（17 份讲义 / 1491 页）](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)
+- [01 全页底稿总索引（17 份讲义 / 1491 页）](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)
 - [CS329 中文进阶课 · 总目录](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m)
 - [L06 全页底稿：86 页逐页讲稿对齐](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)
 - [L06 精讲章：Agent 设计模式（控制权、行动与上下文）](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d)
