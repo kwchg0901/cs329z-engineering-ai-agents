@@ -37,7 +37,6 @@
 
 讲义把系统画成一条谱：左端是“模型只占系统一小部分”，中间是“逻辑与编排在程序里”，右端是“控制流是模型的职责”。
 
-> 🖼 **讲义 p.9：控制流的位置**　页面图：`slides/p009.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.9｜Where does the control flow lie? 从 Model 到 Workflow/Compound AI System 再到 Agent。*
 
 判断时不要问“哪个更先进”，只问一句：**下一步做什么，是现在就能写死的，还是必须看了工具返回才知道？**
@@ -47,7 +46,6 @@
 
 讲义给了一张对照表，把差异落到四个维度：
 
-> 🖼 **讲义 p.12：Workflows vs Agents 对照表**　页面图：`slides/p012.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.12｜Workflows vs Agents：控制流、适应方式、最佳适用、例子。*
 
 | 维度 | Workflow | Agent |
@@ -69,7 +67,6 @@
 
 讲义把常见工作流拆成五种。它们的区别不是“形状好不好看”，而是**你在用哪种方式分解任务、把不确定性放在哪一层**。
 
-> 🖼 **讲义 p.15：五种工作流模式**　页面图：`slides/p015.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.15｜Prompt Chaining、Routing、Parallelization、Orchestrator-Workers、Evaluator-Optimizer。*
 
 | 模式 | 做什么 | 什么时候用 | 主要代价 |
@@ -82,7 +79,6 @@
 
 ### 3.1 Prompt Chaining：拆开，但别拆碎
 
-> 🖼 **讲义 p.16：Prompt Chaining**　页面图：`slides/p016.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.16｜Prompt Chaining：串联多步，中间用 gate 决定继续还是退出。*
 
 关键不是“多调几次模型”，而是**每一步的输出都能被检查**。图中的 Gate 就是检查点：第一步的输出不合格就直接 Exit，不把错误带到下一步。
@@ -91,14 +87,12 @@
 
 ### 3.2 Routing：先分类，再交给合适的人
 
-> 🖼 **讲义 p.17：Routing**　页面图：`slides/p017.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.17｜Routing：先判断输入类别，再路由到不同的模型或提示。*
 
 Routing 的收益有两个：**质量**（不同类别用不同提示/模型）和**成本**（简单问题用弱模型）。它成立的前提是分类器足够准，且类别边界清楚。分类错的时候，后面的专门提示会放大错误，而不是纠正它。
 
 ### 3.3 Parallelization：拆开并行，或重复投票
 
-> 🖼 **讲义 p.18：Parallelization**　页面图：`slides/p018.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.18｜Parallelization：sectioning 拆独立子任务；voting 对同一输入多次采样再聚合。*
 
 两种用法要分开：
@@ -108,14 +102,12 @@ Routing 的收益有两个：**质量**（不同类别用不同提示/模型）�
 
 ### 3.4 Orchestrator-Workers：动态拆活
 
-> 🖼 **讲义 p.19：Orchestrator-Workers**　页面图：`slides/p019.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.19｜Orchestrator-Workers：一个 LLM 动态拆解任务，再派给 worker。*
 
 它和 Parallelization 的区别常被混淆：Parallelization 的子任务是**预先定义**的；Orchestrator-Workers 的子任务是**运行时生成**的。后者适合“不知道要查几个来源、每个来源要查什么”的调研类任务，代价是调度、去重和验收都要额外设计。
 
 ### 3.5 Evaluator-Optimizer：生成与评审的循环
 
-> 🖼 **讲义 p.20：Evaluator-Optimizer**　页面图：`slides/p020.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.20｜Evaluator-Optimizer：一个 LLM 生成，另一个评审并给反馈，循环改进。*
 
 讲义给了两个必要条件，外加一个前提：
@@ -134,7 +126,6 @@ Routing 的收益有两个：**质量**（不同类别用不同提示/模型）�
 
 STORM 不是单一模式，而是把多种模式拼起来：先多视角提问与检索，生成大纲，再分节写作，最后评审。讲义里最值得记的不是流程图，而是一张消融表：
 
-> 🖼 **讲义 p.25：STORM 去掉大纲阶段的对比**　页面图：`slides/p025.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.25｜STORM 与去掉 Outline Stage 的对比：ROUGE-1 从 45.82 掉到 26.77。*
 
 这张表说明：**分解结构本身比“多调几次模型”更重要**。去掉大纲阶段，模型仍然能写，但写出来的东西覆盖度和组织度都明显下降。对中文课程的启示是：不要急着堆 agent，先把任务的结构画出来。
@@ -145,7 +136,6 @@ STORM 不是单一模式，而是把多种模式拼起来：先多视角提问�
 
 ### 4.1 ReAct：先想再做
 
-> 🖼 **讲义 p.33：ReAct**　页面图：`slides/p033.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.33｜ReAct (2023)：Key Insight — reason before taking actions。*
 
 ReAct 的基本循环是 Thought → Action → Observation，再重复。它把“推理”显式写进上下文，让模型在调用工具前先说明意图，调用后根据观察修正。好处是：
@@ -158,21 +148,18 @@ ReAct 的基本循环是 Thought → Action → Observation，再重复。它把
 
 ### 4.2 Reflexion：把反思变成记忆
 
-> 🖼 **讲义 p.38：Reflexion 算法**　页面图：`slides/p038.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.38｜Reflexion：Actor 执行，Evaluator 评分，Self-Reflection 生成文字反思，写回 memory。*
 
 Reflexion 的关键不是“让模型反省一下”，而是把评估结果转成**可复用的文字记忆**，下一轮带给 actor。它适合“同一类任务会重复做、每次失败原因相似”的场景。
 
 但讲义在第 41 页给了一个重要限制：**没有外部反馈时，LLM 的自我评估并不可靠**。同一张表里，让 GPT-4-Turbo 自评并修正，GSM8K 从 91.5 掉到 88.0/90.0，CommonSenseQA 从 84.0 掉到 81.5/83.0——越“反思”越差。
 
-> 🖼 **讲义 p.41：自我反思的局限**　页面图：`slides/p041.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.41｜Limitations of Self-Reflection：自评修正反而降低准确率；Reflexion 靠外部环境反馈绕开这一点。*
 
 如果 evaluator 仍然是同一个模型、同一套信息，它很可能把错的判成对的。Reflexion 的收益来自“评估信号”，不是来自“反思”这个动作本身。
 
 ### 4.3 CRITIC：给验证器装上工具
 
-> 🖼 **讲义 p.42：CRITIC**　页面图：`slides/p042.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.42｜CRITIC：让验证环节调用 Wikipedia、计算器、搜索等外部工具，而不是只让模型自查。*
 
 CRITIC 的实验结论很直接：**验证器接上外部工具后才有明显提升；去掉工具，收益基本消失**。这把“自我反思”从“模型再想一遍”拉回到“拿证据核对”。
@@ -185,7 +172,6 @@ CRITIC 的实验结论很直接：**验证器接上外部工具后才有明显�
 
 ### 4.4 CodeAct：用代码当动作
 
-> 🖼 **讲义 p.43：CodeAct**　页面图：`slides/p043.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.43｜CodeAct (2024)：Key Insight — code is the right form factor for actions。*
 
 CodeAct 把动作从 JSON 函数调用换成可执行代码。讲义给的结论是：代码动作成功率更高、步数更少。原因很实际：复杂参数、循环、条件、数据变换，用代码表达比用 JSON 拼更自然，也更省 token。
@@ -194,7 +180,6 @@ CodeAct 把动作从 JSON 函数调用换成可执行代码。讲义给的结论
 
 ### 4.5 先计划再执行：ReWOO 与 LLMCompiler
 
-> 🖼 **讲义 p.48：ReWOO**　页面图：`slides/p048.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.48｜ReWOO：Planner 一次性列出计划与证据依赖，Worker 执行，Solver 汇总。*
 
 ReWOO 的思路是“先把计划写完，再执行，执行时不再逐步观察”。好处是 token 少、计划可审计；坏处是计划一旦基于错误假设，中间没有观察来纠正。
@@ -214,12 +199,10 @@ LLMCompiler 在 ReWOO 基础上加了两个能力：**并行执行**与**动态�
 
 前面讲的是“怎么动”，这一节讲“动的时候眼前有什么”。讲义把上下文管理单独拎出来，因为 agent 的失败很大一部分不是“不会想”，而是**该看的信息没看到，不该看的信息占满了窗口**。
 
-> 🖼 **讲义 p.57：Context Engineering**　页面图：`slides/p057.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.57｜Context Engineering：把“进入上下文的信息”当成一个需要设计的对象。*
 
 讲义给了五种模式：
 
-> 🖼 **讲义 p.61：五种上下文模式**　页面图：`slides/p061.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.61｜Persistent Event Log、Memory Offloading、Compaction、Observation Masking、Context Isolation。*
 
 | 模式 | 机制 | 收益 | 风险 |
@@ -244,7 +227,6 @@ LLMCompiler 在 ReWOO 基础上加了两个能力：**并行执行**与**动态�
 
 讲义强调这些策略**可以组合**：先把知识卸载到文件，再压缩推理，再遮掉旧观察，最后用子 agent 隔离。顺序很重要：先保证“可找回”，再做有损压缩。
 
-> 🖼 **讲义 p.70：渐进披露**　页面图：`slides/p070.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.70｜Context Isolation: Progressive Disclosure。初始提示不必塞满工具与说明，按需再展开技能文件。*
 
 渐进披露是 Context Isolation 的一个具体做法：系统提示只放“有哪些能力、什么时候用”，具体用法放在技能文件里，用到再读。它把“上下文预算”从一次性静态分配，变成按任务阶段动态分配。
@@ -257,10 +239,8 @@ LLMCompiler 在 ReWOO 基础上加了两个能力：**并行执行**与**动态�
 
 讲义最后用 Pi 做一个反向案例：如果把 agent 的运行壳剥到最少，会剩下什么？
 
-> 🖼 **讲义 p.78：Pi 的设计哲学**　页面图：`slides/p078.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.78｜Pi 是一个极简 harness：没有子 agent、没有权限检查、没有 plan mode、没有 todo、没有后台 bash。*
 
-> 🖼 **讲义 p.80：Pi 的 Agent Loop**　页面图：`slides/p080.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)）
 *讲义 p.80｜Pi 用 ReAct 风格的循环，上下文组织成树，可以回到之前的分支。*
 
 Pi 的选择很激进：默认只开 read、bash、edit、write 四个工具，其他能力都是 bash 的子集；上下文用事件日志 → 渐进披露 → 压缩来管。
@@ -317,6 +297,8 @@ def react(question, tools, llm, max_steps=8, max_obs_chars=2000):
 
 ## 8. 练习
 
+> 想单独刷题：[习题册 EXERCISES.md](EXERCISES.md)；答案在本章下一节，点开折叠查看。
+
 先自己做，把答案写在纸上或编辑器里，再对照第 9 节。L1/L2 是概念检查，L3/L4 是动手与设计，不要跳着只看答案。
 
 ### L1 识别
@@ -354,25 +336,70 @@ A. Prompt Chaining　B. Routing　C. Voting　D. Orchestrator-Workers
 
 评分 rubric（每项 0–2 分）：控制权归属是否说清；异常分支是否有验证器；成本/延迟是否量化；失败是否可复现；是否有回滚与人工兜底。
 
-## 9. 答案与解析
+## 9. 答案与解析（点击展开）
 
-**8.1 错。** 灵活性不是免费收益，它用可复现性、成本和调试难度换。若分支可预知，workflow 更优。
+<details>
+<summary>第 8.1 题答案</summary>
 
-**8.2 错。** 讲义明确指出，没有外部反馈时 LLM 自评不可靠；CRITIC 的结论是“验证器要接外部工具”。
+**错。** 灵活性不是免费收益，它用可复现性、成本和调试难度换。若分支可预知，workflow 更优。
 
-**8.3 B。** 先分类再路由到不同处理路径，是 Routing。
+</details>
 
-**8.4 ① → ② → ③ → ④。** 大纲阶段不能省；消融表显示去掉后 ROUGE-1 从 45.82 降到 26.77。
+<details>
+<summary>第 8.2 题答案</summary>
 
-**8.5 Action → Observation。**
+**错。** 讲义明确指出，没有外部反馈时 LLM 自评不可靠；CRITIC 的结论是“验证器要接外部工具”。
 
-**8.6 ①-B，②-A，③-C，④-D。** 关键判断是“信息是否还需要找回”和“要保留的是证据还是推理”。
+</details>
 
-**8.7 参考思路**：在 `ctx` 之外维护 `last_action`，若 `(name, args)` 与上次相同则追加“Observation: duplicate action, stop”并 `break`。注意参数要做规范化（字典排序）再比较。
+<details>
+<summary>第 8.3 题答案</summary>
 
-**8.8 参考思路**：`for i in range(3): draft = gen(...); verdict = judge(...); if verdict.pass_: return draft; prompt += verdict.feedback`；循环结束返回 `{"status": "human_review", "draft": draft}`。一定要有最大轮数与人工兜底。
+**B。** 先分类再路由到不同处理路径，是 Routing。
 
-**8.9 参考要点**：正常路径（查单 → 校验资格 → 退款 → 通知）用 workflow；异常判断段用 agent，但每个工具调用后接规则校验器；回滚点设在“发起退款”之前；评测要分“正常集/异常集”，并比较成功率、平均步数、P95 延迟、单均成本。
+</details>
+
+<details>
+<summary>第 8.4 题答案</summary>
+
+**① → ② → ③ → ④。** 大纲阶段不能省；消融表显示去掉后 ROUGE-1 从 45.82 降到 26.77。
+
+</details>
+
+<details>
+<summary>第 8.5 题答案</summary>
+
+**Action → Observation。**
+
+</details>
+
+<details>
+<summary>第 8.6 题答案</summary>
+
+**①-B，②-A，③-C，④-D。** 关键判断是“信息是否还需要找回”和“要保留的是证据还是推理”。
+
+</details>
+
+<details>
+<summary>第 8.7 题答案</summary>
+
+**参考思路**：在 `ctx` 之外维护 `last_action`，若 `(name, args)` 与上次相同则追加“Observation: duplicate action, stop”并 `break`。注意参数要做规范化（字典排序）再比较。
+
+</details>
+
+<details>
+<summary>第 8.8 题答案</summary>
+
+**参考思路**：`for i in range(3): draft = gen(...); verdict = judge(...); if verdict.pass_: return draft; prompt += verdict.feedback`；循环结束返回 `{"status": "human_review", "draft": draft}`。一定要有最大轮数与人工兜底。
+
+</details>
+
+<details>
+<summary>第 8.9 题答案</summary>
+
+**参考要点**：正常路径（查单 → 校验资格 → 退款 → 通知）用 workflow；异常判断段用 agent，但每个工具调用后接规则校验器；回滚点设在“发起退款”之前；评测要分“正常集/异常集”，并比较成功率、平均步数、P95 延迟、单均成本。
+
+</details>
 
 ## 10. 延伸阅读
 

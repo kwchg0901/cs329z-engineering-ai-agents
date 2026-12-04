@@ -37,7 +37,7 @@
 | S6 转写对齐 | ASR + 视觉 dHash 时间轴 + 文本 TF-IDF 回补 | `extract_lecture.py` → `align_pages_by_text.py` → `align_page_speech.py` | 每处引用能跳回秒数；无投影时长为 0 量级 |
 | S7 写作（底稿） | 每页：图 + 标题 + 原文 + 讲稿 + 页前页后语境 | `build_course_pages.py` | 每页有归属，`page_index.git.md` 可 clone 直读 |
 | S7.5 写作（精讲章） | 12–20 页选页讲透 + 取舍表 + 课堂未讲标注 | 人工，模板见技能 `references/jingjiang-chapter.md` | A/B/C 页数相加 = 总页数；超限有声明 |
-| S8 发布 | 仓库无图版 + 飞书图文版 | `scripts/sync_course_feishu.py --only <key>` + 打包 | 双远端一致、飞书与 md 结构一致 |
+| S8 发布 | 仓库无图版（答案折叠 + 单独习题册）+ 飞书图文版（平铺） | `_work\make_git_readme.py <章/README.images.md>` + `scripts/sync_course_feishu.py --only <key>` | 双远端一致；`<details>` 开合数配对；`EXERCISES.md` 无答案；飞书不出现裸 HTML 标签 |
 | S9 质量门 | 图引用、裂图、链接回检 | `audit_md_images.py` + 人工回检 | 三断言全绿（见下） |
 
 ## 三、四条体积与质量口径（全部来自实测）

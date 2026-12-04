@@ -373,6 +373,8 @@ print(json.dumps(report, ensure_ascii=False, indent=2))
 
 ## 10. 练习
 
+> 想单独刷题：[习题册 EXERCISES.md](EXERCISES.md)；答案在本章下一节，点开折叠查看。
+
 ### L1 识别
 
 下面四句话，各踩了七条性质里的哪一条？
@@ -394,16 +396,20 @@ print(json.dumps(report, ensure_ascii=False, indent=2))
 
 为“客服 Agent 处理退款”设计一个基准，要求同时满足 Challenging、Natural、Discriminative、Easy to Run、Easy to Verify 五条。写出：problem statement 一句话、环境里放什么、verifier 怎么判、protocol 的六个旋钮怎么定。**然后再指出你这个设计牺牲了七条里的哪一条**（一定会有牺牲）。
 
-## 11. 答案与解析
+## 11. 答案与解析（点击展开）
 
-**L1**
+<details>
+<summary>L1 答案</summary>
 
 1. **Durable**（也牵连 Challenging）。公开教材 = 预训练见过，污染几乎必然；这也解释了 MMLU 为什么要换代成 MMLU-Pro / GPQA / HLE（P15–P17、P61）。
 2. **Easy to Run**（P57）。讲者的原话就是拿这种“先下数据、再转数据库、再起服务”的流程当反例。
 3. **Transparent**（P67）与 **Interpretable**（P59）。只有总分，既没有误差棒与成本，也没有失败轨迹，读者无法判断 3 个点是不是噪声。
 4. **Natural**（P55）。自己编的、以“更难”为目的的题，往往不反映人真正想做的事；“为难而难”是 P55 明确点名的反面。
 
-**L2**
+</details>
+
+<details>
+<summary>L2 答案</summary>
 
 | | SWE-bench（P42） | Tau-bench（P44） |
 | --- | --- | --- |
@@ -414,11 +420,17 @@ print(json.dumps(report, ensure_ascii=False, indent=2))
 
 必然不同的是 **verification**（单测 vs 状态）和 **environment 里是否有“人”**（Tau-bench 的模拟用户本身是评测的一部分，也是方差来源）。必然相同的是：**都必须固定 harness 与尝试次数**，否则两边的数字都无法比较（P37、P65）。
 
-**L3**
+</details>
+
+<details>
+<summary>L3 答案</summary>
 
 `k=3` 的 `pass@k` 通常明显高于 `pass@1`，`stderr` 也会变小（样本变多）。关键不是数字变大，而是：**你必须先声明报的是哪一个**。如果报 `pass@k` 却在正文里写成“成功率”，那就是 P68 说的“挑最幸运的一次”。
 
-**L4**
+</details>
+
+<details>
+<summary>L4 答案</summary>
 
 一个可行答案：
 
@@ -428,6 +440,8 @@ print(json.dumps(report, ensure_ascii=False, indent=2))
 - Protocol：k=3；最大 20 轮或 5 分钟；工具白名单；禁联网；报告 pass@1、pass@3、成本、越权率。
 
 **牺牲了什么**：为了让 Easy to Verify，把“安抚得好不好”排除在分数外——这就是 Natural 与 Easy to Verify 的张力（P58）。如果业务真的在意体验，就得再叠一层 LM-as-judge 或人工抽检，并接受它带来的方差。
+
+</details>
 
 ## 12. 延伸阅读
 

@@ -302,6 +302,8 @@ def agent_loop(llm, aci: ACI, task: str) -> str:
 
 ## 8. 练习
 
+> 想单独刷题：[习题册 EXERCISES.md](EXERCISES.md)；答案在本章下一节，点开折叠查看。
+
 ### L1 识别
 
 1. 讲义把 coding agent 定义成 ReAct 的哪一种特例？环境与动作空间分别是什么（P7）？
@@ -324,21 +326,54 @@ def agent_loop(llm, aci: ACI, task: str) -> str:
 9. 你要为“把遗留 Java 单体拆成微服务”造一个基准。按第 5.2 节的五方向表，说明它落在哪个方向、复用哪一类判分，并指出它在七条性质里最可能牺牲哪两条。
 10. 假设你的 agent 在 SWE-bench Lite 上比同事低 9 个点，模型相同。给出你的排查顺序（不超过五步），每步说明看什么证据。
 
-## 9. 答案与解析
+## 9. 答案与解析（点击展开）
 
-**1.** 环境是终端，动作空间是 bash 代码（P7）。注意定义里没有“会写代码”这个条件——写代码只是改环境的手段。
+<details>
+<summary>第 1 题答案</summary>
 
-**2.** 单元测试（P31）。新问题：题目只有 164 道、面试难度（P32），且同一题模型不总写同一个解（P33），单次采样方差大，必须多次聚合。
+环境是终端，动作空间是 bash 代码（P7）。注意定义里没有“会写代码”这个条件——写代码只是改环境的手段。
 
-**3.** 同一个东西的四个名字，都是“促进模型与终端交互的界面”（P57）。差别只在语境：ACI 强调接口，harness 强调承载，scaffold 强调支架，agent 强调整体。
+</details>
 
-**4.** 限制→设计：离散单步→动作要小可回退；噪声敏感→输出截断/摘要；无 GUI→一切文本化（编辑器要有文本版）；能从人类特性获益→给它造专用界面（P55）。
+<details>
+<summary>第 2 题答案</summary>
 
-**5.** 自主性从低到高：Agentless（定位→修复→验证，零决策）< AutoCodeRover（约束搜索）< SWE-agent 系（每步决策）≈ OpenHands（更宽工具集）< SWE-Search（多轨迹树搜索，测试时算力最高）< live-SWE-agent（连工具都现场造）。注意 mini-SWE-agent 不在这根轴上——它降的是“界面厚度”，不是“自主性”。
+单元测试（P31）。新问题：题目只有 164 道、面试难度（P32），且同一题模型不总写同一个解（P33），单次采样方差大，必须多次聚合。
 
-**6.** 例：①找出 Terminal-bench 里的多步环境任务 → ②按同形态批量造任务 → ③在这些任务上 post-train → ④新模型又把老基准刷满，回到①。SWE-bench 的迭代（Verified → Multilingual → Pro → DeepSWE）就是这条循环的外显。
+</details>
 
-**7.** 关键在“报错而不是静默截断”：
+<details>
+<summary>第 3 题答案</summary>
+
+同一个东西的四个名字，都是“促进模型与终端交互的界面”（P57）。差别只在语境：ACI 强调接口，harness 强调承载，scaffold 强调支架，agent 强调整体。
+
+</details>
+
+<details>
+<summary>第 4 题答案</summary>
+
+限制→设计：离散单步→动作要小可回退；噪声敏感→输出截断/摘要；无 GUI→一切文本化（编辑器要有文本版）；能从人类特性获益→给它造专用界面（P55）。
+
+</details>
+
+<details>
+<summary>第 5 题答案</summary>
+
+自主性从低到高：Agentless（定位→修复→验证，零决策）< AutoCodeRover（约束搜索）< SWE-agent 系（每步决策）≈ OpenHands（更宽工具集）< SWE-Search（多轨迹树搜索，测试时算力最高）< live-SWE-agent（连工具都现场造）。注意 mini-SWE-agent 不在这根轴上——它降的是“界面厚度”，不是“自主性”。
+
+</details>
+
+<details>
+<summary>第 6 题答案</summary>
+
+例：①找出 Terminal-bench 里的多步环境任务 → ②按同形态批量造任务 → ③在这些任务上 post-train → ④新模型又把老基准刷满，回到①。SWE-bench 的迭代（Verified → Multilingual → Pro → DeepSWE）就是这条循环的外显。
+
+</details>
+
+<details>
+<summary>第 7 题答案</summary>
+
+关键在“报错而不是静默截断”：
 
 ```python
 def open_file(self, path, start=1, end=100):
@@ -350,11 +385,28 @@ def open_file(self, path, start=1, end=100):
 
 静默截断会让模型以为“文件就这么多”，是级联失败的经典起点（P60）。
 
-**8.** 维护 `last_error` 与 `repeat_count`，同一错误第二次出现时 `history = history[:checkpoint]`。它对应 P60 的 cascading failure：一次走错之后，后面所有步骤都在错误前提上继续。
+</details>
 
-**9.** 落在“从零写代码库”方向（P80），但判分要复用 SWE-bench 的“隐藏测试 + 仓库状态”思路，并加结构约束（服务边界、依赖方向）。最可能牺牲的是 **Easy to Run**（要起多个服务、多语言工具链）和 **Easy to Verify**（“拆得对不对”很难用测试表达，多半要退到 LM-as-judge）。
+<details>
+<summary>第 8 题答案</summary>
 
-**10.** 排查顺序建议：① 对齐协议（跑几次、最大步数、是否联网、harness 是否相同）——多数“9 个点”死在这里；② 看轨迹里有没有级联失败（P60）；③ 看是否有页级能力缺失（例如从不做定位、直接改）；④ 做 harness 消融，确认差异来自哪个旋钮（P62）；⑤ 最后才怀疑模型或 prompt。全部做完还差 9 个点，那它可能不是 bug，是你的任务分布不同。
+维护 `last_error` 与 `repeat_count`，同一错误第二次出现时 `history = history[:checkpoint]`。它对应 P60 的 cascading failure：一次走错之后，后面所有步骤都在错误前提上继续。
+
+</details>
+
+<details>
+<summary>第 9 题答案</summary>
+
+落在“从零写代码库”方向（P80），但判分要复用 SWE-bench 的“隐藏测试 + 仓库状态”思路，并加结构约束（服务边界、依赖方向）。最可能牺牲的是 **Easy to Run**（要起多个服务、多语言工具链）和 **Easy to Verify**（“拆得对不对”很难用测试表达，多半要退到 LM-as-judge）。
+
+</details>
+
+<details>
+<summary>第 10 题答案</summary>
+
+排查顺序建议：① 对齐协议（跑几次、最大步数、是否联网、harness 是否相同）——多数“9 个点”死在这里；② 看轨迹里有没有级联失败（P60）；③ 看是否有页级能力缺失（例如从不做定位、直接改）；④ 做 harness 消融，确认差异来自哪个旋钮（P62）；⑤ 最后才怀疑模型或 prompt。全部做完还差 9 个点，那它可能不是 bug，是你的任务分布不同。
+
+</details>
 
 ## 10. 延伸阅读
 

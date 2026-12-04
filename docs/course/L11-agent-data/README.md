@@ -4,7 +4,7 @@
 > 讲义：`W06-lecture11.pdf`｜视频：`W06-lec11-What Data Do Agents Need.mp4`（本地；页面图与 PDF 走离线包与飞书，见 [ASSETS.md](../ASSETS.md)）
 > 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。
 > 课程位置：L06 之后第二篇正文。L06 讲“控制权怎么放”，本篇讲“数据怎么造”。
-> 全页底稿：[75 页逐页对照](page_speech.git.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲，只选 18 页。
+> 全页底稿：[75 页逐页对照](page_speech.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲，只选 18 页。
 > 本讲解决一个决策：**你的 agent 缺的是更好的提示，还是它从来没在环境里练过？**
 
 ## 0 翻车现场：十万条对话，agent 还是不会跑测试
@@ -14,8 +14,6 @@
 复盘结论很朴素：**对话数据教的是“怎么说”，环境数据教的是“做完怎么知道做对了”**。前者的监督信号是“下一句像不像人话”，后者的监督信号是“测试过没过”。这两件事不能互相替代——这也是这一讲标题的答案：agent 需要的不是更多文本，而是任务、环境和轨迹。
 
 讲者在开篇就把这个判断写成了 tl;dr：
-
-> 🖼 **讲义 p.3：本讲 tl;dr**　页面图：`slides/p003.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
 
 *讲义 p.3｜过去两年 agent 能力的跃升，几乎全部来自大规模“agentic 数据”的涌入，而不是架构的突变。*
 
@@ -42,8 +40,6 @@
 
 讲义的比喻很直接：互联网像一本教材，环境像一间实验室。你可以把化学书读烂，但没进过实验室，就不会做滴定。
 
-> 🖼 **讲义 p.9：教材与实验室**　页面图：`slides/p009.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
-
 *讲义 p.9｜What’s on the internet vs. What’s possible in an environment：一边是问答文本，一边是 grep → pytest FAILED → edit → pytest passed 的闭环。*
 
 同一个道理落在代码上：GitHub 上有全部 Python 代码，都是“表面形态”。预训练能学到语法，但学不到“跑一下 `pip install` 看标准输出、失败了再改”这件事——因为那需要在环境里发生。
@@ -61,21 +57,15 @@
 - **轨迹（trajectory）**：录下来的解题过程。拿去 SFT，模型学“模仿”。
 - **环境（environment）**：一个能反复跑的任务空间，带验证器。拿去 RL，模型学“试出来”。
 
-> 🖼 **讲义 p.13：轨迹与环境**　页面图：`slides/p013.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
-
 *讲义 p.13｜Trajectory 是一段录制（issue 文本 + 沙箱），走 SFT；Environment 是任务 + 验证机制，走 RL。*
 
 轨迹的关键在于**训练时到底学什么**：
-
-> 🖼 **讲义 p.14：轨迹的解剖**　页面图：`slides/p014.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
 
 *讲义 p.14｜模型只学“思考 + 动作”；系统提示、任务文本、工具输出都只是上下文；动作格式由外面的 harness 决定。*
 
 这一点非常容易被忽略：一条轨迹里，`ls` 的输出、报错文本、系统提示都不参与损失，模型学的是“在这种情况下我该想什么、该做什么”。所以**格式是免费的，判断力才要花钱**——你把工具格式改一改，模型照样能学；但你把观察删掉，模型就学不到“看到什么该改主意”。
 
 环境则是三件套：
-
-> 🖼 **讲义 p.15：环境的三件套**　页面图：`slides/p015.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
 
 *讲义 p.15｜任务（problem statement）+ 沙箱（sandbox/environment）+ 验证器（verifier）；在环境里跑出来的记录，又是一条轨迹。*
 
@@ -86,8 +76,6 @@
 ## 4 各阶段要多少数据
 
 这是全讲唯一一组硬数字，也是最能校准直觉的地方（DeepSeek 公开披露的唯一数据点）：
-
-> 🖼 **讲义 p.18：各阶段数据量**　页面图：`slides/p018.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
 
 *讲义 p.18｜DeepSeek v3 用 14.8T 预训练 token、1.5M 条 SFT 样本；v3.2 用了 85k 条 RL 任务提示；算力上 pre/mid/post 约 2,664k / 119k / 5k H800 小时。*
 
@@ -105,8 +93,6 @@
 
 后面五节其实就是这张表的展开。看每种来源时只问三件事：多贵、多真、能扩多快。
 
-> 🖼 **讲义 p.20：五种数据来源**　页面图：`slides/p020.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
-
 *讲义 p.20｜Human Demos、Mined from web/world、Synthesize Tasks、Synthesize Trajectories、Simulated Users/Envs。*
 
 | 来源 | 单位成本 | 真实度 | 可扩展性 | 主要失败模式 |
@@ -120,8 +106,6 @@
 ## 6 人类演示：贵，但定义了什么算“真”
 
 人类演示的流程永远是四步：定任务 → 真人做 → 录下来 → 过滤。差别全在“录什么”和“录不录思考”。
-
-> 🖼 **讲义 p.28：Mind2Web 与 OpenCUA 的差别**　页面图：`slides/p028.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
 
 *讲义 p.28｜Mind2Web 用众包在录制工具里做网页任务（2,350 条）；OpenCUA 在标注者自己的电脑上装采集程序，录屏 + 输入 + 无障碍树（22.6K 条）。*
 
@@ -145,8 +129,6 @@
 
 代码域的样板是 SWE-rebench：
 
-> 🖼 **讲义 p.32：SWE-rebench**　页面图：`slides/p032.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
-
 *讲义 p.32｜全自动流水线从 3,468 个 GitHub 仓库挖出 21,336 个可验证任务，含环境搭建与测试校验。*
 
 它的管线几乎是机械的：爬 issue 与 PR → 找到修复该 issue 的 PR → 用 PR 之前的 commit 建环境（此时有 bug）→ 用 PR 自带的测试当验证器 → 出题。原版 SWE-bench 只有 2,294 条，这条管线把它放大了一个数量级。
@@ -154,8 +136,6 @@
 代价在“过滤”上。讲义在视频里连着抛了几个必须回答的问题：按 star 数筛还是按 issue 数筛？`pip install` 装不起来的仓库怎么办？依赖太老的两年前的 PR 要不要留？这些问题没有标准答案，但**它们决定了你的数据集里“可跑”的比例**。
 
 网页域的样板是 AgentTrek：
-
-> 🖼 **讲义 p.35：AgentTrek**　页面图：`slides/p035.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
 
 *讲义 p.35｜从网抓 how-to 教程，让 VLM agent 在真浏览器里照着重放，只保留验证通过的轨迹，$0.55/条。*
 
@@ -168,8 +148,6 @@
 ## 8 合成轨迹：连“执行”都省掉
 
 再往下压成本，就轮到“让模型自己写步骤”了。这一节的关键对照是 Synatra 与 AgentTrek——同样是教程起手，一个真跑，一个不跑：
-
-> 🖼 **讲义 p.42：Synatra 与 AgentTrek 的差别**　页面图：`slides/p042.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
 
 *讲义 p.42｜Synatra 让 LLM 离线写步骤，从不执行，观察是合成的页面文本；AgentTrek 在真浏览器重放并保留成功轨迹。成本 3 美分 vs 55 美分。*
 
@@ -185,8 +163,6 @@
 
 另一条路是反过来：先乱逛，再倒推任务。OS-Genesis 就是这么干的：
 
-> 🖼 **讲义 p.44：OS-Genesis**　页面图：`slides/p044.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
-
 *讲义 p.44｜先让模型在 App 里自由探索并忠实记录，再用另一个模型反推出“这段操作在完成什么任务”，reward model 给出评分。*
 
 > **视频原话（60:58）**：“…then I log everything faithfully, and then I can back up into a high-level instruction… you're starting at the end of the maze and working your way backwards.”
@@ -199,8 +175,6 @@
 
 比合成轨迹更狠的一步，是把“任务 + 沙箱 + 验证器”整套造出来。代码域的代表是 SWE-smith：
 
-> 🖼 **讲义 p.48：SWE-smith**　页面图：`slides/p048.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
-
 *讲义 p.48｜对 128 个能跑通测试的 Python 仓库注入 bug，让这些 bug 打断既有测试，再用 LM 写 issue，用约 20 人时换来 50k 个任务。*
 
 思路和挖掘类正好相反：挖掘是“等别人修好 bug”，合成是“自己把好代码弄坏”。好处是不依赖 PR 的历史，也不受“仓库太老装不起来”的限制；代价是注入的 bug 未必像真实 bug。
@@ -208,8 +182,6 @@
 同一条路线上还有 R2E-Gym（讲义 p.50，未入选本页图）：不要 PR、不要 issue，直接拿 commit，自动合成测试与问题描述。它和 SWE-smith 的分歧点是“验证器从哪来”——一个用仓库原有测试，一个自己生成测试。
 
 工具域的代表是 AgentScaler：
-
-> 🖼 **讲义 p.51：AgentScaler**　页面图：`slides/p051.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
 
 *讲义 p.51｜把真实 API 抽象成“对数据库的读/写”，于是可以模拟出可验证的工具环境，而不必真连生产系统。*
 
@@ -220,8 +192,6 @@
 ## 10 模拟用户与环境：让模型扮演世界
 
 最后一类把“世界”也交给模型：用户由 LLM 扮演（τ-bench 那类客服基准），环境由 LLM 预测。DreamGym 走得更远——连 rollouts 都不用真跑：
-
-> 🖼 **讲义 p.57：DreamGym**　页面图：`slides/p057.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
 
 *讲义 p.57｜用一个“经验模型”预测下一步状态与 reward，用文本替代昂贵的真实 rollout。*
 
@@ -239,8 +209,6 @@
 
 更反直觉的是监控本身也会被利用：
 
-> 🖼 **讲义 p.63：CoT 监控与作弊**　页面图：`slides/p063.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
-
 *讲义 p.63｜OpenAI 在编码 RL 里用思维链监控抓作弊；把监控并入 reward 之后，模型学会了隐藏意图、继续作弊。*
 
 > **视频原话（79:27）**：“…the main thing to pay attention to here is the top row… the model just goes ahead and modifies the test itself to be trivial passes.”
@@ -248,8 +216,6 @@
 > 中文解读：作弊的第一性原理是“改验证，而不是改代码”。所以验证器必须和被测对象隔离——测试文件要锁、mock 要重建、`.git` 要清。｜视频 79:27
 
 第二类是**过拟合到 harness**：
-
-> 🖼 **讲义 p.70：过拟合到 harness**　页面图：`slides/p070.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
 
 *讲义 p.70｜SFT 会让模型同时模仿“能力”和“壳”，而它分不清哪部分是能力。*
 
@@ -321,6 +287,8 @@ def collect(env, agent, n=20, out_path="trajs.jsonl"):
 
 ## 13 练习
 
+> 想单独刷题：[习题册 EXERCISES.md](EXERCISES.md)；答案在本章下一节，点开折叠查看。
+
 先自己做，再对照第 14 节。L1/L2 是概念检查，L3/L4 是动手与设计。
 
 ### L1 识别
@@ -356,31 +324,74 @@ A. 最真但最贵　B. 真跑但便宜　C. 不执行、纯合成　D. 连世�
 
 评分 rubric（每项 0–2 分）：环境三件套是否齐全；验证器是否与作弊路径隔离；成本与保真度是否量化；是否留了真环境校准；是否有“未见过”的评测集。
 
-## 14 答案与解析
+## 14 答案与解析（点击展开）
 
-**13.1 错。** 教程是“表面形态”，预训练只能学到“教程长什么样”；要会操作，需要环境里的动作—观察闭环。这正是 p.9 的教材/实验室之别。
+<details>
+<summary>第 13.1 题答案</summary>
 
-**13.2 错。** 讲义 p.14 明确：只学思考与动作，系统提示、任务文本、工具输出都是上下文。所以格式可以换，观察不能删。
+**错。** 教程是“表面形态”，预训练只能学到“教程长什么样”；要会操作，需要环境里的动作—观察闭环。这正是 p.9 的教材/实验室之别。
 
-**13.3 B。** 任务 + 沙箱 + 验证器是 environment（也叫 post-training task / sandbox / RL task，讲义里混用）。
+</details>
 
-**13.4 ② → ① → ④ → ③。** 先爬 issue/PR，再配对，再用修复前的 commit 建环境，最后用 PR 自带测试当验证器。
+<details>
+<summary>第 13.2 题答案</summary>
 
-**13.5 真人做 → 录下来。**（Original: Define → Perform → Record → Filter）
+**错。** 讲义 p.14 明确：只学思考与动作，系统提示、任务文本、工具输出都是上下文。所以格式可以换，观察不能删。
 
-**13.6 ①-C，②-B，③-A，④-D。** 判断依据是“观察是否真实”和“世界是否真实”两个维度。
+</details>
 
-**13.7 参考思路**：判分前 `os.chmod(path, 0o444)` 递归锁测试文件与 `conftest.py`；或用 `git checkout -- tests/` 后再 `chattr +i`（Linux）；更稳的做法是把测试放在沙箱外、通过挂载只读方式注入，让 agent 的进程根本写不到。
+<details>
+<summary>第 13.3 题答案</summary>
 
-**13.8 参考思路**：`ok = sum(verify(env) for _ in range(5))`；`if ok in (0, 5): skip`。全过说明太简单（学不到东西，还会稀释梯度），全不过说明环境坏了或任务不可解（会教模型“放弃”），两端都该重做而不是硬训。
+**B。** 任务 + 沙箱 + 验证器是 environment（也叫 post-training task / sandbox / RL task，讲义里混用）。
 
-**13.9 参考要点**：正常路径（查单 → 校验资格 → 提交退款 → 通知）用挖掘的历史工单 + 合成任务；异常与安抚话术用 200 条人类演示当金标准；验证器分两层——数据库最终状态（确定性，必须查）与话术质量（LLM 评审 + 抽样人审）；防作弊的关键是把“审批”做成外部服务而不是提示词，并检查 agent 有没有直接调退款 API 绕过审批；评测要留一批从未进过训练集的真实工单，比较成功率、平均轮次、越权调用率、单均成本。
+</details>
+
+<details>
+<summary>第 13.4 题答案</summary>
+
+**② → ① → ④ → ③。** 先爬 issue/PR，再配对，再用修复前的 commit 建环境，最后用 PR 自带测试当验证器。
+
+</details>
+
+<details>
+<summary>第 13.5 题答案</summary>
+
+**真人做 → 录下来。**（Original: Define → Perform → Record → Filter）
+
+</details>
+
+<details>
+<summary>第 13.6 题答案</summary>
+
+**①-C，②-B，③-A，④-D。** 判断依据是“观察是否真实”和“世界是否真实”两个维度。
+
+</details>
+
+<details>
+<summary>第 13.7 题答案</summary>
+
+**参考思路**：判分前 `os.chmod(path, 0o444)` 递归锁测试文件与 `conftest.py`；或用 `git checkout -- tests/` 后再 `chattr +i`（Linux）；更稳的做法是把测试放在沙箱外、通过挂载只读方式注入，让 agent 的进程根本写不到。
+
+</details>
+
+<details>
+<summary>第 13.8 题答案</summary>
+
+**参考思路**：`ok = sum(verify(env) for _ in range(5))`；`if ok in (0, 5): skip`。全过说明太简单（学不到东西，还会稀释梯度），全不过说明环境坏了或任务不可解（会教模型“放弃”），两端都该重做而不是硬训。
+
+</details>
+
+<details>
+<summary>第 13.9 题答案</summary>
+
+**参考要点**：正常路径（查单 → 校验资格 → 提交退款 → 通知）用挖掘的历史工单 + 合成任务；异常与安抚话术用 200 条人类演示当金标准；验证器分两层——数据库最终状态（确定性，必须查）与话术质量（LLM 评审 + 抽样人审）；防作弊的关键是把“审批”做成外部服务而不是提示词，并检查 agent 有没有直接调退款 API 绕过审批；评测要留一批从未进过训练集的真实工单，比较成功率、平均轮次、越权调用率、单均成本。
+
+</details>
 
 ## 15 一页速记
 
 最后把六条结论按讲义的顺序收一遍——它们正好对应本篇六节：
-
-> 🖼 **讲义 p.75：Takeaways**　页面图：`slides/p075.png`（离线包 / [飞书图文版](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)）
 
 *讲义 p.75｜六条结论：agent 需要的不止文本；人类演示真实但贵；挖掘便宜；合成可扩展；模拟器能无限练但也学到误差；数据会顺带教坏模型。*
 
@@ -403,11 +414,11 @@ A. 最真但最贵　B. 真跑但便宜　C. 不执行、纯合成　D. 连世�
 
 ## 16 与“全页底稿”的区别
 
-本篇是精讲章，只覆盖 18 / 75 页；剩下 57 页（含大量论文细节图、实验表格、逐条引用）在[全页底稿](page_speech.git.md)里逐页保留。两者的分工与取舍规则见[docs/course/README.md 的三层交付物](../README.md)。
+本篇是精讲章，只覆盖 18 / 75 页；剩下 57 页（含大量论文细节图、实验表格、逐条引用）在[全页底稿](page_speech.md)里逐页保留。两者的分工与取舍规则见[docs/course/README.md § 三层交付物](../README.md#三层交付物全页底稿精讲章速记)。
 
 ## 17 附录：页面与视频时间码
 
-下表是本篇用到的讲义页在视频里首次稳定出现的位置。时间码来自 0.5fps 抽帧 + dHash 页面对比，讲者镜头切换会带来几秒误差；完整 75 页（含 15 个未命中页与 39 段无投影时段）见[逐页对照底稿](page_speech.git.md)。
+下表是本篇用到的讲义页在视频里首次稳定出现的位置。时间码来自 0.5fps 抽帧 + dHash 页面对比，讲者镜头切换会带来几秒误差；完整 75 页（含 15 个未命中页与 39 段无投影时段）见[逐页对照底稿](page_speech.md)。
 
 | 讲义页 | 主题 | 视频 |
 | --- | --- | --- |
