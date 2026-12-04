@@ -31,11 +31,10 @@ docs/
       page_index.git.md     该讲文字版（无图，仓库版）
       page_index.md         该讲图文版（离线包提供，不入库）
       slides/pNNN.png       拆页图（离线包提供，不入库）
-scripts/tools/              离线包与仓库维护脚本（入库，四个文件）
+scripts/tools/              离线包落位与打包脚本（入库，三个文件）
   setup-assets.ps1          Windows 一键落位
   setup-assets.sh           macOS/Linux 一键落位
   pack-assets.ps1           重新打离线包
-  push.ps1                  维护者推送（.env 凭据，免账号弹窗）
 ```
 
 每个周文档的结构固定为：本周概览表 → 本周资料（飞书存档链接）→ 逐讲（中文导读 / 官方英文摘要 / 讲义与视频 / 必读 / 补充阅读）→ 本周节点。讲义 PDF、论文与视频本体放在飞书 Drive，仓库只留索引。
@@ -92,9 +91,9 @@ scripts/tools/              离线包与仓库维护脚本（入库，四个文�
 
 GitHub 固定 `kwchg0901`、Gitee 固定 `chg0901`。凭据只放在仓库根的 `.env`（已 gitignore，模板见 [`.env.example`](.env.example)），不写进 `.git/config`，也不进 git。
 
-```powershell
-pwsh scripts/tools/push.ps1            # 一次推双仓
-pwsh scripts/tools/push.ps1 -DryRun    # 只验证认证
-```
+推送脚本是维护者本机私有的（`scripts/push.ps1`，位于 `.gitignore` 排除区，不入库）：从 `.env` 读凭据注入 URL，并用 `-c credential.helper=` 关掉 Windows 凭据管理器，因此不会再弹选账号窗口；Gitee 自动走直连（`NO_PROXY`），GitHub 走系统代理。其他凭据（CI token、图床等）同样加进 `.env`，`.env.*` 已整体忽略，只保留 `.env.example` 入库。
 
-脚本用 `-c credential.helper=` 关掉了 Windows 凭据管理器，因此不会再弹选账号窗口；Gitee 自动走直连（`NO_PROXY`），GitHub 走系统代理。其他凭据（CI token、图床等）同样加进 `.env`，`.env.*` 已整体忽略，只保留 `.env.example` 入库。
+```powershell
+pwsh scripts/push.ps1            # 一次推双仓
+pwsh scripts/push.ps1 -DryRun    # 只验证认证
+```
