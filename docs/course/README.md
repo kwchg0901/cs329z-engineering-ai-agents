@@ -40,6 +40,15 @@
 
 > 已知缺口：L14 没有 PDF；L15–L19 没有视频；目前只有 L06、L11 做过 ASR。
 
+## 两条交付通道（别混）
+
+| 通道 | 放什么 | 不放什么 |
+| --- | --- | --- |
+| GitHub / Gitee | Markdown、`tools/` 落位脚本、`page_index.git.md`（无图） | `scripts/`、`slides/` 页面图、`*.json` 中间产物、`page_index.md` 图文版 |
+| 飞书云空间 | 在线文档（含页面图）、`W05-lecture09.pdf` 等原始资料 | — |
+
+飞书侧由 `scripts/sync_course_feishu.py` 统一推送：正文里的 `![](slides/pNNN.png)` 会被改写成 `@./slides/pNNN.png`，由 CLI 上传后插入图片；同一篇重复执行是原地覆盖，不会新建副本。映射记在 `docs/course/feishu-map.json`。
+
 ## 链接口径（踩过的坑）
 
 - 仓库里的文档（`page-index.md`、`*/page_index.git.md`）只写**绝对地址**：仓库链接用 GitHub blob、本地用 `file:///D:/...`。相对路径在飞书、微信里必然是死链。
