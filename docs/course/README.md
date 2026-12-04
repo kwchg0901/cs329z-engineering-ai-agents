@@ -83,7 +83,7 @@
 - `scripts/transcribe.py`：faster-whisper 本地转写（CPU int8）；L06 已转完 76.8 分钟。
 - `scripts/merge_transcript.py`：把带时间戳的转写合并回 `lecture.json`。
 - `scripts/align_page_speech.py`：按“页面每次出现”对齐讲稿，生成 `page_speech.md/json/html`。
-- `scripts/build_course_pages.py`：批量渲染所有 PDF，生成每讲 `page_index.md` / `page_index.git.md` 和总索引。
+- `scripts/build_course_pages.py`：批量渲染所有 PDF，生成每讲 `page_index.md` / `page_index.git.md` 和总索引。**默认只补缺、不覆盖已有产物**；要按 PDF 重新推导页标题（会覆盖人工校订结果）需显式加 `--refresh-index`。
 
 ## 重新生成
 
@@ -108,7 +108,7 @@ python scripts/align_page_speech.py \
   --transcript _work/l06.transcript.json \
   --out docs/course/L06-design-patterns
 
-# 其余 16 份讲义：批量生成全页底稿与总索引
+# 其余 16 份讲义：批量生成全页底稿与总索引（只补缺，不动已存在的产物）
 python scripts/build_course_pages.py
 ```
 

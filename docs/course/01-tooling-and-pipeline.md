@@ -69,9 +69,11 @@ python scripts/align_page_speech.py \
   --out docs/course/L06-design-patterns \
   --video-url https://youtu.be/JC_pLC5EX_w
 
-# 其余讲义：批量生成所有页面的 Markdown 底稿与总索引
+# 其余讲义：批量生成所有页面的 Markdown 底稿与总索引（只补缺，不动已存在的产物）
 python scripts/build_course_pages.py
 ```
+
+> `page_index*.md` 的页标题是用 PDF 文本启发式取的，之后经人工校订。重跑脚本默认**跳过已存在的产物**，只有加 `--refresh-index` 才会整体重算（会覆盖校订结果）。
 
 产出分三层：
 
