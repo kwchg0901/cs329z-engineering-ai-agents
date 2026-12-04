@@ -34,9 +34,10 @@
 | S3 压缩 | 按目标体积反推码率 | `course-material-archive/scripts/encode_for_cloud.py` | 每条 ≤110MB，<20MB 判残缺 |
 | S4 归档 | 串行上传 + manifest | `bulk_upload.py` | manifest 键集 = 期望集，无缺无重 |
 | S5 页图 | PDF → 1920px PNG | `course-notes-rebuild/scripts/render_pdf_pages.py` | 页数 = PDF 页数，命名连续 |
-| S6 转写对齐 | ASR + dHash 页面时间轴 | `extract_lecture.py` / `align_page_speech.py` | 每处引用能跳回秒数 |
-| S7 写作 | 中文导读 + 英文摘要 + 页码锚点 | 人工 + `build_course_pages.py` | 五块结构齐、锚点可核对 |
-| S8 发布 | 仓库无图版 + 飞书图文版 | `scripts/sync.py --feishu` + 打包 | 双远端一致、飞书与 md 结构一致 |
+| S6 转写对齐 | ASR + 视觉 dHash 时间轴 + 文本 TF-IDF 回补 | `extract_lecture.py` → `align_pages_by_text.py` → `align_page_speech.py` | 每处引用能跳回秒数；无投影时长为 0 量级 |
+| S7 写作（底稿） | 每页：图 + 标题 + 原文 + 讲稿 + 页前页后语境 | `build_course_pages.py` | 每页有归属，`page_index.git.md` 可 clone 直读 |
+| S7.5 写作（精讲章） | 12–20 页选页讲透 + 取舍表 + 课堂未讲标注 | 人工，模板见技能 `references/jingjiang-chapter.md` | A/B/C 页数相加 = 总页数；超限有声明 |
+| S8 发布 | 仓库无图版 + 飞书图文版 | `scripts/sync_course_feishu.py --only <key>` + 打包 | 双远端一致、飞书与 md 结构一致 |
 | S9 质量门 | 图引用、裂图、链接回检 | `audit_md_images.py` + 人工回检 | 三断言全绿（见下） |
 
 ## 三、四条体积与质量口径（全部来自实测）
@@ -84,3 +85,22 @@ git rev-parse HEAD origin/main && git rev-parse gitee/master    # 3) 双远端�
 | 记忆 `feedback_parallel_sessions_same_repo` | 五层 `memory/system/` | 同仓多会话提交纪律 |
 
 两条技能按「素材入库 vs 内容生产」分工，不合并；规则与记忆提供跨项目可迁的约束与事实。
+
+## 八、踩坑与判据（L11 → L13 → L18 实测累积）
+
+这一节只写"下次还会踩"的东西，每条给判据和处置，不给故事。
+
+| # | 现象 | 判据 | 处置 |
+|---|---|---|---|
+| 1 | 视觉对齐大面积落空 | 视频帧里投影只在画面角落、带梯形；最近页 dHash 距离 20+ | 走文本通道（TF-IDF + 单调 Viterbi），别继续调阈值；L13 实测 48/71 → 53/71，无投影 49.7 → 0.4 分钟 |
+| 2 | 一句讲稿挂到两页 | 同一 ASR 句出现在相邻两页的 `during` | 对齐时扣除已由视觉确认的区间，一句只归一次 |
+| 3 | 页标题被焊成两段 | `"Motivation Making tasks…"` | 连接词按整词判断（`"on"` 不是 `"Motivation"` 的后缀）；段落首行 ≥6 词、以冒号结尾的标签行、过短行一律不接 |
+| 4 | 总索引只剩一讲 | `01-page-index.md` 只有单行 | `--only N` 只写分讲索引；总索引永远全量重建，写错立刻 `git checkout --` 还原 |
+| 5 | 改了生成逻辑但 md 不变 | 输出与代码不同步 | 短路条件必须 `if not args.force and os.path.exists(...)`，否则 `--force` 形同虚设 |
+| 6 | ASR 长跑被环境切换杀掉 | 日志停在 `N segs @ X min` | `Start-Process -WindowStyle Hidden` 起独立进程，`.out/.err` 分日志，按行数判进度 |
+| 7 | 飞书推送失败/截断 | 单次块数或图片数超限 | 按 8 图一块分批，先图文版后无图版 |
+| 8 | `feishu-map.json` 里自己的条目消失 | 并行会话整文件覆盖 | 补写用 `setdefault` 幂等脚本，写完立刻 `json.load` 校验 |
+| 9 | 提交把别人的改动带进来 | `git status` 出现非自己路径的 `M`/`A` | `git commit -- <自己的路径>`，禁裸 `git commit` |
+| 10 | 精讲章退化成底稿缩写 | 通篇"P1…P84"，没有一处判据 | 按 A/B/C 三层选页，每处展开必须留下表/代码/自检问句 |
+
+回归验证：`python scripts/verify_course_pages.py` 应报 `bad=0`、`git_bad=0`；页数总和与 `01-page-index.md` 一致。
