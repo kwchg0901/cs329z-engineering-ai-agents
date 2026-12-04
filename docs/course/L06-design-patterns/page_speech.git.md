@@ -109,7 +109,7 @@
 
 ### P01 — Agent Design Patterns and Scaffolds
 
-页面图：`slides/p001.png`（本地，不入库）｜飞书见全页底稿 P01
+页面图：`slides/p001.png`（本地）｜飞书图文版 P001
 
 > 讲义文字（节选）：Agent Design Patterns and Scaffolds Diyi Yang, Michael Ryan, John Yang CS329Z: Engineering AI Agents
 
@@ -117,7 +117,7 @@
 
 ### P02 — Announcements
 
-页面图：`slides/p002.png`（本地，不入库）｜飞书见全页底稿 P02
+页面图：`slides/p002.png`（本地）｜飞书图文版 P002
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Announcements • Google credit submissions are due ASAP.  Do this today if you haven’t  yet!  Details on Ed.  • Please be careful about ICLR submission format.  We will be mostly  lenient about this proposal, but will enforce for midpoint/final reports.  • Homework 1 is 
 
@@ -125,7 +125,7 @@
 
 ### P03 — （图示页）
 
-页面图：`slides/p003.png`（本地，不入库）｜飞书见全页底稿 P03
+页面图：`slides/p003.png`（本地）｜飞书图文版 P003
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://refactoring.guru/design-patterns/singleton
 
@@ -143,7 +143,7 @@
 
 ### P04 — Martin Fowler — author of “Patterns of Enterprise Application Architecture”
 
-页面图：`slides/p004.png`（本地，不入库）｜飞书见全页底稿 P04
+页面图：`slides/p004.png`（本地）｜飞书图文版 P004
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Martin Fowler — author of “Patterns of Enterprise Application Architecture” “Patterns are half-baked—meaning you  always have to finish them yourself and  adapt them to your own environment.”
 
@@ -155,7 +155,7 @@
 
 ### P05 — When building an agent system you
 
-页面图：`slides/p005.png`（本地，不入库）｜飞书见全页底稿 P05
+页面图：`slides/p005.png`（本地）｜飞书图文版 P005
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents When building an agent system you  must make many design decisions.  Today we’ll introduce design patterns.  In practice you will customize your  solutions.
 
@@ -167,7 +167,7 @@
 
 ### P06 — Learning Objectives
 
-页面图：`slides/p006.png`（本地，不入库）｜飞书见全页底稿 P06
+页面图：`slides/p006.png`（本地）｜飞书图文版 P006
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Learning Objectives • Define common design patterns for workflows and agents.  • Compare and Contrast different design patterns for context  management for agents.  • Analyze the design decisions present in a production agent harness  (e.g. Pi)
 
@@ -179,7 +179,7 @@
 
 ### P07 — Lecture Overview
 
-页面图：`slides/p007.png`（本地，不入库）｜飞书见全页底稿 P07
+页面图：`slides/p007.png`（本地）｜飞书图文版 P007
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Lecture Overview • Review: Workflows vs Agents (5 minutes)  • Workflow Design Patterns (15 minutes)  • Agent Design Patterns: Reasoning/Acting (20 minutes)  • Agent Design Patterns: Context (20 minutes)  • Case Study: Pi (10 minutes)
 
@@ -191,7 +191,7 @@
 
 ### P08 — Review: Workflows and Agents
 
-页面图：`slides/p008.png`（本地，不入库）｜飞书见全页底稿 P08
+页面图：`slides/p008.png`（本地）｜飞书图文版 P008
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Review: Workflows and Agents Workflows vs Agents Workflow Designs Reasoning Designs Context Designs Case Study
 
@@ -199,7 +199,7 @@
 
 ### P09 — Where does the control flow lie?
 
-页面图：`slides/p009.png`（本地，不入库）｜飞书见全页底稿 P09
+页面图：`slides/p009.png`（本地）｜飞书图文版 P009
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Where does the control flow lie? Model Workflow or  Compound AI System Agent Small part of  a larger  system Logic and  Orchestration  Lies in the  Program Control flow  is role of the  AI Model GPT-6 Sol  Claude Fable 5.1 Ex)  Email Categorizer  News feed summarizer Ex
 
@@ -211,7 +211,7 @@
 
 ### P10 — Where does the control flow lie?
 
-页面图：`slides/p010.png`（本地，不入库）｜飞书见全页底稿 P10
+页面图：`slides/p010.png`（本地）｜飞书图文版 P010
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Where does the control flow lie? Image Credit: https://www.langchain.com/blog/how-to- think-about-agent-frameworks • Workflows are more predictable than  agents because the control flow lies  in the program logic.  • Agents are more adaptable/flexible  than workflows be
 
@@ -223,7 +223,7 @@
 
 ### P11 — Workflows vs Agents (Example)
 
-页面图：`slides/p011.png`（本地，不入库）｜飞书见全页底稿 P11
+页面图：`slides/p011.png`（本地）｜飞书图文版 P011
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Workflows vs Agents (Example)
 
@@ -235,7 +235,7 @@
 
 ### P12 — Workflows vs Agents
 
-页面图：`slides/p012.png`（本地，不入库）｜飞书见全页底稿 P12
+页面图：`slides/p012.png`（本地）｜飞书图文版 P012
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Workflows vs Agents Workflows Agents Control Flow Code LLM Adaptation Fixed (programmed) branches,  routes, and loops Chooses next step based on  observations Best Fit Tasks with a clear, repeatable  structure Tasks requiring exploration and  flexible decisions Example 
 
@@ -247,7 +247,7 @@
 
 ### P13 — Workflow Design Patterns
 
-页面图：`slides/p013.png`（本地，不入库）｜飞书见全页底稿 P13
+页面图：`slides/p013.png`（本地）｜飞书图文版 P013
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Workflow Design Patterns Workflows vs Agents Workflow Designs Reasoning Designs Context Designs Case Study
 
@@ -255,7 +255,7 @@
 
 ### P14 — Anthropic Workflow Taxonomy
 
-页面图：`slides/p014.png`（本地，不入库）｜飞书见全页底稿 P14
+页面图：`slides/p014.png`（本地）｜飞书图文版 P014
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Anthropic Workflow Taxonomy https://www.anthropic.com/engineering/building-effective-agents
 
@@ -267,7 +267,7 @@
 
 ### P15 — Workflow Design Patterns
 
-页面图：`slides/p015.png`（本地，不入库）｜飞书见全页底稿 P15
+页面图：`slides/p015.png`（本地）｜飞书图文版 P015
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Workflow Design Patterns • Prompt Chaining: Decomposing the problem into smaller steps.  • Routing: Route the task to appropriate LLM.  • Parallelization: Divide the work amongst multiple threads.  • Orchestrator-Workers: Identify subtasks and dispatch workers to comple
 
@@ -279,7 +279,7 @@
 
 ### P16 — Prompt Chaining
 
-页面图：`slides/p016.png`（本地，不入库）｜飞书见全页底稿 P16
+页面图：`slides/p016.png`（本地）｜飞书图文版 P016
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Prompt Chaining Image Credit: https://www.anthropic.com/engineering/building-effective-agents • Decompose a larger task into a series of smaller steps  • Trades off latency for accuracy  • Useful when a task is complicated and can benefit from decomposition
 
@@ -303,7 +303,7 @@
 
 ### P17 — Routing
 
-页面图：`slides/p017.png`（本地，不入库）｜飞书见全页底稿 P17
+页面图：`slides/p017.png`（本地）｜飞书图文版 P017
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://www.anthropic.com/engineering/building-effective-agents • Classify an input and route it to the appropriate LLM (could vary on  model or prompt to handle different cases)  • Helps when a complex task has several categories that could help to  proce
 
@@ -321,7 +321,7 @@
 
 ### P18 — Parallelization
 
-页面图：`slides/p018.png`（本地，不入库）｜飞书见全页底稿 P18
+页面图：`slides/p018.png`（本地）｜飞书图文版 P018
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://www.anthropic.com/engineering/building-effective-agents • Sectioning: Splitting up parallel independent work (e.g. flagging a query  as safe/unsafe while simultaneously processing that query)  • Voting: Inference-time scaling where you process the 
 
@@ -339,7 +339,7 @@
 
 ### P19 — Orchestrator-Workers
 
-页面图：`slides/p019.png`（本地，不入库）｜飞书见全页底稿 P19
+页面图：`slides/p019.png`（本地）｜飞书图文版 P019
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://www.anthropic.com/engineering/building-effective-agents • One LLM dynamically breaks down tasks and delegates to worker LLMs  • Useful when it is difficult to anticipate the nature and number of  subtasks needed  • Similar to parallelization but in
 
@@ -357,7 +357,7 @@
 
 ### P20 — Evaluator-Optimizer
 
-页面图：`slides/p020.png`（本地，不入库）｜飞书见全页底稿 P20
+页面图：`slides/p020.png`（本地）｜飞书图文版 P020
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://www.anthropic.com/engineering/building-effective-agents • One LLM generates the response and another provides evaluation and  feedback in a loop.  • Two necessary conditions: (1) Clear articulable feedback and (2) an LLM  is capable of providing th
 
@@ -369,7 +369,7 @@
 
 ### P21 — Composition of Workflow Patterns
 
-页面图：`slides/p021.png`（本地，不入库）｜飞书见全页底稿 P21
+页面图：`slides/p021.png`（本地）｜飞书图文版 P021
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Composition of Workflow Patterns Real systems are compositions of these basic patterns.
 
@@ -381,7 +381,7 @@
 
 ### P22 — Example: STORM
 
-页面图：`slides/p022.png`（本地，不入库）｜飞书见全页底稿 P22
+页面图：`slides/p022.png`（本地）｜飞书图文版 P022
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://github.com/stanford-oval/storm/tree/NAACL-2024-code-backup Example: STORM
 
@@ -393,7 +393,7 @@
 
 ### P23 — Example: STORM
 
-页面图：`slides/p023.png`（本地，不入库）｜飞书见全页底稿 P23
+页面图：`slides/p023.png`（本地）｜飞书图文版 P023
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2402.14207 Example: STORM
 
@@ -411,7 +411,7 @@
 
 ### P24 — Example: STORM
 
-页面图：`slides/p024.png`（本地，不入库）｜飞书见全页底稿 P24
+页面图：`slides/p024.png`（本地）｜飞书图文版 P024
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2402.14207 Example: STORM Approximately “Evaluator-Optimizer” Prompt Chaining Parallelization Orchestrator-Workers* *This is close to parallelization in this instance
 
@@ -453,7 +453,7 @@
 
 ### P25 — Example: STORM
 
-页面图：`slides/p025.png`（本地，不入库）｜飞书见全页底稿 P25
+页面图：`slides/p025.png`（本地）｜飞书图文版 P025
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2402.14207 Example: STORM
 
@@ -465,7 +465,7 @@
 
 ### P26 — Archon: An Architecture Search Framework for
 
-页面图：`slides/p026.png`（本地，不入库）｜飞书见全页底稿 P26
+页面图：`slides/p026.png`（本地）｜飞书图文版 P026
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2409.15254 Archon: An Architecture Search Framework for  Inference-Time Techniques
 
@@ -477,7 +477,7 @@
 
 ### P27 — Archon
 
-页面图：`slides/p027.png`（本地，不入库）｜飞书见全页底稿 P27
+页面图：`slides/p027.png`（本地）｜飞书图文版 P027
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Table Credit: https://arxiv.org/pdf/2409.15254 Archon output
 
@@ -495,7 +495,7 @@
 
 ### P28 — Archon
 
-页面图：`slides/p028.png`（本地，不入库）｜飞书见全页底稿 P28
+页面图：`slides/p028.png`（本地）｜飞书图文版 P028
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2409.15254 Archon
 
@@ -513,7 +513,7 @@
 
 ### P29 — Archon
 
-页面图：`slides/p029.png`（本地，不入库）｜飞书见全页底稿 P29
+页面图：`slides/p029.png`（本地）｜飞书图文版 P029
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2409.15254 Archon
 
@@ -525,7 +525,7 @@
 
 ### P30 — Recap
 
-页面图：`slides/p030.png`（本地，不入库）｜飞书见全页底稿 P30
+页面图：`slides/p030.png`（本地）｜飞书图文版 P030
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2409.15254 Recap • Workflows are simpler to reproduce and  debug than agents  • We covered five common workflow patterns:  prompt chaining, routing, parallelization,  orchestrator-workers, and evaluator- optimizer  • In practice real 
 
@@ -537,7 +537,7 @@
 
 ### P31 — Agent Design Patterns:
 
-页面图：`slides/p031.png`（本地，不入库）｜飞书见全页底稿 P31
+页面图：`slides/p031.png`（本地）｜飞书图文版 P031
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Agent Design Patterns:  Reasoning/Acting Workflows vs Agents Workflow Designs Reasoning Designs Context Designs Case Study
 
@@ -545,7 +545,7 @@
 
 ### P32 — Agents
 
-页面图：`slides/p032.png`（本地，不入库）｜飞书见全页底稿 P32
+页面图：`slides/p032.png`（本地）｜飞书图文版 P032
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Agents Image Credit: https://www.anthropic.com/engineering/building-effective-agents In addition to the tools themselves we  need to design *how* the LLM reasons  and interacts with the environment.
 
@@ -557,7 +557,7 @@
 
 ### P33 — ReAct (2023)
 
-页面图：`slides/p033.png`（本地，不入库）｜飞书见全页底稿 P33
+页面图：`slides/p033.png`（本地）｜飞书图文版 P033
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents ReAct (2023) Key Insight: reason before taking actions
 
@@ -565,7 +565,7 @@
 
 ### P34 — ReAct: Reason + Act
 
-页面图：`slides/p034.png`（本地，不入库）｜飞书见全页底稿 P34
+页面图：`slides/p034.png`（本地）｜飞书图文版 P034
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2210.03629 ReAct: Reason + Act
 
@@ -577,7 +577,7 @@
 
 ### P35 — ReAct: Finetuning for Agents
 
-页面图：`slides/p035.png`（本地，不入库）｜飞书见全页底稿 P35
+页面图：`slides/p035.png`（本地）｜飞书图文版 P035
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2210.03629 ReAct: Finetuning for Agents Interestingly, the original paper found that you need to fine-tune for best performance.   Now fine-tuning models to act as agents is common practice during post-training.
 
@@ -589,7 +589,7 @@
 
 ### P36 — ReAct: Importance of Reasoning
 
-页面图：`slides/p036.png`（本地，不入库）｜飞书见全页底稿 P36
+页面图：`slides/p036.png`（本地）｜飞书图文版 P036
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Table Credit: https://arxiv.org/pdf/2210.03629 ReAct: Importance of Reasoning • Useful to reason before taking  actions.  • Including thoughts before actions is  still very common today.
 
@@ -601,7 +601,7 @@
 
 ### P37 — Reflexion (2023)
 
-页面图：`slides/p037.png`（本地，不入库）｜飞书见全页底稿 P37
+页面图：`slides/p037.png`（本地）｜飞书图文版 P037
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Reflexion (2023) Key Insight: self-reflection is useful
 
@@ -613,7 +613,7 @@
 
 ### P38 — Reflexion: Algorithm
 
-页面图：`slides/p038.png`（本地，不入库）｜飞书见全页底稿 P38
+页面图：`slides/p038.png`（本地）｜飞书图文版 P038
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2303.11366 Reflexion: Algorithm Key Insight: Turn Evaluations/Reflections into “Memory” (context) for the actor LLM.
 
@@ -625,7 +625,7 @@
 
 ### P39 — Reflexion: Example Trajectories
 
-页面图：`slides/p039.png`（本地，不入库）｜飞书见全页底稿 P39
+页面图：`slides/p039.png`（本地）｜飞书图文版 P039
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2303.11366 Reflexion: Example Trajectories
 
@@ -637,7 +637,7 @@
 
 ### P40 — Reflexion
 
-页面图：`slides/p040.png`（本地，不入库）｜飞书见全页底稿 P40
+页面图：`slides/p040.png`（本地）｜飞书图文版 P040
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2303.11366 Reflexion Reflexion improves accuracy over trials It’s the LLM reflection that helps, not  just the past trajectories
 
@@ -655,7 +655,7 @@
 
 ### P41 — Limitations of Self-Reflection
 
-页面图：`slides/p041.png`（本地，不入库）｜飞书见全页底稿 P41
+页面图：`slides/p041.png`（本地）｜飞书图文版 P041
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Table Credit: https://arxiv.org/pdf/2310.01798 Limitations of Self-Reflection • When asking an LLM to evaluate it’s  own responses it leads to decreased  performance.  • Reflexion gets around this by using  external environment feedback.  • This finding pre-dates reason
 
@@ -667,7 +667,7 @@
 
 ### P42 — CRITIC (2024)
 
-页面图：`slides/p042.png`（本地，不入库）｜飞书见全页底稿 P42
+页面图：`slides/p042.png`（本地）｜飞书图文版 P042
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Table Credit: https://arxiv.org/pdf/2310.01798 CRITIC (2024) Adding External Tools to the Verifier is useful! (Make an agentic verifier)
 
@@ -679,7 +679,7 @@
 
 ### P43 — CodeAct (2024)
 
-页面图：`slides/p043.png`（本地，不入库）｜飞书见全页底稿 P43
+页面图：`slides/p043.png`（本地）｜飞书图文版 P043
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents CodeAct (2024) Key Insight: code is the right form factor for actions
 
@@ -691,7 +691,7 @@
 
 ### P44 — JSON Actions
 
-页面图：`slides/p044.png`（本地，不入库）｜飞书见全页底稿 P44
+页面图：`slides/p044.png`（本地）｜飞书图文版 P044
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2402.01030 JSON Actions Instruction:   Determine the most  cost-effective country  to purchase the  smartphone model  “CodeAct1”.  The  countries to consider  are the USA, Japan,  Germany, and India.
 
@@ -703,7 +703,7 @@
 
 ### P45 — Code Actions
 
-页面图：`slides/p045.png`（本地，不入库）｜飞书见全页底稿 P45
+页面图：`slides/p045.png`（本地）｜飞书图文版 P045
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2402.01030 Code Actions Instruction:   Determine the most  cost-effective country  to purchase the  smartphone model  “CodeAct 1”.  The  countries to consider  are the USA, Japan,  Germany, and India. Japan 904.0 “CodeAct 1”, country)
 
@@ -715,7 +715,7 @@
 
 ### P46 — CodeAct: More Accurate and More Efficient
 
-页面图：`slides/p046.png`（本地，不入库）｜飞书见全页底稿 P46
+页面图：`slides/p046.png`（本地）｜飞书图文版 P046
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents CodeAct: More Accurate and More Efficient Image Credit: https://arxiv.org/pdf/2402.01030 Code as Action has a higher success rate and accomplishes tasks in fewer turns.
 
@@ -727,7 +727,7 @@
 
 ### P47 — Planning then executing
 
-页面图：`slides/p047.png`（本地，不入库）｜飞书见全页底稿 P47
+页面图：`slides/p047.png`（本地）｜飞书图文版 P047
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Planning then executing Key Insight: planning enables turning agent action execution back into workflows
 
@@ -739,7 +739,7 @@
 
 ### P48 — ReWOO: Reasoning WithOut Observation (2023)
 
-页面图：`slides/p048.png`（本地，不入库）｜飞书见全页底稿 P48
+页面图：`slides/p048.png`（本地）｜飞书图文版 P048
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2305.18323 ReWOO: Reasoning WithOut Observation (2023)
 
@@ -751,7 +751,7 @@
 
 ### P49 — ReWOO
 
-页面图：`slides/p049.png`（本地，不入库）｜飞书见全页底稿 P49
+页面图：`slides/p049.png`（本地）｜飞书图文版 P049
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2305.18323 ReWOO Planning, then executing enables higher accuracy with fewer tokens
 
@@ -763,7 +763,7 @@
 
 ### P50 — LLMCompiler (2024)
 
-页面图：`slides/p050.png`（本地，不入库）｜飞书见全页底稿 P50
+页面图：`slides/p050.png`（本地）｜飞书图文版 P050
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2312.04511 LLMCompiler (2024) Differences from ReWOO:  Parallel Execution and Dynamic Replanning
 
@@ -781,7 +781,7 @@
 
 ### P51 — LLMCompiler
 
-页面图：`slides/p051.png`（本地，不入库）｜飞书见全页底稿 P51
+页面图：`slides/p051.png`（本地）｜飞书图文版 P051
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2312.04511 LLMCompiler
 
@@ -793,7 +793,7 @@
 
 ### P52 — LLMCompiler
 
-页面图：`slides/p052.png`（本地，不入库）｜飞书见全页底稿 P52
+页面图：`slides/p052.png`（本地）｜飞书图文版 P052
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2312.04511 LLMCompiler
 
@@ -805,7 +805,7 @@
 
 ### P53 — Recap
 
-页面图：`slides/p053.png`（本地，不入库）｜飞书见全页底稿 P53
+页面图：`slides/p053.png`（本地）｜飞书图文版 P053
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Recap
 
@@ -813,7 +813,7 @@
 
 ### P54 — Recap
 
-页面图：`slides/p054.png`（本地，不入库）｜飞书见全页底稿 P54
+页面图：`slides/p054.png`（本地）｜飞书图文版 P054
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2409.15254 Recap • ReAct: Reasoning before acting is useful.  • Reflexion: Self-reflection is incorporated into  the reasoning today.  • CodeAct: Code is a good form factor for  actions.  • ReWOO/LLMCompiler: Compiling  workflows is p
 
@@ -825,7 +825,7 @@
 
 ### P55 — Agent Design Patterns:
 
-页面图：`slides/p055.png`（本地，不入库）｜飞书见全页底稿 P55
+页面图：`slides/p055.png`（本地）｜飞书图文版 P055
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Agent Design Patterns:  Context Management Workflows vs Agents Workflow Designs Reasoning Designs Context Designs Case Study
 
@@ -833,7 +833,7 @@
 
 ### P56 — Agents: Context
 
-页面图：`slides/p056.png`（本地，不入库）｜飞书见全页底稿 P56
+页面图：`slides/p056.png`（本地）｜飞书图文版 P056
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Agents: Context Image Credit: https://www.anthropic.com/engineering/building-effective-agents Context  Manager
 
@@ -845,7 +845,7 @@
 
 ### P57 — Context Engineering
 
-页面图：`slides/p057.png`（本地，不入库）｜飞书见全页底稿 P57
+页面图：`slides/p057.png`（本地）｜飞书图文版 P057
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Context Engineering Image Credit: https://www.anthropic.com/engineering/ effective-context-engineering-for-ai-agents
 
@@ -853,7 +853,7 @@
 
 ### P58 — （图示页）
 
-页面图：`slides/p058.png`（本地，不入库）｜飞书见全页底稿 P58
+页面图：`slides/p058.png`（本地）｜飞书图文版 P058
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://github.com/gkamradt/needle-in-a-haystack
 
@@ -865,7 +865,7 @@
 
 ### P59 — Context Engineering: Principles
 
-页面图：`slides/p059.png`（本地，不入库）｜飞书见全页底稿 P59
+页面图：`slides/p059.png`（本地）｜飞书图文版 P059
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://github.com/gkamradt/needle-in-a-haystack Context Engineering: Principles Focus the Context Preserve Continuity • Keep only what you need for the  task at hand in the context  window.  • The entire history does not need  to be in the context.  • Exc
 
@@ -883,7 +883,7 @@
 
 ### P60 — Context Management Patterns
 
-页面图：`slides/p060.png`（本地，不入库）｜飞书见全页底稿 P60
+页面图：`slides/p060.png`（本地）｜飞书图文版 P060
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Context Management Patterns
 
@@ -891,7 +891,7 @@
 
 ### P61 — Context Patterns Overview
 
-页面图：`slides/p061.png`（本地，不入库）｜飞书见全页底稿 P61
+页面图：`slides/p061.png`（本地）｜飞书图文版 P061
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Context Patterns Overview • Persistent Event Log: Rebuild the context from the system events  • Memory Offloading: Store knowledge to memory to enable pruning  • Compaction: Summarizing prior context into a compressed description  • Observation Masking: Hiding/truncatin
 
@@ -903,7 +903,7 @@
 
 ### P62 — Persistent Event Log: OpenHands
 
-页面图：`slides/p062.png`（本地，不入库）｜飞书见全页底稿 P62
+页面图：`slides/p062.png`（本地）｜飞书图文版 P062
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Persistent Event Log: OpenHands Image Credit: https://arxiv.org/pdf/2407.16741v3
 
@@ -915,7 +915,7 @@
 
 ### P63 — be changed.  The event log history can be immutable (append only).
 
-页面图：`slides/p063.png`（本地，不入库）｜飞书见全页底稿 P63
+页面图：`slides/p063.png`（本地）｜飞书图文版 P063
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://docs.openhands.dev/sdk/arch/events • Everything gets preserved exactly as it happened even if the LLM input must  be changed.  The event log history can be immutable (append only).  • For every call to the LLM the input is reconstructed from the ev
 
@@ -927,7 +927,7 @@
 
 ### P64 — Memory Offloading: MemGPT
 
-页面图：`slides/p064.png`（本地，不入库）｜飞书见全页底稿 P64
+页面图：`slides/p064.png`（本地）｜飞书图文版 P064
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Memory Offloading: MemGPT Storing things to memory or files frees up parts of the context to prune Image Credit: https://arxiv.org/pdf/2310.08560
 
@@ -939,7 +939,7 @@
 
 ### P65 — Compaction
 
-页面图：`slides/p065.png`（本地，不入库）｜飞书见全页底稿 P65
+页面图：`slides/p065.png`（本地）｜飞书图文版 P065
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Compaction • Have the LLM summarize prior  reasoning, action, observation  instances.  • Compress the history into fewer  tokens.  • Can be helpful for the  compaction itself to be agentic.
 
@@ -951,7 +951,7 @@
 
 ### P66 — Observation Masking
 
-页面图：`slides/p066.png`（本地，不入库）｜飞书见全页底稿 P66
+页面图：`slides/p066.png`（本地）｜飞书图文版 P066
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Observation Masking Image Credit: https://arxiv.org/pdf/2508.21433v3
 
@@ -963,7 +963,7 @@
 
 ### P67 — Observation Masking
 
-页面图：`slides/p067.png`（本地，不入库）｜飞书见全页底稿 P67
+页面图：`slides/p067.png`（本地）｜飞书图文版 P067
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2508.21433v3 Observation Masking • Instead of having an LLM  compact the context into a  summary you can take old  observations and truncate them.  • Especially useful for coding  agents where the observations  can be quite long.
 
@@ -975,7 +975,7 @@
 
 ### P68 — Observation Masking
 
-页面图：`slides/p068.png`（本地，不入库）｜飞书见全页底稿 P68
+页面图：`slides/p068.png`（本地）｜飞书图文版 P068
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://arxiv.org/pdf/2508.21433v3 Observation Masking
 
@@ -987,7 +987,7 @@
 
 ### P69 — Context Isolation
 
-页面图：`slides/p069.png`（本地，不入库）｜飞书见全页底稿 P69
+页面图：`slides/p069.png`（本地）｜飞书图文版 P069
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Context Isolation Image Credit: https://www.langchain.com/blog/context-engineering-for-agents
 
@@ -999,7 +999,7 @@
 
 ### P70 — Context Isolation: Progressive Disclosure
 
-页面图：`slides/p070.png`（本地，不入库）｜飞书见全页底稿 P70
+页面图：`slides/p070.png`（本地）｜飞书图文版 P070
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Context Isolation: Progressive Disclosure Image Credit: https://www.anthropic.com/engineering/ equipping-agents-for-the-real-world-with-agent-skills You don’t need all tools  and context in the initial  prompt, you can disclose  things later as needed  (e.g. skill files
 
@@ -1011,7 +1011,7 @@
 
 ### P71 — Context Management
 
-页面图：`slides/p071.png`（本地，不入库）｜飞书见全页底稿 P71
+页面图：`slides/p071.png`（本地）｜飞书图文版 P071
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Context Management NOTE: These strategies are all compatible.  You can  first offload knowledge to memory then compact the  context.  You can both use an event log to build the  context and truncate the observations.  Real systems  are combinations of many or all of the
 
@@ -1023,7 +1023,7 @@
 
 ### P72 — Recap
 
-页面图：`slides/p072.png`（本地，不入库）｜飞书见全页底稿 P72
+页面图：`slides/p072.png`（本地）｜飞书图文版 P072
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Recap
 
@@ -1031,7 +1031,7 @@
 
 ### P73 — Context Management Taxonomy
 
-页面图：`slides/p073.png`（本地，不入库）｜飞书见全页底稿 P73
+页面图：`slides/p073.png`（本地）｜飞书图文版 P073
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Context Management Taxonomy Image Credit: https://www.langchain.com/blog/context-engineering-for-agents
 
@@ -1043,7 +1043,7 @@
 
 ### P74 — Context Management Taxonomy
 
-页面图：`slides/p074.png`（本地，不入库）｜飞书见全页底稿 P74
+页面图：`slides/p074.png`（本地）｜飞书图文版 P074
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Context Management Taxonomy Image Credit: https://www.langchain.com/blog/context-engineering-for-agents This Wednesday Next Monday
 
@@ -1055,7 +1055,7 @@
 
 ### P75 — Recap
 
-页面图：`slides/p075.png`（本地，不入库）｜飞书见全页底稿 P75
+页面图：`slides/p075.png`（本地）｜飞书图文版 P075
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Image Credit: https://www.anthropic.com/engineering/building-effective-agents Recap • Event Logs, Memory, Compaction,  Observation Masking, and Context Isolation  make up a few key design patterns for  context management.  • Real systems combine these patterns  together
 
@@ -1067,7 +1067,7 @@
 
 ### P76 — Case Study: Pi
 
-页面图：`slides/p076.png`（本地，不入库）｜飞书见全页底稿 P76
+页面图：`slides/p076.png`（本地）｜飞书图文版 P076
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Case Study: Pi Workflows vs Agents Workflow Designs Reasoning Designs Context Designs Case Study
 
@@ -1075,7 +1075,7 @@
 
 ### P77 — Pi Minimalist Agent Harness
 
-页面图：`slides/p077.png`（本地，不入库）｜飞书见全页底稿 P77
+页面图：`slides/p077.png`（本地）｜飞书图文版 P077
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Pi Minimalist Agent Harness
 
@@ -1083,7 +1083,7 @@
 
 ### P78 — Pi Design Philosophy
 
-页面图：`slides/p078.png`（本地，不入库）｜飞书见全页底稿 P78
+页面图：`slides/p078.png`（本地）｜飞书图文版 P078
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Pi Design Philosophy “Pi is a minimal agent harness. Adapt Pi to your workflows, not the other way around.” Pi is an extremely basic harness and people build tons of extensions on top to add all  the features of other mainstream harnesses. Things Pi is lacking:  • No Su
 
@@ -1095,7 +1095,7 @@
 
 ### P79 — Pi Tools
 
-页面图：`slides/p079.png`（本地，不入库）｜飞书见全页底稿 P79
+页面图：`slides/p079.png`（本地）｜飞书图文版 P079
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Pi Tools • Only read, bash, edit,  and write are enabled  by default.  • Minimal tool bloat.  • All other tools are  subsets of bash. Image Credit: https://pi.dev/docs/latest/cli#tools
 
@@ -1107,7 +1107,7 @@
 
 ### P80 — Pi Agent Loop
 
-页面图：`slides/p080.png`（本地，不入库）｜飞书见全页底稿 P80
+页面图：`slides/p080.png`（本地）｜飞书图文版 P080
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Pi Agent Loop Pi has a ReAct style loop of reasoning before acting on JSON tool calls. Context is built as a tree, and you can return to a prior branch to continue a  different thread of the conversation.
 
@@ -1119,7 +1119,7 @@
 
 ### P81 — Pi Context Management
 
-页面图：`slides/p081.png`（本地，不入库）｜飞书见全页底稿 P81
+页面图：`slides/p081.png`（本地）｜飞书图文版 P081
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Pi Context Management Image Credit: https://pi.dev/docs/latest/compaction 1. Event Log to LLM Input Conversion 2. Progressive Disclosure through Skill Files 3. Compaction
 
@@ -1131,7 +1131,7 @@
 
 ### P82 — Pi Safety
 
-页面图：`slides/p082.png`（本地，不入库）｜飞书见全页底稿 P82
+页面图：`slides/p082.png`（本地）｜飞书图文版 P082
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Pi Safety Pi runs at the same permissions as the process, and  has no popups to ask for permission, so consider it  always on auto-mode with no protections.
 
@@ -1143,7 +1143,7 @@
 
 ### P83 — Recap
 
-页面图：`slides/p083.png`（本地，不入库）｜飞书见全页底稿 P83
+页面图：`slides/p083.png`（本地）｜飞书图文版 P083
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Recap • Pi is designed to be a minimalist harness.  • The community has built several extensions.  • The default tools are bash, read, write, and  edit.  • Pi is a ReAct style agent.  • Context is managed through event logs,  progressive disclosure, and compaction.  • P
 
@@ -1155,7 +1155,7 @@
 
 ### P84 — Summary
 
-页面图：`slides/p084.png`（本地，不入库）｜飞书见全页底稿 P84
+页面图：`slides/p084.png`（本地）｜飞书图文版 P084
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Summary Workflows vs Agents Workflow Designs Reasoning Designs Context Designs Case Study
 
@@ -1163,7 +1163,7 @@
 
 ### P85 — Summary
 
-页面图：`slides/p085.png`（本地，不入库）｜飞书见全页底稿 P85
+页面图：`slides/p085.png`（本地）｜飞书图文版 P085
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Summary • Review: Workflows vs Agents   • Workflow Design Patterns   • Agent Design Patterns: Reasoning/Acting  • Agent Design Patterns: Context  • Case Study: Pi
 
@@ -1175,7 +1175,7 @@
 
 ### P86 — Remember to come to class Wednesday
 
-页面图：`slides/p086.png`（本地，不入库）｜飞书见全页底稿 P86
+页面图：`slides/p086.png`（本地）｜飞书图文版 P086
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Remember to come to class Wednesday  where we will talk about Memory!
 
