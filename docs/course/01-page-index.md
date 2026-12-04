@@ -25,7 +25,7 @@
 | L10 | 客座讲座：Terminal-Bench<br>Guest Lecture: Terminal-Bench | 64 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L10-terminal-bench/page_index.git.md) | 待建 | 有 | — |
 | L11 | Agent 需要什么样的数据<br>What Data Do Agents Need? | 75 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) · [精讲章](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) | 有 | 有 |
 | L12 | 数据选择与质量<br>Data Selection & Quality | 70 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L12-data-selection/page_index.git.md) | 待建 | 有 | — |
-| L13 | 评测基础与基准设计<br>Evaluation Fundamentals & Benchmark Design | 71 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) | 有 | — |
+| L13 | 评测基础与基准设计<br>Evaluation Fundamentals & Benchmark Design | 71 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh) · [全页底稿](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) | 有 | 有 |
 | L15 | LLM-as-Judge 与评测基础设施<br>LLM-as-Judge & Evaluation Infrastructure | 88 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L15-llm-as-judge/page_index.git.md) | 待建 | 有 | — |
 | L17 | Agent 安全与护栏<br>Agent Safety & Guardrails | 64 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L17-safety/page_index.git.md) | 待建 | 有 | — |
 | L18 | 编码与软件 Agent<br>Coding & Software Agents | 84 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L18-coding-agents/page_index.git.md) | 待建 | 有 | — |
@@ -43,6 +43,7 @@
 | L11 全页底稿：75 页逐页讲稿对齐 | [Cb3JdrdCZomeyBxJWRgcTcI3nVh](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) |
 | L01 全页底稿：71 页逐页索引（图文版） | [CAHFdA34DoVGhdxUZBycWBIQnGL](https://my.feishu.cn/docx/CAHFdA34DoVGhdxUZBycWBIQnGL) |
 | L11 精讲章：Agent 需要什么样的数据（轨迹、环境与五种采集策略） | [LYyPdl4Yno6QrWxMumKcc58LnHh](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) |
+| L13 精讲章：评测基础与基准设计（基准的坑与可信分数） | [FAQfdcovZo8hcRxtaACcP2VWnlh](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh) |
 | L13 全页底稿：71 页逐页讲稿对齐 | [I24rd2zOCoreLJxZCmwcmHMIneh](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) |
 
 ## 说明
