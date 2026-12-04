@@ -45,6 +45,15 @@ docs/
 | W11 | 第11周 · 编码 Agent 与主动式 Agent | [飞书](https://my.feishu.cn/docx/TI8AdyWwfozsOCxguL9c951LnMh) ｜ [md](docs/weeks/W11-coding-and-proactive-agents.md) |
 | W12 | 期末 · Demo Day 与最终交付 | [飞书](https://my.feishu.cn/docx/I2Sodg6uzoUe60xU5NJcNmD1nDf) ｜ [md](docs/weeks/W12-final-demo-day.md) |
 
+## 同步脚本
+
+```bash
+python scripts/sync.py            # 重新抓取官网，重建 docs/ 下的 Markdown
+python scripts/sync.py --feishu   # 重建后按 docs/feishu-map.json 回写飞书同名文档
+```
+
+脚本按官网当前课表重建每周文档，飞书文档 URL 不变；新增讲义、视频或截止日期后跑一次即可。`docs/feishu-map.json` 保存每篇文档的标题、URL 与 document_id。
+
 ## 使用约定
 
 - Markdown 是唯一内容源：先在 `docs/` 修改，再回写对应的飞书文档，避免两边各改一半。

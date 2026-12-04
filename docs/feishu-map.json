@@ -1,0 +1,68 @@
+{
+  "W01": {
+    "title": "W01 第1周 · 基础与全景：什么是 Agentic 系统",
+    "url": "https://my.feishu.cn/docx/BxqGdgY9Uosl6wxxrQBck7lMnsd",
+    "document_id": "BxqGdgY9Uosl6wxxrQBck7lMnsd"
+  },
+  "W02": {
+    "title": "W02 第2周 · LLM 构建基础与 RAG",
+    "url": "https://my.feishu.cn/docx/SI33dFfecoZAeBxgtH1cZkMLnhe",
+    "document_id": "SI33dFfecoZAeBxgtH1cZkMLnhe"
+  },
+  "W03": {
+    "title": "W03 第3周 · 工具调用与框架编排",
+    "url": "https://my.feishu.cn/docx/CJXJdlrTEoXUGcxP7UwcSOEJn2f",
+    "document_id": "CJXJdlrTEoXUGcxP7UwcSOEJn2f"
+  },
+  "W04": {
+    "title": "W04 第4周 · 设计模式与记忆架构",
+    "url": "https://my.feishu.cn/docx/Rvfedqw5YoeODYxTXQGcTBWnnxb",
+    "document_id": "Rvfedqw5YoeODYxTXQGcTBWnnxb"
+  },
+  "W05": {
+    "title": "W05 第5周 · 多智能体与优化",
+    "url": "https://my.feishu.cn/docx/TT12dWeAvoXaMMxmKLTcCLLfnGd",
+    "document_id": "TT12dWeAvoXaMMxmKLTcCLLfnGd"
+  },
+  "W06": {
+    "title": "W06 第6周 · Terminal-Bench 客座与 Agent 数据",
+    "url": "https://my.feishu.cn/docx/MRywdXqBHo5dV4x5mIWcduXInJd",
+    "document_id": "MRywdXqBHo5dV4x5mIWcduXInJd"
+  },
+  "W07": {
+    "title": "W07 第7周 · 数据选择与评测基础",
+    "url": "https://my.feishu.cn/docx/H5MxdsAkooPeB7x9p4scWlCAn7g",
+    "document_id": "H5MxdsAkooPeB7x9p4scWlCAn7g"
+  },
+  "W08": {
+    "title": "W08 第8周 · 吴恩达对话与 LLM-as-Judge",
+    "url": "https://my.feishu.cn/docx/N0vWdRGUJo6GANxY4kucR9S8nuh",
+    "document_id": "N0vWdRGUJo6GANxY4kucR9S8nuh"
+  },
+  "W09": {
+    "title": "W09 第9周 · SWE-bench 客座与 Agent 安全",
+    "url": "https://my.feishu.cn/docx/XDhldSm4XoAWQHx1Eurcd5c6ndg",
+    "document_id": "XDhldSm4XoAWQHx1Eurcd5c6ndg"
+  },
+  "W10": {
+    "title": "W10 第10周 · 感恩节停课",
+    "url": "https://my.feishu.cn/docx/VceYdkuJUo6DD9xU73kc8pHfnXb",
+    "document_id": "VceYdkuJUo6DD9xU73kc8pHfnXb"
+  },
+  "W11": {
+    "title": "W11 第11周 · 编码 Agent 与主动式 Agent",
+    "url": "https://my.feishu.cn/docx/TI8AdyWwfozsOCxguL9c951LnMh",
+    "document_id": "TI8AdyWwfozsOCxguL9c951LnMh"
+  },
+  "W12": {
+    "title": "W12 期末 · Demo Day 与最终交付",
+    "url": "https://my.feishu.cn/docx/I2Sodg6uzoUe60xU5NJcNmD1nDf",
+    "document_id": "I2Sodg6uzoUe60xU5NJcNmD1nDf"
+  },
+  "__whitepaper__": {
+    "title": "CS329 白皮书",
+    "url": "https://my.feishu.cn/docx/GFDFdx7TLoZ3Krxoj7FcTfGenkf",
+    "document_id": "GFDFdx7TLoZ3Krxoj7FcTfGenkf"
+  },
+  "__folder__": "XuqUfLJNNllM6DdHRx0cugw4ngf"
+}
