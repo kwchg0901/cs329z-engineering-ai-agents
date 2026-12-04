@@ -1,0 +1,49 @@
+# 全页底稿总索引 · CS329 中文进阶课
+
+> Page-by-page Index · CS329: Engineering AI Agents (Chinese Remake)
+
+**入口**：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/page-index.md) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents/blob/main/docs/course/page-index.md)
+
+> 每一讲对应一份**全页底稿**：PDF 的每一页都有标题、文字节选和批注位。
+> 「全页底稿」= 提交到仓库的 `page_index.git.md`：无图片语法、不会裂图，链接是仓库绝对地址，在 GitHub/Gitee/飞书里都能直接点。
+> 页面图（`slides/pNNN.png`）版权归 Stanford 及课程作者，不随公开仓库分发。
+
+- 讲义：17 份｜合计 1491 页
+- 精讲章：目前只有 L06；其余讲次待写。
+
+| 讲 | 标题（中文 / English） | 页数 | 全页底稿 | 飞书 | 视频 | 精讲章 |
+| --- | --- | --- | --- | --- | --- | --- |
+| L01 | 导论：什么是 Agentic 系统<br>Introduction — What Are Agentic Systems? | 71 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L01-introduction/page_index.git.md) | 待建 | 有 | — |
+| L02 | 面向构建者的 LLM 内部机制<br>LLMs for Builders | 176 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L02-llms-for-builders/page_index.git.md) | 待建 | 有 | — |
+| L03 | 检索增强生成（RAG）<br>Retrieval-Augmented Generation (RAG) | 63 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L03-rag/page_index.git.md) | 待建 | 有 | — |
+| L04 | 工具使用与函数调用<br>Tool Use & Function Calling | 68 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L04-tool-use/page_index.git.md) | 待建 | 有 | — |
+| L05 | 框架与编排<br>Frameworks & Orchestration | 132 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L05-frameworks/page_index.git.md) | 待建 | 有 | — |
+| L06 | Agent 设计模式与脚手架<br>Agent Design Patterns & Scaffolds | 86 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_speech.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) · [全页底稿](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) | 有 | 有 |
+| L07 | Agent 记忆架构<br>Agent Memory Architectures | 103 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L07-memory/page_index.git.md) | 待建 | 有 | — |
+| L08 | 多智能体系统<br>Multi-Agent Systems | 92 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L08-multi-agent/page_index.git.md) | 待建 | 有 | — |
+| L09 | 优化<br>Optimization | 125 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L09-optimization/page_index.git.md) | 待建 | 有 | — |
+| L10 | 客座讲座：Terminal-Bench<br>Guest Lecture: Terminal-Bench | 64 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L10-terminal-bench/page_index.git.md) | 待建 | 有 | — |
+| L11 | Agent 需要什么样的数据<br>What Data Do Agents Need? | 75 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_index.git.md) | 待建 | 有 | — |
+| L12 | 数据选择与质量<br>Data Selection & Quality | 70 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L12-data-selection/page_index.git.md) | 待建 | 有 | — |
+| L13 | 评测基础与基准设计<br>Evaluation Fundamentals & Benchmark Design | 71 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/page_index.git.md) | 待建 | 有 | — |
+| L15 | LLM-as-Judge 与评测基础设施<br>LLM-as-Judge & Evaluation Infrastructure | 88 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L15-llm-as-judge/page_index.git.md) | 待建 | 有 | — |
+| L17 | Agent 安全与护栏<br>Agent Safety & Guardrails | 64 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L17-safety/page_index.git.md) | 待建 | 有 | — |
+| L18 | 编码与软件 Agent<br>Coding & Software Agents | 84 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L18-coding-agents/page_index.git.md) | 待建 | 有 | — |
+| L19 | 主动式 Agent<br>Proactive Agents | 59 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L19-proactive-agents/page_index.git.md) | 待建 | — | — |
+
+## 飞书文档
+
+| 文档 | 链接 |
+| --- | --- |
+| 00 课程改造方案：Agent 工程进阶 | [QGEWdoDEjon6erxKkL0c689nnXc](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc) |
+| CS329 中文进阶课 · 总目录 | [KLGZdrQRboNixxxoSZ8c3p5fn2m](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m) |
+| 01 视频→讲义→笔记：工具选型与抽取流水线 | [QOcJdLTB5oXEuvxKdxXc2cZxnad](https://my.feishu.cn/docx/QOcJdLTB5oXEuvxKdxXc2cZxnad) |
+| 02 全页底稿总索引（17 份讲义 / 1491 页） | [BSbEdOp4KoueWpx7ig3c4L6cnpe](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) |
+| L06 精讲章：Agent 设计模式（控制权、行动与上下文） | [Z2y8duZjsoUjiOxgVqHcuouvn0d](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) |
+| L06 全页底稿：86 页逐页讲稿对齐 | [MxMedwAZuogjyRxLCiGcBAren5e](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) |
+
+## 说明
+
+- 「全页底稿」列只给仓库里的 `page_index.git.md`：无图片语法，手机上点开也不会裂图；链接写的是仓库绝对地址，在飞书、微信、Issue 里都能直接点。
+- 页面图（`slides/pNNN.png`）不随仓库分发（版权归 Stanford 及作者）；老版本里指向 `page_index.md` 和相对路径的链接，在别人的机器上必然是裂图/死链，已全部替换。
+- 「飞书」列是该讲的飞书在线文档；没有发布过的写「待建」。
