@@ -22,10 +22,13 @@
 **官网摘要（原文）**：Ryan Marten and Alex Shaw (Laude Institute), co-creators of Terminal-Bench, on benchmarking how well AI agents accomplish real-world tasks in a terminal environment.
 
 
-**课程材料**
+**讲者**
 
 - Ryan Marten：https://ryanmarten.com
 - Alex Shaw：https://www.alexgshaw.com
+
+**课程材料**
+
 - Slides：https://web.stanford.edu/class/cs329z/slides/lecture10.pdf
 - Video：https://youtu.be/7GW-9ug2nvw
 

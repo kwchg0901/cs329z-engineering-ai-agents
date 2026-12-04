@@ -170,9 +170,14 @@ def build_week(week, schedule, deadlines):
             out.append(f"**导读**：{GIST[l['title']]}\n")
         if l["desc"]:
             out.append(f"**官网摘要（原文）**：{l['desc']}\n")
-        out += ["", "**课程材料**\n"]
-        if l["links"]:
-            out += [f"- {x['label']}：{x['href']}" for x in l["links"]]
+        mats = [x for x in l["links"] if x["label"] in ("Slides", "Video", "Code")]
+        people = [x for x in l["links"] if x["label"] not in ("Slides", "Video", "Code")]
+        out.append("")
+        if people:
+            out += ["**讲者**\n"] + [f"- {x['label']}：{x['href']}" for x in people] + [""]
+        out.append("**课程材料**\n")
+        if mats:
+            out += [f"- {x['label']}：{x['href']}" for x in mats]
         else:
             out.append("- 官网暂未发布讲义或视频")
         out.append("")

@@ -22,10 +22,13 @@
 **官网摘要（原文）**：Carlos Jimenez and Alexander Wettig (Anthropic), creators of SWE-bench, on the evolution and future of evaluations for coding capabilities and beyond.
 
 
-**课程材料**
+**讲者**
 
 - Carlos Jimenez：https://www.carlosejimenez.com
 - Alexander Wettig：https://codecreator.github.io
+
+**课程材料**
+
 - Video：https://youtu.be/heiGKFgvJvk
 
 **必读 Readings**

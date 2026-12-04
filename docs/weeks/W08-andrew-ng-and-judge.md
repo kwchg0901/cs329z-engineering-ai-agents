@@ -22,9 +22,12 @@
 **官网摘要（原文）**：A fireside chat with Andrew Ng, hosted by Diyi Yang. Professor Ng is the founder of DeepLearning.AI, co-founder of Coursera, founding lead of Google Brain, and an Adjunct Professor of Computer Science at Stanford.
 
 
-**课程材料**
+**讲者**
 
 - Andrew Ng：https://www.andrewng.org
+
+**课程材料**
+
 - Video：https://youtu.be/aDHf1r6ZZRA
 
 ## 第2讲｜LLM-as-Judge 与评测基础设施（Wed Nov 11）
