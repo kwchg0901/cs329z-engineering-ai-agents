@@ -8,7 +8,7 @@
 | 文档 | 内容 | 飞书正本 |
 | --- | --- | --- |
 | [00-blueprint.md](00-blueprint.md) | 课程定位、受众、模块地图、单章模板、练习体系、验收标准 | [飞书](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc) |
-| [page-index.md](page-index.md) | **全页底稿总索引**（仓库版）：每讲页数、底稿链接、视频/讲稿状态；只放仓库绝对链接 | [飞书](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) |
+| [01-page-index.md](01-page-index.md) | **全页底稿总索引**（仓库版）：每讲页数、底稿链接、视频/讲稿状态；只放仓库绝对链接 | [飞书](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) |
 | [L06-design-patterns/README.md](L06-design-patterns/README.md) | 示范精讲章：控制权、五种工作流、推理模式、上下文工程、Pi 案例 | [飞书](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) |
 | [L06-design-patterns/page_speech.git.md](L06-design-patterns/page_speech.git.md) | L06 全页底稿（文字版）：86 页讲义原文 + 视频原话，不含图片语法 | [飞书](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) |
 | [L11-agent-data/README.md](L11-agent-data/README.md) | 精讲章：轨迹 vs 环境、五种采集策略、reward hacking 与 harness 过拟合 | [飞书](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) |
@@ -67,7 +67,7 @@
 
 ## 链接口径（踩过的坑）
 
-- 仓库里的文档（`page-index.md`、`*/page_index.git.md`）只写**绝对地址**：仓库链接用 GitHub blob、本地用 `file:///D:/...`。相对路径在飞书、微信里必然是死链。
+- 仓库里的文档（`01-page-index.md`、`*/page_index.git.md`）只写**绝对地址**：仓库链接用 GitHub blob、本地用 `file:///D:/...`。相对路径在飞书、微信里必然是死链。
 - 「图文版」的页面图走 `slides/pNNN.png`，只有本机存在；公开仓库里请不要链它，否则别人点开就是一排裂图。
 - 「文字版」刻意不写任何图片语法，页面图只写成一行文本（本地路径 + 飞书页号），所以在 GitHub/Gitee 上永远不裂。
 

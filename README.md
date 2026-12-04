@@ -31,7 +31,6 @@ docs/
       page_index.git.md     该讲文字版（无图，仓库版）
       page_index.md         该讲图文版（离线包提供，不入库）
       slides/pNNN.png       拆页图（离线包提供，不入库）
-tools/                      离线包的落位与打包工具（用法见各文件头注释）
 ```
 
 每个周文档的结构固定为：本周概览表 → 本周资料（飞书存档链接）→ 逐讲（中文导读 / 官方英文摘要 / 讲义与视频 / 必读 / 补充阅读）→ 本周节点。讲义 PDF、论文与视频本体放在飞书 Drive，仓库只留索引。
@@ -61,7 +60,7 @@ tools/                      离线包的落位与打包工具（用法见各文�
 | --- | --- | --- |
 | 总目录 | [CS329 中文进阶课](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m) | [README.md](docs/course/README.md) |
 | 00 改造方案 | [00 课程改造方案](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc) | [00-blueprint.md](docs/course/00-blueprint.md) |
-| 02 全页底稿索引 | [全页底稿总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) | [page-index.md](docs/course/page-index.md) |
+| 01 全页底稿索引 | [全页底稿总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) | [01-page-index.md](docs/course/01-page-index.md) |
 | L06 精讲章 | [L06 精讲章](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) | [L06-design-patterns/README.md](docs/course/L06-design-patterns/README.md) |
 | L06 全页底稿 | [L06 全页底稿（86 页）](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) | [page_speech.git.md](docs/course/L06-design-patterns/page_speech.git.md) |
 | L11 全页底稿 | [L11 全页底稿（75 页）](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) | [page_speech.git.md](docs/course/L11-agent-data/page_speech.git.md) |
@@ -72,7 +71,7 @@ tools/                      离线包的落位与打包工具（用法见各文�
 
 仓库**永远不提交**页面图、PDF、视频（`.gitignore` 已排除 `*.png` / `*.pdf` / `*.mp4` 与 `docs/course/*/slides/`）。想看带图版就装离线包：下载 zip 后在仓库根目录解压即可，`docs/course/<讲>/page_index.md` 里的 `![](slides/pNNN.png)` 就能正常显示。
 
-`tools/` 下另有一键落位工具（Windows 与 macOS/Linux 各一份），会跳过已存在项、只补被 `.gitignore` 排除的素材；用法见文件头注释。
+整包解压是最省事的做法；包内结构镜像仓库路径，不会覆盖仓库里已跟踪的文件。
 
 - 包内结构、单讲取用、打包约定：见 [docs/course/ASSETS.md](docs/course/ASSETS.md)
 - 不想装包也可以从飞书单取：L06 页面图见 [飞书文件夹](https://my.feishu.cn/drive/folder/XXr0fZEcblw14wdi8YBcvsDHnwg)，L11 页面图见 [飞书文件夹](https://my.feishu.cn/drive/folder/J85cfiUnolko9mdqOguczZhwn31)，单讲离线包：[L06（12.3 MB）](https://my.feishu.cn/file/N3mYbOUAtonJSGx8YhjceTovn8f)、[L11（17.6 MB）](https://my.feishu.cn/file/WkjlbD8bToySvHxu1wzceY7Fnmh)，全部讲义 PDF 见上方「01 Slides 讲义」

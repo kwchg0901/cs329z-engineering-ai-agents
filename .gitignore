@@ -37,7 +37,10 @@ docs/course/*/page_index.md
 docs/course/*/README.images.md
 # 带页面图的逐页底稿同理：本机/飞书用 page_speech.md，仓库收 page_speech.git.md
 docs/course/*/page_speech.md
-docs/course/page-index.local.md
+docs/course/01-page-index.local.md
 .feishu_payload.md
 __pycache__/
 *.pyc
+# 工具脚本只留本地（scripts/tools/），仓库与飞书只放文档
+/tools/
+

@@ -40,7 +40,7 @@
     "url": "https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh",
     "document_id": "Cb3JdrdCZomeyBxJWRgcTcI3nVh",
     "source": "L11-agent-data/page_speech.md",
-    "synced_at": "2026-12-04 17:09"
+    "synced_at": "2026-12-04 18:13"
   },
   "L01-page-index": {
     "title": "L01 全页底稿：71 页逐页索引（图文版）",
@@ -55,12 +55,5 @@
     "document_id": "LYyPdl4Yno6QrWxMumKcc58LnHh",
     "source": "L11-agent-data/README.images.md",
     "synced_at": "2026-12-04 17:35"
-  },
-  "L13-page-speech": {
-    "title": "L13 全页底稿：71 页逐页讲稿对齐",
-    "url": "https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh",
-    "document_id": "I24rd2zOCoreLJxZCmwcmHMIneh",
-    "source": "L13-evaluation/page_speech.md",
-    "synced_at": "2026-12-04 18:10"
   }
 }
