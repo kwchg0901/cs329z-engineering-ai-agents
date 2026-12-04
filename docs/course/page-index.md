@@ -13,7 +13,7 @@
 
 | 讲 | 标题（中文 / English） | 页数 | 全页底稿 | 飞书 | 视频 | 精讲章 |
 | --- | --- | --- | --- | --- | --- | --- |
-| L01 | 导论：什么是 Agentic 系统<br>Introduction — What Are Agentic Systems? | 71 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L01-introduction/page_index.git.md) | 待建 | 有 | — |
+| L01 | 导论：什么是 Agentic 系统<br>Introduction — What Are Agentic Systems? | 71 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L01-introduction/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/CAHFdA34DoVGhdxUZBycWBIQnGL) | 有 | — |
 | L02 | 面向构建者的 LLM 内部机制<br>LLMs for Builders | 176 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L02-llms-for-builders/page_index.git.md) | 待建 | 有 | — |
 | L03 | 检索增强生成（RAG）<br>Retrieval-Augmented Generation (RAG) | 63 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L03-rag/page_index.git.md) | 待建 | 有 | — |
 | L04 | 工具使用与函数调用<br>Tool Use & Function Calling | 68 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L04-tool-use/page_index.git.md) | 待建 | 有 | — |
@@ -42,6 +42,7 @@
 | L06 精讲章：Agent 设计模式（控制权、行动与上下文） | [Z2y8duZjsoUjiOxgVqHcuouvn0d](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) |
 | L06 全页底稿：86 页逐页讲稿对齐 | [MxMedwAZuogjyRxLCiGcBAren5e](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) |
 | L11 全页底稿：75 页逐页讲稿对齐 | [Cb3JdrdCZomeyBxJWRgcTcI3nVh](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) |
+| L01 全页底稿：71 页逐页索引（图文版） | [CAHFdA34DoVGhdxUZBycWBIQnGL](https://my.feishu.cn/docx/CAHFdA34DoVGhdxUZBycWBIQnGL) |
 
 ## 说明
 

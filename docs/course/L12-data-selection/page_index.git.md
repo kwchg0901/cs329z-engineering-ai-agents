@@ -2,7 +2,7 @@
 
 > Data Selection & Quality
 
-**导航**：[全页底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/page-index.md) ｜ [图文版（本地，带页面图）](file:///D:/Proj/HandsOnCS329/docs/course/L12-data-selection/page_index.md)
+**导航**：[全页底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/page-index.md) ｜ 本讲 Git 目录：`docs/course/L12-data-selection` ｜ 图文版（带页面图）不入库，只在本机 `page_index.md` 与飞书图文版里看
 
 > **全页底稿（文字版）**：该讲 PDF 的每一页都在这里，按页号排列，供检索、引用和写批注。
 > 源文件：`W07-lecture12.pdf`｜页数：70。
@@ -15,6 +15,7 @@
 - [01 视频→讲义→笔记：工具选型与抽取流水线](https://my.feishu.cn/docx/QOcJdLTB5oXEuvxKdxXc2cZxnad)
 - [02 全页底稿总索引（17 份讲义 / 1491 页）](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)
 - [CS329 中文进阶课 · 总目录](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m)
+- [L01 全页底稿：71 页逐页索引（图文版）](https://my.feishu.cn/docx/CAHFdA34DoVGhdxUZBycWBIQnGL)
 - [L06 全页底稿：86 页逐页讲稿对齐](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e)
 - [L06 精讲章：Agent 设计模式（控制权、行动与上下文）](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d)
 - [L11 全页底稿：75 页逐页讲稿对齐](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)
