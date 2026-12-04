@@ -12,6 +12,7 @@
 | [page-index.md](page-index.md) | **全页底稿总索引**（仓库版）：每讲页数、底稿链接、视频/讲稿状态；只放仓库绝对链接 | [飞书](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) |
 | [L06-design-patterns/README.md](L06-design-patterns/README.md) | 示范精讲章：控制权、五种工作流、推理模式、上下文工程、Pi 案例 | [飞书](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) |
 | [L06-design-patterns/page_speech.git.md](L06-design-patterns/page_speech.git.md) | L06 全页底稿（文字版）：86 页讲义原文 + 视频原话，不含图片语法 | [飞书](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) |
+| [L11-agent-data/page_speech.git.md](L11-agent-data/page_speech.git.md) | L11 全页底稿（文字版）：75 页逐页讲稿对齐，不含图片语法 | [飞书](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) |
 
 页面图、PDF 与视频不随仓库分发，统一放飞书云空间，按需下载：
 
@@ -19,6 +20,8 @@
 | --- | --- |
 | L06 离线包（86 张页面图 + 图文版 md，12.3 MB） | [下载 zip](https://my.feishu.cn/file/N3mYbOUAtonJSGx8YhjceTovn8f) |
 | L06 页面图（86 张 PNG，可单张取） | [飞书文件夹](https://my.feishu.cn/drive/folder/XXr0fZEcblw14wdi8YBcvsDHnwg) |
+| L11 离线包（75 张页面图 + 图文版 md，17.6 MB） | [下载 zip](https://my.feishu.cn/file/WkjlbD8bToySvHxu1wzceY7Fnmh) |
+| L11 页面图（75 张 PNG，可单张取） | [飞书文件夹](https://my.feishu.cn/drive/folder/J85cfiUnolko9mdqOguczZhwn31) |
 | 17 份讲义 PDF | [01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) |
 | 课程视频 | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
 
@@ -59,6 +62,7 @@
 
 - L06 精讲章：20 张讲义页 + 时间轴 + 中文解读 + 9 道练习。
 - L06 全页底稿：86 页，71 页稳定命中视频，88 次页面出现，讲稿按页前/页中/页后分开。
+- L11 全页底稿：75 页，60 页命中视频，78 次页面出现，6 条低质量命中已剔除；飞书正本已发，页面图与离线包同样走云空间。
 - 17 份讲义共 1491 页全部建索引（L09 换源后 125 页），每讲同时产出 `page_index.md`（本地图文版）与 `page_index.git.md`（仓库文字版，无图片语法、不会裂图）。
 - `scripts/extract_lecture.py`：PDF 页面渲染、视频抽帧匹配、ASR 挂载，产出 `lecture.json`。
 - `scripts/transcribe.py`：faster-whisper 本地转写（CPU int8）；L06 已转完 76.8 分钟。

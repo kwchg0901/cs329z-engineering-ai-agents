@@ -82,7 +82,8 @@ python scripts/sync_course_feishu.py      # 中文进阶课：docs/course/*.md �
 | 01 工具与流水线 | [01 视频→讲义→笔记](https://my.feishu.cn/docx/QOcJdLTB5oXEuvxKdxXc2cZxnad) | [01-tooling-and-pipeline.md](docs/course/01-tooling-and-pipeline.md) |
 | 02 全页底稿索引 | [全页底稿总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) | [page-index.md](docs/course/page-index.md) |
 | L06 精讲章 | [L06 精讲章](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) | [L06-design-patterns/README.md](docs/course/L06-design-patterns/README.md) |
-| L06 全页底稿 | [L06 全页底稿（86 页）](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) | [page_speech.md](docs/course/L06-design-patterns/page_speech.md) |
+| L06 全页底稿 | [L06 全页底稿（86 页）](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) | [page_speech.git.md](docs/course/L06-design-patterns/page_speech.git.md) |
+| L11 全页底稿 | [L11 全页底稿（75 页）](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) | [page_speech.git.md](docs/course/L11-agent-data/page_speech.git.md) |
 
 图片与整页讲义不在仓库里：页面图、PDF、视频统一走离线包与飞书，见下方「课程资料离线包」。仓库里的 Markdown 只保留图文结构，页面图按需取。
 
@@ -104,7 +105,7 @@ bash tools/setup-assets.sh --zip ~/Downloads/cs329-assets-20261204.zip
 
 - 包内结构、单讲取用、维护者打包命令：见 [docs/course/ASSETS.md](docs/course/ASSETS.md)
 - 维护者重新打包：`pwsh tools/pack-assets.ps1`（产物在 `_assets/dist/`，同样不入库）
-- 不想装包也可以从飞书单取：L06 页面图见 [飞书文件夹](https://my.feishu.cn/drive/folder/XXr0fZEcblw14wdi8YBcvsDHnwg)，全部讲义 PDF 见上方「01 Slides 讲义」
+- 不想装包也可以从飞书单取：L06 页面图见 [飞书文件夹](https://my.feishu.cn/drive/folder/XXr0fZEcblw14wdi8YBcvsDHnwg)，L11 页面图见 [飞书文件夹](https://my.feishu.cn/drive/folder/J85cfiUnolko9mdqOguczZhwn31)，单讲离线包：[L06（12.3 MB）](https://my.feishu.cn/file/N3mYbOUAtonJSGx8YhjceTovn8f)、[L11（17.6 MB）](https://my.feishu.cn/file/WkjlbD8bToySvHxu1wzceY7Fnmh)，全部讲义 PDF 见上方「01 Slides 讲义」
 
 
 ## 使用约定
