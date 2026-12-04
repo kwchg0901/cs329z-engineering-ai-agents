@@ -13,6 +13,26 @@
 | Mon Oct 5 | 第1讲 工具使用与函数调用 | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) | [视频](https://youtu.be/s0S38lz6O7M) |
 | Wed Oct 7 | 第2讲 框架与编排 | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf) | [视频](https://youtu.be/q0Q-Hy8TTps) |
 
+## 本周资料（飞书云空间存档）
+
+讲义、论文与博客已下载归档到飞书 Drive，仓库不托管文件本体，只保留索引；下表中的飞书链接可直接打开原文。
+
+**资料目录**：[01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) ｜ [02 Readings 论文与博客](https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc) ｜ [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)
+
+**讲义（2）**
+
+1. [W03-lecture04.pdf](https://my.feishu.cn/file/XLTZbT4ofoV8yuxZQCvcp4SLnze)
+2. [W03-lecture05.pdf](https://my.feishu.cn/file/MiF9bAJmnoEsgUx0LmZcnt1gnud)
+
+**阅读材料（6）**
+
+1. [W03-R10-Schick et al. Toolformer Language Models Can Teach Themselves to Use T.pdf](https://my.feishu.cn/file/YJ31bUPfjoVT50x0fTvcIc68nGe)
+2. [W03-R11-Patil et al. Gorilla Large Language Model Connected with Massive APIs.pdf](https://my.feishu.cn/file/RirybIGV6oxaoQxL5gicybehnzc)
+3. [W03-R12-Model Context Protocol Specification, revision 2025-06-18. modelcontex.pdf](https://my.feishu.cn/file/Wljiboq8XoseClxcFUpc5Uv9ned)
+4. [W03-R13-Khattab et al. DSPy Compiling Declarative Language Model Calls into Se.pdf](https://my.feishu.cn/file/OtiXb9hoxo7uC7xOwLucVXdXnBJ)
+5. [W03-R14-LangChain. LangGraph Overview. LangChain Docs.pdf](https://my.feishu.cn/file/PRiMbWz0yos3b6x0RQncBSxpnqb)
+6. [W03-R15-Arena.ai. HarnessTax How Much Does the Harness Matter for Coding Agent.pdf](https://my.feishu.cn/file/A0S2bdTNJodNVcxCW1McmwgGnPh)
+
 ## 第1讲｜工具使用与函数调用（Mon Oct 5）
 
 **English title**：Tool Use & Function Calling

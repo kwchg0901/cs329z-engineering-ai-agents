@@ -13,6 +13,24 @@
 | Mon Oct 26 | 第1讲 客座讲座：Terminal-Bench | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf) | [视频](https://youtu.be/7GW-9ug2nvw) |
 | Wed Oct 28 | 第2讲 Agent 需要什么样的数据 | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf) | [视频](https://youtu.be/HbgZFwWj4vY) |
 
+## 本周资料（飞书云空间存档）
+
+讲义、论文与博客已下载归档到飞书 Drive，仓库不托管文件本体，只保留索引；下表中的飞书链接可直接打开原文。
+
+**资料目录**：[01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) ｜ [02 Readings 论文与博客](https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc) ｜ [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)
+
+**讲义（2）**
+
+1. [W06-lecture10.pdf](https://my.feishu.cn/file/OL1lbiOYMoD3EGx4yykc2PeVnnf)
+2. [W06-lecture11.pdf](https://my.feishu.cn/file/MHz0b5EkNoNy0UxKHfLcpD41nte)
+
+**阅读材料（4）**
+
+1. [W06-R30-Terminal-Bench project site (leaderboard, tasks, and harness).pdf](https://my.feishu.cn/file/EmN5bSn46oaQHuxAuVbcGx6wnBd)
+2. [W06-R31-Merrill et al. Terminal-Bench Benchmarking Agents on Hard, Realistic T.pdf](https://my.feishu.cn/file/ZiKrbJRkqoF6XxxAbnycN6aCnDc)
+3. [W06-R32-Shankar. Data Flywheels for LLM Applications. (2024).pdf](https://my.feishu.cn/file/KuyJbi0syo1duTxyv0zcQHhsn6b)
+4. [W06-R33-Tan et al. Large Language Models for Data Annotation and Synthesis A S.pdf](https://my.feishu.cn/file/AU9IbyCpnogEWHxtr8kc3LxgnCZ)
+
 ## 第1讲｜客座讲座：Terminal-Bench（Mon Oct 26）
 
 **English title**：📺 Guest Lecture: Terminal-Bench

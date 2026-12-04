@@ -13,6 +13,26 @@
 | Mon Oct 19 | 第1讲 多智能体系统 | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf) | [视频](https://youtu.be/TlX_ft_PQIM) |
 | Wed Oct 21 | 第2讲 优化 | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture09.pdf) | [视频](https://youtu.be/e_m99aR7_3Q) |
 
+## 本周资料（飞书云空间存档）
+
+讲义、论文与博客已下载归档到飞书 Drive，仓库不托管文件本体，只保留索引；下表中的飞书链接可直接打开原文。
+
+**资料目录**：[01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) ｜ [02 Readings 论文与博客](https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc) ｜ [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)
+
+**讲义（2）**
+
+1. [W05-lecture08.pdf](https://my.feishu.cn/file/ULAqbMHjtof63exQWIZcvHAWnzp)
+2. [W05-lecture09.pdf](https://my.feishu.cn/file/QpbdbRoTCoc7pnxmLiec19ulnBh)
+
+**阅读材料（6）**
+
+1. [W05-R24-Wu et al. AutoGen Enabling Next-Gen LLM Applications via Multi-Agent C.pdf](https://my.feishu.cn/file/NQWjbXBxroNYD5xlPvScVoPPndg)
+2. [W05-R25-Cemri et al. Why Do Multi-Agent LLM Systems Fail NeurIPS Datasets & Be.pdf](https://my.feishu.cn/file/KNb6bP6RQo2VfMxUCT2c8WkJnHf)
+3. [W05-R26-Kim et al. Towards a Science of Scaling Agent Systems. arXiv (2025).pdf](https://my.feishu.cn/file/S8arbrju5oIFSzxGbmzcrcbrn0T)
+4. [W05-R27-Agrawal et al. GEPA Reflective Prompt Evolution Can Outperform Reinfor.pdf](https://my.feishu.cn/file/KJYsbx89Oo7y9fxkyg0c9vYfnPd)
+5. [W05-R28-Opsahl-Ong et al. Optimizing Instructions and Demonstrations for Multi.pdf](https://my.feishu.cn/file/HMjRbJse5o1hmyxi0PicaptBnYb)
+6. [W05-R29-Shao et al. DeepSeekMath Pushing the Limits of Mathematical Reasoning.pdf](https://my.feishu.cn/file/XDo4bE3FQockWkxJ1BWcc3k0nXD)
+
 ## 第1讲｜多智能体系统（Mon Oct 19）
 
 **English title**：Multi-Agent Systems

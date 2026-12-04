@@ -13,6 +13,26 @@
 | Mon Nov 2 | 第1讲 数据选择与质量 | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf) | [视频](https://youtu.be/y2cwbmOy12U) |
 | Wed Nov 4 | 第2讲 评测基础与基准设计 | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf) | [视频](https://youtu.be/_iVIugwpiUI) |
 
+## 本周资料（飞书云空间存档）
+
+讲义、论文与博客已下载归档到飞书 Drive，仓库不托管文件本体，只保留索引；下表中的飞书链接可直接打开原文。
+
+**资料目录**：[01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) ｜ [02 Readings 论文与博客](https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc) ｜ [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)
+
+**讲义（2）**
+
+1. [W07-lecture12.pdf](https://my.feishu.cn/file/CfaUb73AzoEQVvxCGAxcAMNHnmg)
+2. [W07-lecture13.pdf](https://my.feishu.cn/file/RkEbbo7XmoNlaAxi1Y5cHXeInnb)
+
+**阅读材料（6）**
+
+1. [W07-R34-Yang et al. SWE-smith Scaling Data for Software Engineering Agents. Ne.pdf](https://my.feishu.cn/file/Palcbza1GosJXQxGMZMcKQgjneg)
+2. [W07-R35-Shankar et al. Who Validates the Validators Aligning LLM-Assisted Eval.pdf](https://my.feishu.cn/file/AbWNbq18koZ9Ilxtynnc6kgVnPg)
+3. [W07-R36-Zhou et al. LIMA Less Is More for Alignment. NeurIPS (2023).pdf](https://my.feishu.cn/file/CtgUbWSxnoZB7BxnU67cGgrSnHb)
+4. [W07-R37-Zhu et al. Establishing Best Practices for Building Rigorous Agentic B.pdf](https://my.feishu.cn/file/H6JObXu5HoApWGxUBqAcHmUznTb)
+5. [W07-R38-Press. How to Build Good Language Modeling Benchmarks. (2024).pdf](https://my.feishu.cn/file/BkS1b28sMovzt6xk2ZEcHjnFnMc)
+6. [W07-R39-Polo et al. tinyBenchmarks Evaluating LLMs with Fewer Examples. ICML (.pdf](https://my.feishu.cn/file/XUgAbt7OVonIOaxaJqPcMKqLnpf)
+
 ## 第1讲｜数据选择与质量（Mon Nov 2）
 
 **English title**：Data Selection & Quality

@@ -13,6 +13,28 @@
 | Mon Oct 12 | 第1讲 Agent 设计模式与脚手架 | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf) | [视频](https://youtu.be/JC_pLC5EX_w) |
 | Wed Oct 14 | 第2讲 Agent 记忆架构 | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf) | [视频](https://youtu.be/qh5tP6PBZ6U) |
 
+## 本周资料（飞书云空间存档）
+
+讲义、论文与博客已下载归档到飞书 Drive，仓库不托管文件本体，只保留索引；下表中的飞书链接可直接打开原文。
+
+**资料目录**：[01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) ｜ [02 Readings 论文与博客](https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc) ｜ [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)
+
+**讲义（2）**
+
+1. [W04-lecture06.pdf](https://my.feishu.cn/file/GfNBbZwesoT09cxxwYWcwUfynte)
+2. [W04-lecture07.pdf](https://my.feishu.cn/file/R5JUb15xToUiQcxASuCcqVITnPe)
+
+**阅读材料（8）**
+
+1. [W04-R16-Yao et al. ReAct Synergizing Reasoning and Acting in Language Models.pdf](https://my.feishu.cn/file/IVJ9bM7lfoB2JNxcF8lcgc1fnId)
+2. [W04-R17-Schluntz & Zhang. Building Effective AI Agents. Anthropic (2024).pdf](https://my.feishu.cn/file/OMZrbqCCTo6Jo7xlTyScg4zunlb)
+3. [W04-R18-LangChain. Context Engineering. LangChain Blog (2025).pdf](https://my.feishu.cn/file/YxoUbuh3zoLrB5x4UXic3ZTRnLf)
+4. [W04-R19-Shinn et al. Reflexion Language Agents with Verbal Reinforcement Learn.pdf](https://my.feishu.cn/file/MXxhbk8s5o5bd2xvgbQcykiVn58)
+5. [W04-R20-Wang et al. Executable Code Actions Elicit Better LLM Agents. ICML (20.pdf](https://my.feishu.cn/file/PZJLblSZHoO265xBmFNcTSqgnSe)
+6. [W04-R21-Sumers et al. Cognitive Architectures for Language Agents. TMLR (2024).pdf](https://my.feishu.cn/file/EcgabZEdOopucFxylv1cK1IenWb)
+7. [W04-R22-Packer et al. MemGPT Towards LLMs as Operating Systems. arXiv (2023).pdf](https://my.feishu.cn/file/O3KQbGHotoPWSQxZEpycdXlJnxh)
+8. [W04-R23-Park et al. Generative Agents Interactive Simulacra of Human Behavior.pdf](https://my.feishu.cn/file/J0rvba02ZoyhycxjDCzc3vsCnBc)
+
 ## 第1讲｜Agent 设计模式与脚手架（Mon Oct 12）
 
 **English title**：Agent Design Patterns & Scaffolds

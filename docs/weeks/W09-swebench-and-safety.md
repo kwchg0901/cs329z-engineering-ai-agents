@@ -13,6 +13,26 @@
 | Mon Nov 16 | 第1讲 客座讲座：SWE-bench | — | [视频](https://youtu.be/heiGKFgvJvk) |
 | Wed Nov 18 | 第2讲 Agent 安全与护栏 | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf) | [视频](https://youtu.be/svGRZtwuUs4) |
 
+## 本周资料（飞书云空间存档）
+
+讲义、论文与博客已下载归档到飞书 Drive，仓库不托管文件本体，只保留索引；下表中的飞书链接可直接打开原文。
+
+**资料目录**：[01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) ｜ [02 Readings 论文与博客](https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc) ｜ [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)
+
+**讲义（1）**
+
+1. [W09-lecture17.pdf](https://my.feishu.cn/file/EcSnbXNExoLonKx8wdxclAOwn4g)
+
+**阅读材料（7）**
+
+1. [W09-R44-Jimenez et al. SWE-bench Can Language Models Resolve Real-World GitHub.pdf](https://my.feishu.cn/file/GkQWbgKvkoTm6FxuaALcQxntnAh)
+2. [W09-R45-Shao et al. PrivacyLens Evaluating Privacy Norm Awareness of LMs in Ac.pdf](https://my.feishu.cn/file/PTagb2k8To9SySxlrvLcIf6hn63)
+3. [W09-R46-Zhang & Yang. Searching for Privacy Risks in LLM Agents via Simulation.pdf](https://my.feishu.cn/file/MLPLbErLiohtVcxaVIUcayKKndb)
+4. [W09-R47-Li. Agentic LLMs as Powerful Deanonymizers. arXiv (2026).pdf](https://my.feishu.cn/file/AtBobX1QBoE3rWxTXUbcUicXnbb)
+5. [W09-R48-Wen et al. Contextualized Privacy Defense for LLM Agents. arXiv (2026).pdf](https://my.feishu.cn/file/H8UfbholioNKQqxHkhJcmTgTnbh)
+6. [W09-R49-OpenAI. Understanding Prompt Injections A Frontier Security Challenge.pdf](https://my.feishu.cn/file/DwLQbOmDRoelTNxpVwccBo0Jnfg)
+7. [W09-R50-Anthropic. Anthropic's Responsible Scaling Policy. (2023).pdf](https://my.feishu.cn/file/HOEdbREcdoD8RoxvU77cCO6HnNc)
+
 ## 第1讲｜客座讲座：SWE-bench（Mon Nov 16）
 
 **English title**：📺 Guest Lecture: SWE-bench

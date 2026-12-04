@@ -23,6 +23,16 @@ WEEKS = os.path.join(DOCS, "weeks")
 GH = "https://github.com/kwchg0901/cs329z-engineering-ai-agents"
 GT = "https://gitee.com/chg0901/cs329z-engineering-ai-agents"
 
+# 下载后的讲义/论文/视频统一归档在飞书 Drive，仓库只保留链接索引
+ATTACH = os.environ.get("CS329_ATTACH_DIR", r"D:\Proj\CS329-attachments")
+MANIFEST = os.path.join(ATTACH, "upload_manifest.json")
+FOLDERS = {
+    "slides": ("01 Slides 讲义", "MJ56fiLAHlaIbsdt1NqcW96Gnyc"),
+    "readings": ("02 Readings 论文与博客", "Kd8kfotVjlgzYJduUe6ciZObnyc"),
+    "videos": ("03 Videos 课程视频", "Fxy8fUzFIlxAzUddOPecHakqnOc"),
+}
+FOLDER_URL = "https://my.feishu.cn/drive/folder/{}"
+
 CN_TITLE = {
     "Introduction — What Are Agentic Systems?": "导论：什么是 Agentic（智能体）系统",
     "LLMs for Builders": "面向构建者的 LLM 内部机制",
@@ -136,7 +146,56 @@ def parse(src):
     return schedule, deadlines
 
 
-def build_week(week, schedule, deadlines):
+def load_attachments():
+    """读取上传清单，按周次归集飞书 Drive 中的文件链接。"""
+    if not os.path.exists(MANIFEST):
+        return {}
+    m = json.load(open(MANIFEST, encoding="utf-8"))
+    result = {}
+    for key, info in m.items():
+        if not info.get("ok"):
+            continue
+        stage, name = key.split("/", 1)
+        code = name[:3]
+        if not re.match(r"W\d\d", code):
+            continue
+        result.setdefault(code, {}).setdefault(stage, []).append(
+            {"name": name, "url": info.get("url", "")}
+        )
+    for wk in result.values():
+        for stage in wk:
+            wk[stage].sort(key=lambda x: x["name"])
+    return result
+
+
+def build_attach_section(code, attach):
+    """生成本周资料在飞书 Drive 的存档索引。"""
+    folders = " ｜ ".join(
+        f"[{label}]({FOLDER_URL.format(token)})" for label, token in
+        [(FOLDERS['slides'][0], FOLDERS['slides'][1]), (FOLDERS['readings'][0], FOLDERS['readings'][1]),
+         (FOLDERS['videos'][0], FOLDERS['videos'][1])]
+    )
+    cur = attach.get(code, {})
+    slides = cur.get("slides", [])
+    readings = cur.get("readings", [])
+    out = ["## 本周资料（飞书云空间存档）\n",
+           "讲义、论文与博客已下载归档到飞书 Drive，仓库不托管文件本体，只保留索引；下表中的飞书链接可直接打开原文。\n",
+           f"**资料目录**：{folders}\n"]
+    if slides:
+        out += [f"**讲义（{len(slides)}）**\n"]
+        out += [f"{i}. [{s['name']}]({s['url']})" for i, s in enumerate(slides, 1)] + [""]
+    else:
+        out += ["**讲义**：官网未发布本讲讲义。\n"]
+    if readings:
+        out += [f"**阅读材料（{len(readings)}）**\n"]
+        out += [f"{i}. [{r['name']}]({r['url']})" for i, r in enumerate(readings, 1)] + [""]
+    if cur.get("videos"):
+        out += [f"**课程视频（{len(cur['videos'])}）**\n"]
+        out += [f"{i}. [{v['name']}]({v['url']})" for i, v in enumerate(cur["videos"], 1)] + [""]
+    return out
+
+
+def build_week(week, schedule, deadlines, attach):
     lecs = [s for s in schedule if s["week"] == week]
     code, slug, title = WEEK_META[week]
     dates = " – ".join(l["date"] for l in lecs)
@@ -155,6 +214,7 @@ def build_week(week, schedule, deadlines):
                    f"{('[讲义](' + slides['href'] + ')') if slides else '—'} | "
                    f"{('[视频](' + video['href'] + ')') if video else '—'} |")
     out.append("")
+    out += build_attach_section(code, attach)
 
     for i, l in enumerate(lecs, 1):
         if l["title"].startswith("No Class"):
@@ -201,7 +261,7 @@ def build_week(week, schedule, deadlines):
     return "\n".join(out) + "\n"
 
 
-def build_whitepaper(schedule, deadlines, docs):
+def build_whitepaper(schedule, deadlines, docs, attach):
     wp = docs["__whitepaper__"]["url"]
     out = ["# CS329 白皮书\n",
             "> 课程：**CS 329Z: Engineering AI Agents**｜Stanford University, Fall 2026\n",
@@ -254,11 +314,26 @@ def build_whitepaper(schedule, deadlines, docs):
         if code in docs:
             out.append(f"- [{docs[code]['title']}]({docs[code]['url']})")
     out += ["", "## 七、仓库与同步约定\n",
-            f"- GitHub：[{GH}]({GH})（私有）\n",
-            f"- Gitee：[{GT}]({GT})（私有）\n",
+            f"- GitHub：[{GH}]({GH})（公开 public）\n",
+            f"- Gitee：[{GT}]({GT})（公开 public）\n",
             "- 目录结构：`docs/00-whitepaper.md` 对应本文档，`docs/weeks/W01…W12` 与飞书每周文档一一对应。\n",
-            "- 同步方向：以 Markdown 为唯一源，先在仓库改，再回写飞书同名文档；讲义 PDF 不重复托管，直接指向官网 `web.stanford.edu/class/cs329z/slides/` 链接。\n",
-            "## 八、赞助方\n",
+            "- 同步方向：以 Markdown 为唯一源，先在仓库改，再回写飞书同名文档；讲义 PDF、论文与视频归档在飞书 Drive，仓库只保留链接索引，不托管文件本体。\n",
+            "- 一键回写：`python scripts/sync.py --feishu`（抓官网重建 Markdown，并按上传清单重建资料索引）。\n",
+            "## 八、资料存档（飞书 Drive）\n",
+            "下载后的讲义、论文、博客与课程视频统一放在飞书云空间，按类别分子目录；仓库保持轻量，只放 Markdown 与索引。\n",
+            "| 目录 | 内容 | 数量 | 链接 |", "| --- | --- | --- | --- |"]
+    for stage, desc in (("slides", "讲义 PDF（官网未提供 pptx）"), ("readings", "论文与博客（PDF）"),
+                        ("videos", "课程视频（高清 MP4）")):
+        label, token = FOLDERS[stage]
+        cnt = sum(len(v.get(stage, [])) for v in attach.values())
+        out.append(f"| {label} | {desc} | {cnt} | [{label}]({FOLDER_URL.format(token)}) |")
+    out += ["", "| 周次 | 讲义 | 阅读 | 本周文档 |", "| --- | --- | --- | --- |"]
+    for wk in list(WEEK_META):
+        code = WEEK_META[wk][0]
+        cur = attach.get(code, {})
+        doc = f"[{code}]({docs[code]['url']})" if code in docs else "—"
+        out.append(f"| {code} | {len(cur.get('slides', []))} | {len(cur.get('readings', []))} | {doc} |")
+    out += ["", "## 九、赞助方\n",
             "Google ｜ Thinking Machines。\n"]
     return "\n".join(out) + "\n"
 
@@ -270,16 +345,17 @@ def main():
 
     docs = json.load(open(os.path.join(DOCS, "feishu-map.json"), encoding="utf-8"))
     schedule, deadlines = parse(fetch())
+    attach = load_attachments()
 
     os.makedirs(WEEKS, exist_ok=True)
     written = []
     for week, (code, slug, _) in WEEK_META.items():
-        md = build_week(week, schedule, deadlines)
+        md = build_week(week, schedule, deadlines, attach)
         path = os.path.join(WEEKS, f"{code}-{slug}.md")
         open(path, "w", encoding="utf-8").write(md)
         written.append((code, path))
     wp_path = os.path.join(DOCS, "00-whitepaper.md")
-    open(wp_path, "w", encoding="utf-8").write(build_whitepaper(schedule, deadlines, docs))
+    open(wp_path, "w", encoding="utf-8").write(build_whitepaper(schedule, deadlines, docs, attach))
     print(f"updated {len(written)} week docs + 00-whitepaper.md")
 
     if not args.feishu:

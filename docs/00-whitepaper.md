@@ -105,15 +105,42 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 
 ## 七、仓库与同步约定
 
-- GitHub：[https://github.com/kwchg0901/cs329z-engineering-ai-agents](https://github.com/kwchg0901/cs329z-engineering-ai-agents)（私有）
+- GitHub：[https://github.com/kwchg0901/cs329z-engineering-ai-agents](https://github.com/kwchg0901/cs329z-engineering-ai-agents)（公开 public）
 
-- Gitee：[https://gitee.com/chg0901/cs329z-engineering-ai-agents](https://gitee.com/chg0901/cs329z-engineering-ai-agents)（私有）
+- Gitee：[https://gitee.com/chg0901/cs329z-engineering-ai-agents](https://gitee.com/chg0901/cs329z-engineering-ai-agents)（公开 public）
 
 - 目录结构：`docs/00-whitepaper.md` 对应本文档，`docs/weeks/W01…W12` 与飞书每周文档一一对应。
 
-- 同步方向：以 Markdown 为唯一源，先在仓库改，再回写飞书同名文档；讲义 PDF 不重复托管，直接指向官网 `web.stanford.edu/class/cs329z/slides/` 链接。
+- 同步方向：以 Markdown 为唯一源，先在仓库改，再回写飞书同名文档；讲义 PDF、论文与视频归档在飞书 Drive，仓库只保留链接索引，不托管文件本体。
 
-## 八、赞助方
+- 一键回写：`python scripts/sync.py --feishu`（抓官网重建 Markdown，并按上传清单重建资料索引）。
+
+## 八、资料存档（飞书 Drive）
+
+下载后的讲义、论文、博客与课程视频统一放在飞书云空间，按类别分子目录；仓库保持轻量，只放 Markdown 与索引。
+
+| 目录 | 内容 | 数量 | 链接 |
+| --- | --- | --- | --- |
+| 01 Slides 讲义 | 讲义 PDF（官网未提供 pptx） | 17 | [01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) |
+| 02 Readings 论文与博客 | 论文与博客（PDF） | 57 | [02 Readings 论文与博客](https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc) |
+| 03 Videos 课程视频 | 课程视频（高清 MP4） | 0 | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
+
+| 周次 | 讲义 | 阅读 | 本周文档 |
+| --- | --- | --- | --- |
+| W01 | 1 | 3 | [W01](https://my.feishu.cn/docx/BxqGdgY9Uosl6wxxrQBck7lMnsd) |
+| W02 | 2 | 6 | [W02](https://my.feishu.cn/docx/SI33dFfecoZAeBxgtH1cZkMLnhe) |
+| W03 | 2 | 6 | [W03](https://my.feishu.cn/docx/CJXJdlrTEoXUGcxP7UwcSOEJn2f) |
+| W04 | 2 | 8 | [W04](https://my.feishu.cn/docx/Rvfedqw5YoeODYxTXQGcTBWnnxb) |
+| W05 | 2 | 6 | [W05](https://my.feishu.cn/docx/TT12dWeAvoXaMMxmKLTcCLLfnGd) |
+| W06 | 2 | 4 | [W06](https://my.feishu.cn/docx/MRywdXqBHo5dV4x5mIWcduXInJd) |
+| W07 | 2 | 6 | [W07](https://my.feishu.cn/docx/H5MxdsAkooPeB7x9p4scWlCAn7g) |
+| W08 | 1 | 4 | [W08](https://my.feishu.cn/docx/N0vWdRGUJo6GANxY4kucR9S8nuh) |
+| W09 | 1 | 7 | [W09](https://my.feishu.cn/docx/XDhldSm4XoAWQHx1Eurcd5c6ndg) |
+| W10 | 0 | 0 | [W10](https://my.feishu.cn/docx/VceYdkuJUo6DD9xU73kc8pHfnXb) |
+| W11 | 2 | 7 | [W11](https://my.feishu.cn/docx/TI8AdyWwfozsOCxguL9c951LnMh) |
+| W12 | 0 | 0 | [W12](https://my.feishu.cn/docx/I2Sodg6uzoUe60xU5NJcNmD1nDf) |
+
+## 九、赞助方
 
 Google ｜ Thinking Machines。
 

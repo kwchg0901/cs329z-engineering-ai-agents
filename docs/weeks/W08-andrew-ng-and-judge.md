@@ -13,6 +13,23 @@
 | Mon Nov 9 | 第1讲 炉边对话：吴恩达 | — | [视频](https://youtu.be/aDHf1r6ZZRA) |
 | Wed Nov 11 | 第2讲 LLM-as-Judge 与评测基础设施 | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf) | [视频](https://youtu.be/J61-q-mk9y0) |
 
+## 本周资料（飞书云空间存档）
+
+讲义、论文与博客已下载归档到飞书 Drive，仓库不托管文件本体，只保留索引；下表中的飞书链接可直接打开原文。
+
+**资料目录**：[01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) ｜ [02 Readings 论文与博客](https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc) ｜ [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)
+
+**讲义（1）**
+
+1. [W08-lecture15.pdf](https://my.feishu.cn/file/DdRGbzgLzowpw3xCgWBcl2SsncN)
+
+**阅读材料（4）**
+
+1. [W08-R40-Grace et al. Demystifying Evals for AI Agents. Anthropic (2026).pdf](https://my.feishu.cn/file/JSxoboTYloh99CxHu0WcmK2Gnzc)
+2. [W08-R41-Zheng et al. Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. N.pdf](https://my.feishu.cn/file/B48XbIUaRoiDjjxbXTCc2fqGnIg)
+3. [W08-R42-Ryan et al. AutoMetrics Approximate Human Judgements with Automaticall.pdf](https://my.feishu.cn/file/GucNbU6zEoxReXxrch1cXzDrnub)
+4. [W08-R43-Zhu et al. AutoLibra Agent Metric Induction from Open-Ended Human Feed.pdf](https://my.feishu.cn/file/TUtfbYDNMoqa6DxtOyocoXoBnrg)
+
 ## 第1讲｜炉边对话：吴恩达（Mon Nov 9）
 
 **English title**：📺 Fireside Chat with Andrew Ng
