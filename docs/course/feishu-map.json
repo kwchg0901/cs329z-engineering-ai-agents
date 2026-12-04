@@ -61,7 +61,7 @@
     "url": "https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh",
     "document_id": "FAQfdcovZo8hcRxtaACcP2VWnlh",
     "source": "L13-evaluation/README.images.md",
-    "synced_at": "2026-12-04 18:24"
+    "synced_at": "2026-12-04 18:32"
   },
   "L13-page-speech": {
     "title": "L13 全页底稿：71 页逐页讲稿对齐",
@@ -69,5 +69,19 @@
     "document_id": "I24rd2zOCoreLJxZCmwcmHMIneh",
     "source": "L13-evaluation/page_speech.md",
     "synced_at": "2026-12-04 18:10"
+  },
+  "L18-chapter": {
+    "title": "L18 精讲章：编码 Agent（评测与脚手架如何互相逼出来）",
+    "url": "https://my.feishu.cn/docx/ScI9dM0Q0obZZXxzGPpcz3ytn00",
+    "document_id": "ScI9dM0Q0obZZXxzGPpcz3ytn00",
+    "source": "L18-coding-agents/README.images.md",
+    "synced_at": "2026-12-04 19:02"
+  },
+  "L18-page-speech": {
+    "title": "L18 全页底稿：84 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe",
+    "document_id": "S8zOd2MJNoR6ORxCzsAczblJnAe",
+    "source": "L18-coding-agents/page_speech.md",
+    "synced_at": "2026-12-04 19:05"
   }
 }

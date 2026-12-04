@@ -9,7 +9,7 @@
 > 页面图（`slides/pNNN.png`）版权归 Stanford 及课程作者，不随公开仓库分发。
 
 - 讲义：17 份｜合计 1491 页
-- 精讲章：L06、L11 已完成；其余讲次按「主干讲次优先、超大综述讲次只留底稿」推进。
+- 精讲章：L06、L11、L13、L18 已完成；其余讲次按「主干讲次优先、超大综述讲次只留底稿」推进。
 
 | 讲 | 标题（中文 / English） | 页数 | 全页底稿 | 飞书 | 视频 | 精讲章 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@
 | L13 | 评测基础与基准设计<br>Evaluation Fundamentals & Benchmark Design | 71 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh) · [全页底稿](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) | 有 | 有 |
 | L15 | LLM-as-Judge 与评测基础设施<br>LLM-as-Judge & Evaluation Infrastructure | 88 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L15-llm-as-judge/page_index.git.md) | 待建 | 有 | — |
 | L17 | Agent 安全与护栏<br>Agent Safety & Guardrails | 64 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L17-safety/page_index.git.md) | 待建 | 有 | — |
-| L18 | 编码与软件 Agent<br>Coding & Software Agents | 84 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L18-coding-agents/page_index.git.md) | 待建 | 有 | — |
+| L18 | 编码与软件 Agent<br>Coding & Software Agents | 84 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L18-coding-agents/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L18-coding-agents/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/ScI9dM0Q0obZZXxzGPpcz3ytn00) · [全页底稿](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) | 有 | 有 |
 | L19 | 主动式 Agent<br>Proactive Agents | 59 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L19-proactive-agents/page_index.git.md) | 待建 | — | — |
 
 ## 飞书文档
