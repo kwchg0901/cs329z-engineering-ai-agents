@@ -4,7 +4,17 @@ Stanford **CS 329Z: Engineering AI Agents**（Fall 2026）的个人学习仓库�
 
 - 课程官网：https://cs329z.stanford.edu/
 - 飞书白皮书：[CS329 白皮书](https://my.feishu.cn/docx/GFDFdx7TLoZ3Krxoj7FcTfGenkf)（课程定位、全季课表、关键节点、文档索引）
-- 仓库：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents)
+- 仓库：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents)（public） ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents)（public）
+
+## 资料存档（飞书 Drive）
+
+讲义、论文、博客与视频下载后统一放飞书云空间，仓库不托管文件本体，只在 md 里保留链接索引：
+
+| 目录 | 内容 | 链接 |
+| --- | --- | --- |
+| 01 Slides 讲义 | 官网讲义 PDF 17 份（官网未提供 pptx） | https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc |
+| 02 Readings 论文与博客 | reading list 去重后 57 篇（PDF） | https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc |
+| 03 Videos 课程视频 | 官网 18 个 YouTube 视频的高清 MP4 | https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc |
 
 ## 目录结构
 
@@ -26,7 +36,7 @@ docs/
     W12-final-demo-day.md
 ```
 
-每个周文档的结构固定为：本周概览表 → 逐讲（中文导读 / 官方英文摘要 / 讲义与视频 / 必读 / 补充阅读）→ 本周节点。讲义 PDF 不复制到仓库，直接链接官网 `web.stanford.edu/class/cs329z/slides/`。
+每个周文档的结构固定为：本周概览表 → 本周资料（飞书存档链接）→ 逐讲（中文导读 / 官方英文摘要 / 讲义与视频 / 必读 / 补充阅读）→ 本周节点。讲义 PDF、论文与视频本体放在飞书 Drive，仓库只留索引。
 
 ## 每周文档（飞书）
 
@@ -54,8 +64,10 @@ python scripts/sync.py --feishu   # 重建后按 docs/feishu-map.json 回写飞�
 
 脚本按官网当前课表重建每周文档，飞书文档 URL 不变；新增讲义、视频或截止日期后跑一次即可。`docs/feishu-map.json` 保存每篇文档的标题、URL 与 document_id。
 
+资料索引部分读取 `D:\Proj\CS329-attachments\upload_manifest.json`（上传清单），把飞书 file_token 与链接自动写进每周文档；换机器可用环境变量 `CS329_ATTACH_DIR` 指到清单所在目录。
+
 ## 使用约定
 
 - Markdown 是唯一内容源：先在 `docs/` 修改，再回写对应的飞书文档，避免两边各改一半。
 - 课程材料以官网为准，官网会持续增补讲义与视频；发现官网更新时，先更新周文档的「课程材料」块。
-- 本仓库仅作个人学习整理，讲义与论文版权归原作者及 Stanford 所有。
+- 本仓库为 public，可自由阅读；讲义与论文版权归原作者及 Stanford 所有，正文只放导读与链接，不搬运受版权保护的文件本体。
