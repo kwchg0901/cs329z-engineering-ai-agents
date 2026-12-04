@@ -15,9 +15,13 @@
 | `page_index.git.md` | ✅ | — | 文字版，**刻意不写图片语法**，GitHub/Gitee 上不会裂图 |
 | `page_index.md` | ❌（gitignore） | ✅ | 图文版，`![P001](slides/p001.png)` 相对路径 |
 | `page_speech.md` | ❌ | ✅ | 逐页讲稿（带图） |
+| `README.md`（如 L06 精讲章） | ✅ | — | 无图版：图片位置写成 `> 🖼 页面图：slides/pNNN.png` 指引 |
+| `README.images.md` | ❌（gitignore） | ✅ | 带图版目录页 |
 | `slides/*.png` | ❌ | ✅ | PDF 拆出的单页图 |
 | `pdf/` 原始讲义与论文 | ❌ | ✅ | 与飞书 Drive 同一批文件 |
 | `tools/setup-assets.*` | ✅ | — | 一键落位脚本 |
+
+命名约定只有一条：**带图的那份加后缀、被 gitignore；仓库里那份不带图**（`page_index.git.md` 用 `.git` 中缀是历史命名，`README.images.md` 用 `.images` 后缀，语义一致：谁进仓库谁不裂图）。
 
 `page_index.md` 里除图片外还有 `file:///D:/...` 的本机导航链接，那些只影响"点链接跳转"，不影响看图。
 

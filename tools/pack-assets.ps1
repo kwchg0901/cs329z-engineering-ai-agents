@@ -41,8 +41,8 @@ foreach ($d in $courseDirs) {
     New-Item -ItemType Directory -Path $dstSlides -Force | Out-Null
     $png = Get-ChildItem (Join-Path $d.FullName "slides") -Filter *.png -ErrorAction SilentlyContinue
     foreach ($p in $png) { Copy-Item $p.FullName $dstSlides -Force; $imgCount++ }
-    # 只带"带图版"：page_index.md / page_speech.md；.git.md 由仓库提供
-    foreach ($md in @("page_index.md", "page_speech.md")) {
+    # 只带"带图版"：page_index.md / page_speech.md / README.images.md；.git.md 与无图 README 由仓库提供
+    foreach ($md in @("page_index.md", "page_speech.md", "README.images.md")) {
         $src = Join-Path $d.FullName $md
         if (Test-Path $src) {
             Copy-Item $src (Join-Path $staging ("docs\course\" + $d.Name)) -Force
