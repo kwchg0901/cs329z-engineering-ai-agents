@@ -55,5 +55,12 @@
     "document_id": "CAHFdA34DoVGhdxUZBycWBIQnGL",
     "source": "L01-introduction/page_index.md",
     "synced_at": "2026-12-04 17:17"
+  },
+  "L11-chapter": {
+    "title": "L11 精讲章：Agent 需要什么样的数据（轨迹、环境与五种采集策略）",
+    "url": "https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh",
+    "document_id": "LYyPdl4Yno6QrWxMumKcc58LnHh",
+    "source": "L11-agent-data/README.images.md",
+    "synced_at": "2026-12-04 17:35"
   }
 }
