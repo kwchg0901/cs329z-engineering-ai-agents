@@ -26,11 +26,15 @@ docs/
     ...
   course/                   中文进阶课，按讲组织
     ASSETS.md               离线包说明（图片/PDF 如何取）
-    page-index.git.md       全页底稿总索引（文字版）
+    01-page-index.md        全页底稿总索引（文字版）
     L09-optimization/
       page_index.git.md     该讲文字版（无图，仓库版）
       page_index.md         该讲图文版（离线包提供，不入库）
       slides/pNNN.png       拆页图（离线包提供，不入库）
+scripts/tools/              离线包落位与打包脚本（入库，三个文件）
+  setup-assets.ps1          Windows 一键落位
+  setup-assets.sh           macOS/Linux 一键落位
+  pack-assets.ps1           重新打离线包
 ```
 
 每个周文档的结构固定为：本周概览表 → 本周资料（飞书存档链接）→ 逐讲（中文导读 / 官方英文摘要 / 讲义与视频 / 必读 / 补充阅读）→ 本周节点。讲义 PDF、论文与视频本体放在飞书 Drive，仓库只留索引。
@@ -71,7 +75,7 @@ docs/
 
 仓库**永远不提交**页面图、PDF、视频（`.gitignore` 已排除 `*.png` / `*.pdf` / `*.mp4` 与 `docs/course/*/slides/`）。想看带图版就装离线包：下载 zip 后在仓库根目录解压即可，`docs/course/<讲>/page_index.md` 里的 `![](slides/pNNN.png)` 就能正常显示。
 
-整包解压是最省事的做法；包内结构镜像仓库路径，不会覆盖仓库里已跟踪的文件。
+整包解压是最省事的做法；包内结构镜像仓库路径，不会覆盖仓库里已跟踪的文件。仓库自带一键落位脚本：[`scripts/tools/setup-assets.ps1`](scripts/tools/setup-assets.ps1)（Windows）、[`scripts/tools/setup-assets.sh`](scripts/tools/setup-assets.sh)（macOS/Linux），只补被 `.gitignore` 排除的素材、跳过已存在项。
 
 - 包内结构、单讲取用、打包约定：见 [docs/course/ASSETS.md](docs/course/ASSETS.md)
 - 不想装包也可以从飞书单取：L06 页面图见 [飞书文件夹](https://my.feishu.cn/drive/folder/XXr0fZEcblw14wdi8YBcvsDHnwg)，L11 页面图见 [飞书文件夹](https://my.feishu.cn/drive/folder/J85cfiUnolko9mdqOguczZhwn31)，单讲离线包：[L06（12.3 MB）](https://my.feishu.cn/file/N3mYbOUAtonJSGx8YhjceTovn8f)、[L11（17.6 MB）](https://my.feishu.cn/file/WkjlbD8bToySvHxu1wzceY7Fnmh)，全部讲义 PDF 见上方「01 Slides 讲义」

@@ -7,8 +7,10 @@ _assets/
 _assets/
 *.zip
 
-# 脚本只在本地保留，不进仓库
-/scripts/
+# scripts/ 只让 tools/ 入库（离线包落位与打包，对读者有用）；其余流水线脚本留在本地
+/scripts/*
+!/scripts/tools/
+!/scripts/tools/**
 
 # 大文件不入库：讲义页图 / PDF / 视频统一放飞书 Drive，仓库只留链接
 *.png
@@ -41,6 +43,4 @@ docs/course/01-page-index.local.md
 .feishu_payload.md
 __pycache__/
 *.pyc
-# 工具脚本只留本地（scripts/tools/），仓库与飞书只放文档
-/tools/
 
