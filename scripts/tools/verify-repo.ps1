@@ -14,6 +14,7 @@
   3) GitHub blob 链接逐条解析
   4) 本地 HEAD / GitHub main / Gitee main 三 SHA 对齐
   5) /releases 无 asset、无标签
+  6) docsify 侧栏覆盖：docs 下每篇读者面 md 都在 _sidebar.md 里（调 gen-sidebar.ps1 -Check）
 #>
 param(
     [string]$Root = "",
@@ -115,6 +116,14 @@ foreach ($f in $mdFiles) {
     }
 }
 if ($ghBad.Count -eq 0) { Ok "GitHub blob 链接全部可解析" } else { Bad "GitHub blob 失效 $($ghBad.Count) 条" $ghBad }
+
+# ---------- 6) 侧栏覆盖（docsify 手写清单最容易"书里有、侧栏没有"） ----------
+$gsPath = Join-Path $Root 'scripts/tools/gen-sidebar.ps1'
+if (Test-Path $gsPath) {
+    & pwsh -NoProfile -File $gsPath -Root $Root -Check | Out-Host
+    if ($LASTEXITCODE -eq 0) { $script:pass++ } else { $script:fail++ }
+}
+else { Write-Host "  [SKIP] 未找到 gen-sidebar.ps1，跳过侧栏覆盖检查" -ForegroundColor DarkGray }
 
 # ---------- 4) 三 SHA 对齐 ----------
 $localSha = (git rev-parse HEAD).Trim()

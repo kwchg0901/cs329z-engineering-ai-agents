@@ -5,9 +5,13 @@
   - [全页底稿总索引](course/01-page-index.md)
 - **精讲章**
   - [L06 设计模式](course/L06-design-patterns/README.md)
+  - [L06 练习](course/L06-design-patterns/EXERCISES.md)
   - [L11 Agent 数据](course/L11-agent-data/README.md)
+  - [L11 练习](course/L11-agent-data/EXERCISES.md)
   - [L13 评测基础](course/L13-evaluation/README.md)
+  - [L13 练习](course/L13-evaluation/EXERCISES.md)
   - [L18 编码 Agent](course/L18-coding-agents/README.md)
+  - [L18 练习](course/L18-coding-agents/EXERCISES.md)
 - **流程与素材**
   - [全流程总览](course/PIPELINE.md)
   - [离线包与素材说明](course/ASSETS.md)
