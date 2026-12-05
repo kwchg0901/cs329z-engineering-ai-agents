@@ -20,7 +20,7 @@
 | `slides/*.png` | ❌ | ✅ | PDF 拆出的单页图 |
 | `pdf/` 原始讲义与论文 | ❌ | ✅ | 与飞书 Drive 同一批文件 |
 
-课程视频**不在离线包里**：18 条各 90–109 MB，单独走 [GitHub Release · cs329-videos-20261204](https://github.com/kwchg0901/cs329z-engineering-ai-agents/releases/tag/cs329-videos-20261204)（1.7 GB），飞书 [03 Videos](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) 作在线预览副本。理由：视频会把离线包从 567 MB 涨到 2.3 GB，且图片与视频的使用时机不同——写文档要图，看课要视频。
+课程视频**既不在离线包里、也不在仓库和 Release 里**：18 条各 90–109 MB，只在飞书 [03 Videos](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) 归档。理由有三条：视频会把离线包从 567 MB 涨到 2.3 GB；图片与视频的使用时机不同（写文档要图，看课要视频）；录像版权归 Stanford 与授课教师，公开仓再分发不合适。
 
 命名约定只有一条：**带图的那份加后缀、被 gitignore；仓库里那份不带图**（`page_index.git.md` 用 `.git` 中缀是历史命名，`README.images.md` 用 `.images` 后缀，语义一致：谁进仓库谁不裂图）。
 
@@ -54,9 +54,9 @@ PDF 统一落在 `_assets/pdf/` 一侧，不覆盖仓库目录。
 
 | 渠道 | 适用 | 备注 |
 | --- | --- | --- |
-| GitHub Release 附件 | 公开分发（**已用**） | 单文件上限 2 GB；视频已发 [cs329-videos-20261204](https://github.com/kwchg0901/cs329z-engineering-ai-agents/releases/tag/cs329-videos-20261204)（18 条 1.7 GB），全量素材包同渠道 |
-| 飞书 Drive | 在线预览 / 手机端 | 现有 L06、L11 两个单讲包与页面图文件夹；18 条视频归档在 03 Videos。注意分片上传临时令牌约 300 秒，批量上传必须一条一冷却 |
-| Gitee Release 附件 | 国内加速 | 有单文件体积限制，超过就只挂 GitHub |
+| 飞书 Drive（唯一渠道） | 离线包 zip、页面图文件夹、讲义 PDF、课程视频 | 18 条视频归档在 03 Videos；L06 / L11 两个单讲包与页面图文件夹也在同一空间。分片上传临时令牌约 300 秒，批量上传一条一冷却 |
+| 仓库 | 只放 Markdown 与索引 | 不含任何媒体文件 |
+| Release 附件 | **不使用** | 视频与素材包都不挂 Release：版权限于个人学习，公开再分发不合适；仓库页面也不该承担素材站的体积 |
 
 ## 版权与使用范围
 

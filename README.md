@@ -18,16 +18,15 @@ An archive of Stanford CS 329Z (Fall 2026): slides, videos, papers and a Chinese
 | 02 Readings 论文与博客 | reading list 去重后 57 篇（PDF） | https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc |
 | 03 Videos 课程视频 | 官网 18 个 YouTube 视频的高清 MP4（720p，单条 90–109 MB） | https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc |
 
-### 课程视频双通道
+### 课程视频的取用方式
 
-18 条视频有两条公开入口，内容一致（720p H.264 + AAC 64kbps），任选其一：
+18 条视频只在飞书云空间归档（720p H.264 + AAC 64kbps，单条 90–109 MB），仓库与 Release 都不托管视频文件：
 
-| 通道 | 覆盖 | 适合 | 地址 |
-| --- | --- | --- | --- |
-| **GitHub Release（权威源）** | 全量 18 条 + 全量素材包，共 1.7 GB | 批量下载、脚本抓取、长期可访问 | [cs329-videos-20261204](https://github.com/kwchg0901/cs329z-engineering-ai-agents/releases/tag/cs329-videos-20261204) |
-| 飞书 03 Videos | 逐条归档 | 在线预览、手机端直接看 | [飞书目录](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
+- 目录入口：[03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)
+- 单讲直达：见 [总索引](docs/course/01-page-index.md) 的「视频」列与各周文档顶部的「资料目录」
+- 官方原片：每讲的 YouTube 地址都写在对应周文档的表里，可在线看
 
-以 Release 为权威分发源的原因：飞书 Drive 的分片上传走 `upload_prepare → upload_part → upload_finish`，上传会话的临时鉴权只有约 300 秒有效期，同账号连续 prepare 会命中会话过期态并返回 `temporary token expired`，批量上传必须一条一冷却；Release 单文件上限 2 GB、无令牌窗口，失败可单条重传。
+**视频不进仓库、也不挂 Release** 的理由有两条：一是版权（录像归 Stanford 与授课教师，公开仓再分发不合适）；二是体积（1.7 GB 的 mp4 会把一个"纯文字仓库"变成素材站，clone 成本随之失真）。飞书 Drive 分片上传的临时鉴权只有约 300 秒有效期，批量上传必须一条一冷却——这条实测记录留在维护者手册里，读者不需要关心。
 
 ## 目录结构 / Layout
 

@@ -1,4 +1,4 @@
-# 全页底稿总索引 ·《Agent 工程进阶——Stanford CS329Z 中文改编》
+# 全页底稿总索引 / Page Index ·《Agent 工程进阶——Stanford CS329Z 中文改编》
 
 > Page-by-page Index · CS329: Engineering AI Agents (Chinese Remake)
 > 课程全称：**Agent 工程进阶——Stanford CS329Z 中文改编**（简称「Agent 工程进阶」）
@@ -11,7 +11,7 @@
 
 - 讲义：17 份｜合计 1491 页
 - 视频：18 条｜720p，单条 90–109MB；表里「视频」列的「有」指该讲有官方录像
-- 视频取用：GitHub Release [cs329-videos-20261204](https://github.com/kwchg0901/cs329z-engineering-ai-agents/releases/tag/cs329-videos-20261204)（全量 1.7GB，可单条下载）｜ 飞书 [03 Videos](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)（在线预览）
+- 视频取用：飞书 [03 Videos](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)（逐条归档，可在线预览／下载）；官方原片地址见各周文档表格。仓库与 Release 均不分发视频。
 - 精讲章：L06、L11、L13、L18 已完成；其余讲次按「主干讲次优先、超大综述讲次只留底稿」推进。
 
 | 讲 | 标题（中文 / English） | 页数 | 全页底稿 | 飞书 | 视频 | 精讲章 |
