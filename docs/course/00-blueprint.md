@@ -91,7 +91,7 @@
 | GitHub `EXERCISES.md` | 每讲一份独立习题册，只有题、不带答案，顶部一句话指回本章 | 便于打印、开卷、只刷题 |
 | 飞书文档 | 练习 + 答案平铺，答案节标题后加“（点击展开）”提示语 | 飞书不渲染 HTML `<details>`，硬塞会显示成裸标签 |
 
-生成方式：`python _work\make_git_readme.py docs\course\L06-design-patterns\README.images.md`（一次同时产出剥图折叠版 `README.md` 与 `EXERCISES.md`；脚本按 `**8.1 错。**`、`**1.**`、`**L1**` 三种答案排版自动切块）。飞书源 `README.images.md` 保持平铺，不动。
+生成方式：`python scripts\make_git_readme.py docs\course\L06-design-patterns\README.images.md`（一次同时产出剥图折叠版 `README.md` 与 `EXERCISES.md`；脚本按 `**8.1 错。**`、`**1.**`、`**L1**` 三种答案排版自动切块）。飞书源 `README.images.md` 保持平铺，不动。
 
 ## 六、两层交付物：全页底稿 + 精讲章
 

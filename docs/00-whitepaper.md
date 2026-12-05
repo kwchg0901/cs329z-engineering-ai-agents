@@ -113,7 +113,7 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 
 - 同步方向：以 Markdown 为唯一源，先在仓库改，再回写飞书同名文档；讲义 PDF、论文与视频归档在飞书 Drive，仓库只保留链接索引，不托管文件本体。
 
-- 一键回写：先抓官网重建 Markdown，再按上传清单重建资料索引，最后把同一份内容推回飞书同名文档（维护者本机操作，命令不入库）。
+- 一键回写：`python scripts/sync.py --feishu`（抓官网重建 Markdown，并按上传清单重建资料索引）。
 
 ## 八、资料存档（飞书 Drive）
 
@@ -123,7 +123,7 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 | --- | --- | --- | --- |
 | 01 Slides 讲义 | 讲义 PDF（官网未提供 pptx） | 17 | [01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) |
 | 02 Readings 论文与博客 | 论文与博客（PDF） | 57 | [02 Readings 论文与博客](https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc) |
-| 03 Videos 课程视频 | 课程视频（高清 MP4） | 9 | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
+| 03 Videos 课程视频 | 课程视频（高清 MP4） | 10 | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
 
 | 周次 | 讲义 | 阅读 | 视频 | 本周文档 |
 | --- | --- | --- | --- | --- |
@@ -132,7 +132,7 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 | W03 | 2 | 6 | 2 | [W03](https://my.feishu.cn/docx/CJXJdlrTEoXUGcxP7UwcSOEJn2f) |
 | W04 | 2 | 8 | 2 | [W04](https://my.feishu.cn/docx/Rvfedqw5YoeODYxTXQGcTBWnnxb) |
 | W05 | 2 | 6 | 2 | [W05](https://my.feishu.cn/docx/TT12dWeAvoXaMMxmKLTcCLLfnGd) |
-| W06 | 2 | 4 | 0 | [W06](https://my.feishu.cn/docx/MRywdXqBHo5dV4x5mIWcduXInJd) |
+| W06 | 2 | 4 | 1 | [W06](https://my.feishu.cn/docx/MRywdXqBHo5dV4x5mIWcduXInJd) |
 | W07 | 2 | 6 | 0 | [W07](https://my.feishu.cn/docx/H5MxdsAkooPeB7x9p4scWlCAn7g) |
 | W08 | 1 | 4 | 0 | [W08](https://my.feishu.cn/docx/N0vWdRGUJo6GANxY4kucR9S8nuh) |
 | W09 | 1 | 7 | 0 | [W09](https://my.feishu.cn/docx/XDhldSm4XoAWQHx1Eurcd5c6ndg) |
@@ -149,7 +149,7 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 | 全流程总览 | 从官网素材到可读课程的九个阶段、判据与入口命令 | [docs/course/PIPELINE.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/PIPELINE.md) |
 | 离线包机制 | 图片不入库的实现、文件矩阵、一键落位 | [docs/course/ASSETS.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/ASSETS.md) |
 | 读者一键落位 | `scripts/tools/setup-assets.ps1`（Windows）/ `setup-assets.sh`（macOS/Linux） | [GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/tree/main/scripts/tools) |
-| 中文进阶课 | 17 讲页级底稿与精讲章 | [docs/course/README.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/README.md) |
+| 中文进阶课《Agent 工程进阶》 | 17 讲页级底稿与精讲章 | [docs/course/README.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/README.md) |
 
 维护者侧的素材归档与讲义重写分别沉淀为 Skill `course-material-archive` 与 `course-notes-rebuild`，换一门课只需改清单、词表与目录三处。
 

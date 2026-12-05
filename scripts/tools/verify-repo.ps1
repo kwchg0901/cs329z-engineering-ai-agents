@@ -14,7 +14,7 @@
   2b) 内链目标必须是已跟踪文件（存在但被 gitignore/未 add → 公开侧 404）
   3) GitHub blob 链接逐条解析
   4) 本地 HEAD / GitHub main / Gitee main 三 SHA 对齐
-  5) /releases 无 asset、无标签
+  5) /releases 仅 cs329-videos-* 可带 asset
   6) docsify 侧栏覆盖：docs 下每篇读者面 md 都在 _sidebar.md 里（调 gen-sidebar.ps1 -Check）
 #>
 param(
@@ -166,16 +166,22 @@ else {
     elseif ($allSame) { Ok "三 SHA 同点：local=$($localSha.Substring(0,7)) $($pairs -join ' ')" }
     else { Bad "远端未对齐：local=$($localSha.Substring(0,7)) $($pairs -join ' ')" }
 
-    # ---------- 5) Release 无 asset ----------
+    # ---------- 5) Release 只允许视频备份 tag ----------
     if ($gh) {
         try {
             $h = @{ Authorization = "Bearer $($envMap['GITHUB_PAT'])"; 'User-Agent' = 'verify-repo' }
             $rels = @(Invoke-RestMethod -Uri "https://api.github.com/repos/$GithubRepo/releases" -Headers $h | Where-Object { $_ })
-            $assets = 0
-            foreach ($r in $rels) { $assets += @($r.assets).Count }
-            if ($rels.Count -eq 0) { Ok "Release 0 个、asset 0 个（视频与素材包都不入库、不挂 Release）" }
-            elseif ($assets -eq 0) { Ok "Release $($rels.Count) 个，但无 asset" }
-            else { Bad "Release 挂着 $assets 个 asset（口径：素材只走飞书 Drive）" }
+            $stray = 0; $videoAssets = 0
+            foreach ($r in $rels) {
+                $n = @($r.assets).Count
+                if ($n -eq 0) { continue }
+                if ($r.tag_name -like 'cs329-videos-*') { $videoAssets += $n }
+                else { $stray += $n; Write-Host "  [BAD] tag $($r.tag_name) 挂着 $n 个 asset（只允许 cs329-videos-* 放视频备份）" -ForegroundColor Red }
+            }
+            if ($stray -gt 0) { Bad "Release 有 $stray 个越界 asset（口径：仅 cs329-videos-* 可放视频备份）" }
+            elseif ($videoAssets -eq 0) { Ok "Release 无 asset，release 数 $($rels.Count)（视频正本在飞书）" }
+            elseif ($videoAssets -le 18) { Ok "Release 视频备份 $videoAssets 个（tag cs329-videos-*，属允许通道）" }
+            else { Bad "视频备份 $videoAssets 个 > 18，疑似重复上传" }
         }
         catch { Write-Host "  [SKIP] Release 检查失败：$($_.Exception.Message)" -ForegroundColor DarkGray }
     }

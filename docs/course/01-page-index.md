@@ -42,7 +42,7 @@
 | 文档 | 链接 |
 | --- | --- |
 | 00 课程改造方案：Agent 工程进阶 | [QGEWdoDEjon6erxKkL0c689nnXc](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc) |
-| CS329 中文进阶课 · 总目录 | [KLGZdrQRboNixxxoSZ8c3p5fn2m](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m) |
+| Agent 工程进阶 · 总目录 | [KLGZdrQRboNixxxoSZ8c3p5fn2m](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m) |
 | 01 全页底稿总索引（17 份讲义 / 1491 页） | [BSbEdOp4KoueWpx7ig3c4L6cnpe](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) |
 | L06 精讲章：Agent 设计模式（控制权、行动与上下文） | [Z2y8duZjsoUjiOxgVqHcuouvn0d](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) |
 | L06 全页底稿：86 页逐页讲稿对齐 | [MxMedwAZuogjyRxLCiGcBAren5e](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) |
