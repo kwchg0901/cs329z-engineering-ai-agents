@@ -20,13 +20,13 @@ An archive of Stanford CS 329Z (Fall 2026): slides, videos, papers and a Chinese
 
 ### 课程视频的取用方式
 
-18 条视频统一按 720p（H.264 + AAC 64kbps，单条 90–109 MB）归档：飞书云空间是正本，GitHub Release 另放一份同规格备份，都不进 git 历史。
+18 条视频只在飞书云空间归档（720p H.264 + AAC 64kbps，单条 90–109 MB），仓库与 Release 都不托管视频文件：
 
 - 目录入口：[03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)
 - 单讲直达：见 [总索引](docs/course/01-page-index.md) 的「视频」列与各周文档顶部的「资料目录」
 - 官方原片：每讲的 YouTube 地址都写在对应周文档的表里，可在线看
 
-**视频不进 git 历史** 的理由有两条：一是版权（录像归 Stanford 与授课教师，仓库不再分发原件）；二是体积（1.7 GB 的 mp4 会把一个"纯文字仓库"变成素材站，clone 成本随之失真）。所以正本放飞书 Drive；Release 里的那份备份（tag `cs329-videos-20261204`）删掉也不影响仓库可读。飞书 Drive 分片上传的临时鉴权只有约 300 秒有效期，批量上传必须一条一冷却——这条实测记录留在维护者手册里，读者不需要关心。
+**视频不进仓库、也不挂 Release** 的理由有两条：一是版权（录像归 Stanford 与授课教师，公开仓再分发不合适）；二是体积（1.7 GB 的 mp4 会把一个"纯文字仓库"变成素材站，clone 成本随之失真）。飞书 Drive 分片上传的临时鉴权只有约 300 秒有效期，批量上传必须一条一冷却——这条实测记录留在维护者手册里，读者不需要关心。
 
 ## 目录结构 / Layout
 

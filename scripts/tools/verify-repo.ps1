@@ -14,7 +14,7 @@
   2b) 内链目标必须是已跟踪文件（存在但被 gitignore/未 add → 公开侧 404）
   3) GitHub blob 链接逐条解析
   4) 本地 HEAD / GitHub main / Gitee main 三 SHA 对齐
-  5) /releases 仅 cs329-videos-* 可带 asset
+  5) /releases 无 asset（视频只在飞书 03 Videos）
   6) docsify 侧栏覆盖：docs 下每篇读者面 md 都在 _sidebar.md 里（调 gen-sidebar.ps1 -Check）
 #>
 param(
@@ -193,3 +193,4 @@ else {
     Write-Host "== 失败 $($script:fail) 项，通过 $($script:pass) 项 ==" -ForegroundColor Red
     exit 1
 }
+

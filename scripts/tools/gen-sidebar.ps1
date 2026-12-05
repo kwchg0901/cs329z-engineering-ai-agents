@@ -10,6 +10,7 @@
   首页       docs/README.md
   课程       course/README.md、course/00-blueprint.md、course/01-page-index.md
   精讲章     course/L*/README.md、course/L*/EXERCISES.md
+  全页底稿   course/L*/page_index.git.md（逐讲页级索引，按 L 号排序）
   流程与素材 course/PIPELINE.md、course/ASSETS.md
   周文档     weeks/*.md
   其他       其余 docs 根目录的 .md（如 00-whitepaper.md）
@@ -31,7 +32,7 @@ $docs = Join-Path (Resolve-Path $Root).Path $DocsDir
 if (-not (Test-Path $docs)) { Write-Error "找不到 docs 目录：$docs"; exit 2 }
 $sidebarPath = Join-Path $docs "_sidebar.md"
 
-$excluded = '\.(git|images)\.md$'
+$excluded = '\.images\.md$|page_speech\.git\.md$'
 # 只认 git 跟踪的文件：工作区里的 page_index.md / page_speech.md 等生成副本不进侧栏
 $trackedDocs = @(git -C $Root ls-files 2>$null | Where-Object { $_ -match '^docs/.+\.md$' })
 $all = if ($trackedDocs.Count) {
@@ -47,6 +48,7 @@ function Section-Of([string]$rel) {
     if ($rel -eq 'README.md') { return 'home' }
     if ($rel -in @('course/README.md', 'course/00-blueprint.md', 'course/01-page-index.md')) { return 'course' }
     if ($rel -match '^course/L\d+[^/]*/(README|EXERCISES)\.md$') { return 'chapter' }
+    if ($rel -match '^course/L\d+[^/]*/page_index\.git\.md$') { return 'lecture' }
     if ($rel -in @('course/PIPELINE.md', 'course/ASSETS.md')) { return 'flow' }
     if ($rel -match '^weeks/[^/]+\.md$') { return 'week' }
     return 'other'
@@ -57,6 +59,16 @@ function Short-Title([string]$rel) {
         Where-Object { $_ -match '^#\s+\S' } | Select-Object -First 1)
     if ($rel -match 'EXERCISES\.md$' -and $rel -match '(L\d+)') {
         return "$($matches[1]) 练习"
+    }
+    # 全页底稿：H1 形如「L18-coding-agents · 编码 Agent：…」，取 · 之后的中文名
+    if ($rel -match 'page_index\.git\.md$' -and $h1) {
+        $code = [regex]::Match($rel, 'L\d+').Value
+        $parts = ($h1 -replace '^#\s+', '') -split '·'
+        if ($parts.Count -ge 2) {
+            $cn = $parts[1].Trim()
+            if ($cn.Length -gt 14) { $cn = $cn.Substring(0, 14) + '…' }
+            return "$code $cn"
+        }
     }
     $t = if ($h1) { ($h1 -replace '^#\s+', '').Trim() } else { [IO.Path]::GetFileNameWithoutExtension($rel) }
     $t = (($t -split '·')[0] -split ' / ')[0].Trim()
@@ -72,11 +84,12 @@ if (Test-Path $sidebarPath) {
     }
 }
 
-$groups = [ordered]@{ home = @(); course = @(); chapter = @(); flow = @(); week = @(); other = @() }
+$groups = [ordered]@{ home = @(); course = @(); chapter = @(); lecture = @(); flow = @(); week = @(); other = @() }
 foreach ($rel in ($all | Sort-Object)) {
     $groups[(Section-Of $rel)] += [pscustomobject]@{ href = $rel; rel = $rel }
 }
 $groups['chapter'] = @($groups['chapter'] | Sort-Object { [int]([regex]::Match($_.href, 'L(\d+)').Groups[1].Value -replace '^$', '0') }, { if ($_.href -match 'README\.md$') { 0 } else { 1 } })
+$groups['lecture'] = @($groups['lecture'] | Sort-Object { [int]([regex]::Match($_.href, 'L(\d+)').Groups[1].Value -replace '^$', '0') })
 # 组内固定顺序：总目录在前，练习跟在讲次后
 function Reorder([object[]]$items, [string[]]$order) {
     $ranked = $items | Sort-Object { $i = [array]::IndexOf($order, $_.href); if ($i -lt 0) { 999 } else { $i } }
@@ -108,7 +121,9 @@ if ($Check) {
 }
 
 function Line-For($item) {
-    $t = if ($known.Contains($item.href)) { $known[$item.href] } else { Short-Title $item.rel }
+    $t = if ($item.href -match 'page_index\.git\.md$') { Short-Title $item.rel }
+         elseif ($known.Contains($item.href)) { $known[$item.href] }
+         else { Short-Title $item.rel }
     return "  - [$t]($($item.href))"
 }
 
@@ -117,6 +132,7 @@ $sb = [System.Text.StringBuilder]::new()
 foreach ($s in @(
         @{ title = '课程'; key = 'course' },
         @{ title = '精讲章'; key = 'chapter' },
+        @{ title = '全页底稿'; key = 'lecture' },
         @{ title = '流程与素材'; key = 'flow' },
         @{ title = '周文档'; key = 'week' },
         @{ title = '其他'; key = 'other' })) {
