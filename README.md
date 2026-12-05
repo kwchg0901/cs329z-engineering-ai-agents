@@ -48,11 +48,11 @@ cs329z-engineering-ai-agents/
 │           ├── page_index.git.md    文字版（入库）
 │           ├── page_index.md        图文版（离线包提供，不入库）
 │           └── slides/pNNN.png      拆页图（离线包提供，不入库）
-└── scripts/tools/                   素材与分发脚本（入库）
+└── scripts/tools/                   素材脚本与质量门（入库）
     ├── setup-assets.ps1             Windows 一键落位
     ├── setup-assets.sh              macOS/Linux 一键落位
     ├── pack-assets.ps1              重新打离线包
-    └── release-assets.ps1           上传单文件到 GitHub Release
+    └── verify-repo.ps1              仓库质量门（体量/死链/blob/SHA/Release）
 ```
 
 每个周文档的结构固定为：本周概览表 → 本周资料（飞书存档链接）→ 逐讲（中文导读 / 官方英文摘要 / 讲义与视频 / 必读 / 补充阅读）→ 本周节点。讲义 PDF、论文与视频本体放在飞书 Drive，仓库只留索引。
