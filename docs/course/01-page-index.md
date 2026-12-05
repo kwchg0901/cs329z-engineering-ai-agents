@@ -1,12 +1,15 @@
 # 全页底稿总索引 / Page Index ·《Agent 工程进阶——Stanford CS329Z 中文改编》
 
 > Page-by-page Index · CS329: Engineering AI Agents (Chinese Remake)
+>
 > 课程全称：**Agent 工程进阶——Stanford CS329Z 中文改编**（简称「Agent 工程进阶」）
 
 **入口**：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents/blob/master/docs/course/01-page-index.md)
 
 > 每一讲对应一份**全页底稿**：PDF 的每一页都有标题、文字节选和批注位。
+>
 > 「全页底稿」= 提交到仓库的 `page_index.git.md`：无图片语法、不会裂图，链接是仓库绝对地址，在 GitHub/Gitee/飞书里都能直接点。
+>
 > 页面图（`slides/pNNN.png`）版权归 Stanford 及课程作者，不随公开仓库分发。
 
 - 讲义：17 份｜合计 1491 页
@@ -54,4 +57,3 @@
 - 「全页底稿」列只给仓库里的 `page_index.git.md`：无图片语法，手机上点开也不会裂图；链接写的是仓库绝对地址，在飞书、微信、Issue 里都能直接点。
 - 页面图（`slides/pNNN.png`）不随仓库分发（版权归 Stanford 及作者）；老版本里指向 `page_index.md` 和相对路径的链接，在别人的机器上必然是裂图/死链，已全部替换。
 - 「飞书」列是该讲的飞书在线文档；没有发布过的写「待建」。
-

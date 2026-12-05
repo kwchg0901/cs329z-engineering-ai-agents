@@ -1,13 +1,21 @@
 # L06 Agent 设计模式：控制权、行动与上下文
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜本讲 L06
+>
 > 读完你能做到：给定一个任务，能说清该用 workflow 还是 agent，并写出失败条件与回滚点。
+>
 > 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。
-> 源讲：Stanford CS329Z *Agent Design Patterns and Scaffolds*（Mon Oct 12）
+>
+> 源讲：Stanford CS329Z *Agent Design Patterns and Scaffolds* （Mon Oct 12）
+>
 > 讲义：[lecture06.pdf](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)｜视频：[youtu.be/JC_pLC5EX_w](https://youtu.be/JC_pLC5EX_w)
+>
 > 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。
+>
 > 课程位置：L05 之后的第一篇正文；L01–L05 压成三篇先修速通，见[课程地图](../00-blueprint.md)。
+>
 > 全页底稿：[86 页逐页对照](page_speech.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲。
+>
 > 本讲解决一个决策：**哪些控制权交给代码，哪些交给模型，模型每一步又该看到什么。**
 
 <details>

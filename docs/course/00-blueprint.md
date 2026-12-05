@@ -1,7 +1,9 @@
 # 课程改造方案 / Blueprint ·《Agent 工程进阶——Stanford CS329Z 中文改编》
 
 > 课程全称：**Agent 工程进阶——Stanford CS329Z 中文改编**（简称「Agent 工程进阶」）
-> 源课：Stanford CS 329Z *Engineering AI Agents*（Fall 2026）
+>
+> 源课：Stanford CS 329Z *Engineering AI Agents* （Fall 2026）
+>
 > 定位：不是翻译课，是给“学过 LLM 基础、动手写过一两个 demo”的中文学习者，补上工程判断力。
 
 ## 一、要解决的真问题

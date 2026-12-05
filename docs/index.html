@@ -24,8 +24,30 @@
       alias: {
         '/.*/_sidebar.md': '/_sidebar.md'
       },
-      subMaxLevel: 3,
+      subMaxLevel: 0,
       maxLevel: 3,
+      // 相对链接（如 ../ASSETS.md、page_speech.md）在 hash 路由下会失效：
+      // 关闭 docsify 的自动编译，改由下面的插件按当前路由目录解析
+      noCompileLinks: [/.*/],
+      plugins: [
+        function (hook) {
+          hook.doneEach(function () {
+            var route = (location.hash || '').replace(/^#\/?/, '').split('?')[0];
+            var dir = route.indexOf('/') >= 0 ? route.slice(0, route.lastIndexOf('/')) : '';
+            document.querySelectorAll('.markdown-section a').forEach(function (a) {
+              var raw = a.getAttribute('href') || '';
+              if (!raw || /^(https?:|mailto:|tel:|#|\/)/.test(raw)) return;
+              if (!/\.md(#|$)/.test(raw)) return;
+              var stack = [];
+              ((dir ? dir + '/' : '') + raw.replace(/\.md(?=#|$)/, '')).split('/').forEach(function (s) {
+                if (s === '..') stack.pop();
+                else if (s !== '.' && s !== '') stack.push(s);
+              });
+              a.setAttribute('href', '#/' + stack.join('/'));
+            });
+          });
+        }
+      ],
       homepage: 'README.md',
       auto2top: true,
       search: {

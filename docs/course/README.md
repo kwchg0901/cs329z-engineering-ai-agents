@@ -1,8 +1,11 @@
 # 《Agent 工程进阶——Stanford CS329Z 中文改编》 / Engineering AI Agents: Chinese Rewrite
 
 > 课程全称：**Agent 工程进阶——Stanford CS329Z 中文改编**（简称「Agent 工程进阶」）
-> 源课：Stanford CS329Z *Engineering AI Agents*（Fall 2026）
+>
+> 源课：Stanford CS329Z *Engineering AI Agents* （Fall 2026）
+>
 > 不是逐讲翻译，而是按“决策点 → 讲义证据 → 视频原话 → 最小实现 → 练习”重写的中文进阶课。
+>
 > 读法：先看下面「一眼看全课」和「学习路径」，再按讲次进入精讲章；每章末尾有机考题，答案折叠。
 
 ## 一眼看全课

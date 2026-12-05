@@ -1,13 +1,21 @@
 # L11 Agent 需要什么样的数据：轨迹、环境与五种采集策略
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜本讲 L11
+>
 > 读完你能做到：判断一个 agent 缺的是轨迹还是环境，并给出“先录 200 条当金标准”的采集方案。
+>
 > 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。
-> 源讲：Stanford CS329Z *What Data Do Agents Need?*（W06 · lecture11，75 页）
+>
+> 源讲：Stanford CS329Z *What Data Do Agents Need?* （W06 · lecture11，75 页）
+>
 > 讲义：`W06-lecture11.pdf`｜视频：`W06-lec11-What Data Do Agents Need.mp4`（本地；页面图与 PDF 走离线包与飞书，见 [ASSETS.md](../ASSETS.md)）
+>
 > 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。
+>
 > 课程位置：L06 之后第二篇正文。L06 讲“控制权怎么放”，本篇讲“数据怎么造”。
+>
 > 全页底稿：[75 页逐页对照](page_speech.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲，只选 18 页。
+>
 > 本讲解决一个决策：**你的 agent 缺的是更好的提示，还是它从来没在环境里练过？**
 
 <details>
