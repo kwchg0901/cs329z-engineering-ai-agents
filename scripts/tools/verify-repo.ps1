@@ -11,6 +11,7 @@
 断言：
   1) 跟踪文件无媒体与 .py
   2) 代码块感知的相对/本地死链扫描
+  2b) 内链目标必须是已跟踪文件（存在但被 gitignore/未 add → 公开侧 404）
   3) GitHub blob 链接逐条解析
   4) 本地 HEAD / GitHub main / Gitee main 三 SHA 对齐
   5) /releases 无 asset、无标签
@@ -82,7 +83,9 @@ else { Bad "跟踪文件里混入媒体或 .py（$($leak.Count) 个）" $leak }
 
 # ---------- 2) 代码块感知的死链扫描 ----------
 $mdFiles = @($tracked | Where-Object { $_ -match '\.md$' })
+$trackedSet = [System.Collections.Generic.HashSet[string]]::new([string[]]$tracked, [StringComparer]::OrdinalIgnoreCase)
 $badLinks = @()
+$ghostLinks = @()
 foreach ($f in $mdFiles) {
     $dir = Split-Path $f -Parent
     if ([string]::IsNullOrWhiteSpace($dir)) { $dir = "." }
@@ -98,13 +101,24 @@ foreach ($f in $mdFiles) {
             if ($url -match '^(https?:|mailto:|#)') { continue }
             $local = ($url -replace '#.*$', '')
             if ($local -eq '') { continue }
-            $full = if ($local -match '^[A-Za-z]:/') { $local } else { Join-Path $dir $local }
-            if (-not (Test-Path -LiteralPath ($full -replace '/', '\'))) { $badLinks += "$f -> $url" }
+            if ($local -match '^[A-Za-z]:/') {
+                if (-not (Test-Path -LiteralPath ($local -replace '/', '\'))) { $badLinks += "$f -> $url" }
+                continue
+            }
+            $full = Join-Path $dir $local
+            if (-not (Test-Path -LiteralPath ($full -replace '/', '\'))) { $badLinks += "$f -> $url"; continue }
+            # 文件存在但没入库（被 gitignore 或未 add）：仓库读者拿到的是 404
+            if ($local -match '\.md$') {
+                $relPath = [System.IO.Path]::GetFullPath($full).Substring($Root.Length + 1).Replace('\', '/')
+                if (-not $trackedSet.Contains($relPath)) { $ghostLinks += "$f -> $url（文件在但未跟踪，公开侧 404）" }
+            }
         }
     }
 }
 if ($badLinks.Count -eq 0) { Ok "死链 0（$($mdFiles.Count) 篇 Markdown，已剥离代码块与行内代码）" }
 else { Bad "死链 $($badLinks.Count) 条" $badLinks }
+if ($ghostLinks.Count -eq 0) { Ok "内链目标全部已跟踪（不存在“本地有、仓库无”的幽灵链接）" }
+else { Bad "幽灵内链 $($ghostLinks.Count) 条：指向被 gitignore 或未 add 的本地文件" $ghostLinks }
 
 # ---------- 3) GitHub blob 链接可解析 ----------
 $ghBad = @()

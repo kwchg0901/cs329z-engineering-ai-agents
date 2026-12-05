@@ -14,7 +14,7 @@
 >
 > 课程位置：L05 之后的第一篇正文；L01–L05 压成三篇先修速通，见[课程地图](../00-blueprint.md)。
 >
-> 全页底稿：[86 页逐页对照](page_speech.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲。
+> 全页底稿：[86 页逐页对照](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_speech.git.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲。
 >
 > 本讲解决一个决策：**哪些控制权交给代码，哪些交给模型，模型每一步又该看到什么。**
 
@@ -461,7 +461,7 @@ Harness：每个功能都是取舍；极简不是更好，是把责任换了个�
 
 ## 12. 附录：页面与视频时间码
 
-下表是本讲用到的讲义页在视频里首次稳定出现的位置，点时间码可直接跳转。时间码来自 0.5fps 抽帧 + dHash 页面对比，讲者镜头切换会带来几秒误差。完整 86 页（含未命中页与无投影时段）见[逐页对照底稿](page_speech.md)。
+下表是本讲用到的讲义页在视频里首次稳定出现的位置，点时间码可直接跳转。时间码来自 0.5fps 抽帧 + dHash 页面对比，讲者镜头切换会带来几秒误差。完整 86 页（含未命中页与无投影时段）见[逐页对照底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_speech.git.md)。
 
 | 讲义页 | 主题 | 视频 |
 | --- | --- | --- |

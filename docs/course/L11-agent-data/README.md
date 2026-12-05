@@ -14,7 +14,7 @@
 >
 > 课程位置：L06 之后第二篇正文。L06 讲“控制权怎么放”，本篇讲“数据怎么造”。
 >
-> 全页底稿：[75 页逐页对照](page_speech.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲，只选 18 页。
+> 全页底稿：[75 页逐页对照](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.git.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲，只选 18 页。
 >
 > 本讲解决一个决策：**你的 agent 缺的是更好的提示，还是它从来没在环境里练过？**
 
@@ -449,11 +449,11 @@ A. 最真但最贵　B. 真跑但便宜　C. 不执行、纯合成　D. 连世�
 
 ## 16 与“全页底稿”的区别
 
-本篇是精讲章，只覆盖 18 / 75 页；剩下 57 页（含大量论文细节图、实验表格、逐条引用）在[全页底稿](page_speech.md)里逐页保留。两者的分工与取舍规则见[docs/course/README.md § 三层交付物](../README.md#三层交付物全页底稿精讲章速记)。
+本篇是精讲章，只覆盖 18 / 75 页；剩下 57 页（含大量论文细节图、实验表格、逐条引用）在[全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.git.md)里逐页保留。两者的分工与取舍规则见[docs/course/README.md § 三层交付物](../README.md#三层交付物全页底稿精讲章速记)。
 
 ## 17 附录：页面与视频时间码
 
-下表是本篇用到的讲义页在视频里首次稳定出现的位置。时间码来自 0.5fps 抽帧 + dHash 页面对比，讲者镜头切换会带来几秒误差；完整 75 页（含 15 个未命中页与 39 段无投影时段）见[逐页对照底稿](page_speech.md)。
+下表是本篇用到的讲义页在视频里首次稳定出现的位置。时间码来自 0.5fps 抽帧 + dHash 页面对比，讲者镜头切换会带来几秒误差；完整 75 页（含 15 个未命中页与 39 段无投影时段）见[逐页对照底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.git.md)。
 
 | 讲义页 | 主题 | 视频 |
 | --- | --- | --- |
