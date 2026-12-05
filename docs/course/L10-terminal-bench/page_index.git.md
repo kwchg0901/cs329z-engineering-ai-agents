@@ -1,5 +1,6 @@
 # L10-terminal-bench · 客座讲座：Terminal-Bench
 
+> 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L10 · 全页底稿 · 页级索引
 > Guest Lecture: Terminal-Bench
 
 **导航**：[全页底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ 本讲 Git 目录：`docs/course/L10-terminal-bench` ｜ 图文版（带页面图）不入库，只在本机 `page_index.md` 与飞书图文版里看
@@ -20,6 +21,7 @@
 - [L11 全页底稿：75 页逐页讲稿对齐](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)
 - [L11 精讲章：Agent 需要什么样的数据（轨迹、环境与五种采集策略）](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh)
 - [L13 全页底稿：71 页逐页讲稿对齐](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh)
+- [L13 精讲章：评测基础与基准设计（基准的坑与可信分数）](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh)
 
 ## 页面总览
 

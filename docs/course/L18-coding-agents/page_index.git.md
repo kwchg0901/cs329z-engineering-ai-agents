@@ -1,5 +1,6 @@
 # L18-coding-agents · 编码与软件 Agent
 
+> 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L18 · 全页底稿 · 页级索引
 > Coding & Software Agents
 
 **导航**：[全页底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ 本讲 Git 目录：`docs/course/L18-coding-agents` ｜ 图文版（带页面图）不入库，只在本机 `page_index.md` 与飞书图文版里看

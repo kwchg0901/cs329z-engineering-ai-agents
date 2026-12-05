@@ -1,12 +1,33 @@
 # L06 Agent 设计模式：控制权、行动与上下文
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜本讲 L06
+> 读完你能做到：给定一个任务，能说清该用 workflow 还是 agent，并写出失败条件与回滚点。
+> 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。
 > 源讲：Stanford CS329Z *Agent Design Patterns and Scaffolds*（Mon Oct 12）
 > 讲义：[lecture06.pdf](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)｜视频：[youtu.be/JC_pLC5EX_w](https://youtu.be/JC_pLC5EX_w)
 > 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。
 > 课程位置：L05 之后的第一篇正文；L01–L05 压成三篇先修速通，见[课程地图](../00-blueprint.md)。
 > 全页底稿：[86 页逐页对照](page_speech.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲。
 > 本讲解决一个决策：**哪些控制权交给代码，哪些交给模型，模型每一步又该看到什么。**
+
+<details>
+<summary>本讲目录（13 节，点击展开）</summary>
+
+- 0. 一个熟悉的翻车现场
+- 1. 概念卡
+- 2. 控制权在哪：Workflow 还是 Agent
+- 3. 五种工作流模式
+- 4. 推理与行动：Agent 的五种“内核”
+- 5. 上下文工程：模型每一步看到什么
+- 6. 案例：Pi 的极简 harness
+- 7. 最小实现：一个带预算的 ReAct 循环
+- 8. 练习
+- 9. 答案与解析
+- 10. 延伸阅读
+- 11. 一页速记
+- 12. 附录：页面与视频时间码
+
+</details>
 
 ## 0. 一个熟悉的翻车现场
 

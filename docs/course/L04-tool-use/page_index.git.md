@@ -1,5 +1,6 @@
 # L04-tool-use · 工具使用与函数调用
 
+> 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L04 · 全页底稿 · 页级索引
 > Tool Use & Function Calling
 
 **导航**：[全页底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ 本讲 Git 目录：`docs/course/L04-tool-use` ｜ 图文版（带页面图）不入库，只在本机 `page_index.md` 与飞书图文版里看

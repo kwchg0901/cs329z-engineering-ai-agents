@@ -1,5 +1,6 @@
 # L13-evaluation · 评测基础与基准设计
 
+> 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L13 · 全页底稿 · 页级索引
 > Evaluation Fundamentals & Benchmark Design
 
 **导航**：[全页底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ 本讲 Git 目录：`docs/course/L13-evaluation` ｜ 图文版（带页面图）不入库，只在本机 `page_index.md` 与飞书图文版里看
