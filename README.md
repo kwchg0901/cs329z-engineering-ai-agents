@@ -32,28 +32,40 @@ An archive of Stanford CS 329Z (Fall 2026): slides, videos, papers and a Chinese
 
 ```
 cs329z-engineering-ai-agents/
-├── README.md                        仓库总览（本文件）
-├── docs/
-│   ├── 00-whitepaper.md             课程总览 → 飞书「CS329 白皮书」
-│   ├── weeks/                       周索引 Weekly index（W01–W12，12 篇）
+├── README.md                         仓库总览（本文件）
+├── LICENSE                           MIT 正文（不含讲义/录像/论文）
+├── NOTICE.md                         素材授权范围与取用方式
+├── .gitignore                        媒体与本地配置的排除规则
+├── .env.example                      推送与 API 配置样例（无真实凭据）
+├── docs/                             正文与在线书
+│   ├── index.html                    docsify 入口
+│   ├── _sidebar.md                   侧栏（gen-sidebar.ps1 生成）
+│   ├── _404.md                       自定义 404，给出四个出口
+│   ├── .nojekyll                     关掉 Jekyll，保住下划线文件
+│   ├── feishu-map.json               文档 ↔ 飞书 token 映射
+│   ├── 00-whitepaper.md              课程总览 → 飞书「CS329 白皮书」
+│   ├── weeks/                        周索引 W01–W12（12 篇）
 │   │   ├── W01-foundations-and-landscape.md
 │   │   └── …
-│   └── course/                      中文进阶课 Chinese rewrite（17 讲）
-│       ├── README.md                总目录
-│       ├── 00-blueprint.md          改造方案
-│       ├── 01-page-index.md         全页底稿总索引（文字版）
-│       ├── ASSETS.md                离线包说明（图片/PDF 如何取）
-│       ├── PIPELINE.md              生产流水线九阶段
-│       └── L09-optimization/        讲目录示例（共 17 个）
-│           ├── page_index.git.md    文字版（入库）
-│           ├── page_index.md        图文版（离线包提供，不入库）
-│           └── slides/pNNN.png      拆页图（离线包提供，不入库）
-└── scripts/tools/                   素材脚本与质量门（入库）
-    ├── setup-assets.ps1             Windows 一键落位
-    ├── setup-assets.sh              macOS/Linux 一键落位
-    ├── pack-assets.ps1              重新打离线包
-    └── verify-repo.ps1              仓库质量门（体量/死链/blob/SHA/Release）
+│   └── course/                       中文进阶课（17 讲）
+│       ├── README.md                 总目录
+│       ├── 00-blueprint.md           改造方案
+│       ├── 01-page-index.md          全页底稿总索引
+│       ├── ASSETS.md                 离线包说明：图片与 PDF 怎么取
+│       ├── PIPELINE.md               生产流水线九阶段
+│       └── L09-optimization/         讲目录示例（共 17 个）
+│           ├── page_index.git.md     文字版（入库）
+│           ├── page_index.md         图文版（离线包提供，不入库）
+│           └── slides/pNNN.png       拆页图（离线包提供，不入库）
+└── scripts/tools/                    随仓库分发的脚本
+    ├── setup-assets.ps1              Windows 一键落位
+    ├── setup-assets.sh               macOS / Linux 一键落位
+    ├── pack-assets.ps1               重新打离线包
+    ├── gen-sidebar.ps1               按 docs/ 重建侧栏
+    └── verify-repo.ps1               质量门：体量/死链/blob/SHA/Release/侧栏
 ```
+
+`scripts/` 下另有一批本地私有脚本（同步、推送、打包上传），不随仓库分发。
 
 每个周文档的结构固定为：本周概览表 → 本周资料（飞书存档链接）→ 逐讲（中文导读 / 官方英文摘要 / 讲义与视频 / 必读 / 补充阅读）→ 本周节点。讲义 PDF、论文与视频本体放在飞书 Drive，仓库只留索引。
 

@@ -14,7 +14,7 @@
 param(
     [string]$Zip = "",
     [string]$Url = "",
-    [string]$Dest = (Split-Path -Parent $PSScriptRoot),
+    [string]$Dest = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path,
     [switch]$Force
 )
 

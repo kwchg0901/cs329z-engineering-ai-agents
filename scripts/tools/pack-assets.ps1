@@ -15,7 +15,7 @@ docs/course/*/page_index.md 里的 `![P001](slides/p001.png)` 正常显示。
   pwsh tools/pack-assets.ps1 -AttachDir D:\Proj\CS329-attachments
 #>
 param(
-    [string]$RepoRoot = (Split-Path -Parent $PSScriptRoot),
+    [string]$RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot "..\..")).Path,
     [string]$AttachDir = "D:\Proj\CS329-attachments",
     [string]$Only = "",
     [switch]$IncludePdf,
