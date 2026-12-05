@@ -166,22 +166,18 @@ else {
     elseif ($allSame) { Ok "三 SHA 同点：local=$($localSha.Substring(0,7)) $($pairs -join ' ')" }
     else { Bad "远端未对齐：local=$($localSha.Substring(0,7)) $($pairs -join ' ')" }
 
-    # ---------- 5) Release 只允许视频备份 tag ----------
+    # ---------- 5) Release 必须为零（视频只在飞书） ----------
     if ($gh) {
         try {
             $h = @{ Authorization = "Bearer $($envMap['GITHUB_PAT'])"; 'User-Agent' = 'verify-repo' }
             $rels = @(Invoke-RestMethod -Uri "https://api.github.com/repos/$GithubRepo/releases" -Headers $h | Where-Object { $_ })
-            $stray = 0; $videoAssets = 0
+            $assets = 0
             foreach ($r in $rels) {
                 $n = @($r.assets).Count
-                if ($n -eq 0) { continue }
-                if ($r.tag_name -like 'cs329-videos-*') { $videoAssets += $n }
-                else { $stray += $n; Write-Host "  [BAD] tag $($r.tag_name) 挂着 $n 个 asset（只允许 cs329-videos-* 放视频备份）" -ForegroundColor Red }
+                if ($n -gt 0) { $assets += $n; Write-Host "  [BAD] tag $($r.tag_name) 挂着 $n 个 asset（口径：视频只在飞书）" -ForegroundColor Red }
             }
-            if ($stray -gt 0) { Bad "Release 有 $stray 个越界 asset（口径：仅 cs329-videos-* 可放视频备份）" }
-            elseif ($videoAssets -eq 0) { Ok "Release 无 asset，release 数 $($rels.Count)（视频正本在飞书）" }
-            elseif ($videoAssets -le 18) { Ok "Release 视频备份 $videoAssets 个（tag cs329-videos-*，属允许通道）" }
-            else { Bad "视频备份 $videoAssets 个 > 18，疑似重复上传" }
+            if ($assets -gt 0) { Bad "Release 共 $assets 个 asset（口径：恒为 0）" }
+            else { Ok "Release 0 个、asset 0 个（视频只在飞书 03 Videos）" }
         }
         catch { Write-Host "  [SKIP] Release 检查失败：$($_.Exception.Message)" -ForegroundColor DarkGray }
     }
