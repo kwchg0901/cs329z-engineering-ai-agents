@@ -1,0 +1,28 @@
+- [首页](README.md)
+- **课程**
+  - [课程总目录](course/README.md)
+  - [00 改造方案](course/00-blueprint.md)
+  - [全页底稿总索引](course/01-page-index.md)
+- **精讲章**
+  - [L06 设计模式](course/L06-design-patterns/README.md)
+  - [L11 Agent 数据](course/L11-agent-data/README.md)
+  - [L13 评测基础](course/L13-evaluation/README.md)
+  - [L18 编码 Agent](course/L18-coding-agents/README.md)
+- **流程与素材**
+  - [全流程总览](course/PIPELINE.md)
+  - [离线包与素材说明](course/ASSETS.md)
+- **周文档**
+  - [W01 基础与全景](weeks/W01-foundations-and-landscape.md)
+  - [W02 LLM 构建基础与 RAG](weeks/W02-llm-builders-and-rag.md)
+  - [W03 工具调用与框架编排](weeks/W03-tools-and-frameworks.md)
+  - [W04 设计模式与记忆](weeks/W04-patterns-and-memory.md)
+  - [W05 多智能体与优化](weeks/W05-multi-agent-and-optimization.md)
+  - [W06 Terminal-Bench 与 Agent 数据](weeks/W06-terminal-bench-and-data.md)
+  - [W07 数据选择与评测](weeks/W07-data-selection-and-eval.md)
+  - [W08 吴恩达对话与 Judge](weeks/W08-andrew-ng-and-judge.md)
+  - [W09 SWE-bench 与安全](weeks/W09-swebench-and-safety.md)
+  - [W10 感恩节停课](weeks/W10-thanksgiving-recess.md)
+  - [W11 编码 Agent 与主动式 Agent](weeks/W11-coding-and-proactive-agents.md)
+  - [W12 Demo Day](weeks/W12-final-demo-day.md)
+- **其他**
+  - [课程白皮书](00-whitepaper.md)

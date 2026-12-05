@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Agent 工程进阶 · Stanford CS329Z 中文改编</title>
+  <meta name="description" content="Stanford CS329Z Engineering AI Agents 的中文改编课：精讲章、全页底稿、周文档与练习。">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <style>
+    :root { --theme-color: #2f6feb; }
+    .sidebar-toggle { bottom: 12px; }
+    .markdown-section table { display: table; width: 100%; }
+    .markdown-section code { white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <div id="app">正在加载…</div>
+  <script>
+    window.$docsify = {
+      name: 'Agent 工程进阶',
+      repo: 'kwchg0901/cs329z-engineering-ai-agents',
+      loadSidebar: true,
+      subMaxLevel: 3,
+      maxLevel: 3,
+      homepage: 'README.md',
+      auto2top: true,
+      search: {
+        placeholder: '搜索讲义、精讲章、练习…',
+        noData: '没有匹配结果',
+        depth: 3,
+        paths: 'auto'
+      },
+      copyCode: { buttonText: '复制', errorText: '复制失败', successText: '已复制' }
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1/components/prism-powershell.min.js"></script>
+</body>
+</html>
