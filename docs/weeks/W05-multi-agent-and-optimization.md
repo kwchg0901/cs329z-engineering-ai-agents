@@ -1,4 +1,4 @@
-# W05 第5周 · 多智能体与优化
+# W05 第5周 · 多智能体与优化 / Multi-Agent & Optimization
 
 > Stanford CS329Z: Engineering AI Agents（Fall 2026）
 
@@ -32,6 +32,11 @@
 4. [W05-R27-Agrawal et al. GEPA Reflective Prompt Evolution Can Outperform Reinfor.pdf](https://my.feishu.cn/file/KJYsbx89Oo7y9fxkyg0c9vYfnPd)
 5. [W05-R28-Opsahl-Ong et al. Optimizing Instructions and Demonstrations for Multi.pdf](https://my.feishu.cn/file/HMjRbJse5o1hmyxi0PicaptBnYb)
 6. [W05-R29-Shao et al. DeepSeekMath Pushing the Limits of Mathematical Reasoning.pdf](https://my.feishu.cn/file/XDo4bE3FQockWkxJ1BWcc3k0nXD)
+
+**课程视频（2）**
+
+1. [W05-lec08-Multi-Agent Systems.mp4](https://my.feishu.cn/file/WO1sbyfPdoFxJrxMAZ6cX5uFn2d)
+2. [W05-lec09-Optimization.mp4](https://my.feishu.cn/file/CB5fb0Q60oLptgxI4CTcPqXcnzA)
 
 ## 第1讲｜多智能体系统（Mon Oct 19）
 

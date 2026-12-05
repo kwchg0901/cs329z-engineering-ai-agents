@@ -1,4 +1,4 @@
-# W03 第3周 · 工具调用与框架编排
+# W03 第3周 · 工具调用与框架编排 / Tools & Frameworks
 
 > Stanford CS329Z: Engineering AI Agents（Fall 2026）
 
@@ -32,6 +32,11 @@
 4. [W03-R13-Khattab et al. DSPy Compiling Declarative Language Model Calls into Se.pdf](https://my.feishu.cn/file/OtiXb9hoxo7uC7xOwLucVXdXnBJ)
 5. [W03-R14-LangChain. LangGraph Overview. LangChain Docs.pdf](https://my.feishu.cn/file/PRiMbWz0yos3b6x0RQncBSxpnqb)
 6. [W03-R15-Arena.ai. HarnessTax How Much Does the Harness Matter for Coding Agent.pdf](https://my.feishu.cn/file/A0S2bdTNJodNVcxCW1McmwgGnPh)
+
+**课程视频（2）**
+
+1. [W03-lec04-Tool Use & Function Calling.mp4](https://my.feishu.cn/file/D7TcbvEhDonmmJxljngc0vm3ngb)
+2. [W03-lec05-Frameworks & Orchestration.mp4](https://my.feishu.cn/file/RJixbrMsMoceiwxfafTcdiMBnrT)
 
 ## 第1讲｜工具使用与函数调用（Mon Oct 5）
 

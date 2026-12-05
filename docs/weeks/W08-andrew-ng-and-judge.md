@@ -1,4 +1,4 @@
-# W08 第8周 · 吴恩达对话与 LLM-as-Judge
+# W08 第8周 · 吴恩达对话与 LLM-as-Judge / Andrew Ng & LLM-as-Judge
 
 > Stanford CS329Z: Engineering AI Agents（Fall 2026）
 

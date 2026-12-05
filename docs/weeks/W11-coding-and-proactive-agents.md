@@ -1,4 +1,4 @@
-# W11 第11周 · 编码 Agent 与主动式 Agent
+# W11 第11周 · 编码 Agent 与主动式 Agent / Coding & Proactive Agents
 
 > Stanford CS329Z: Engineering AI Agents（Fall 2026）
 
@@ -11,7 +11,7 @@
 | 日期 | 讲次 | 讲义 | 视频 |
 | --- | --- | --- | --- |
 | Mon Nov 30 | 第1讲 编码与软件 Agent | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) | [视频](https://youtu.be/kx6314HoVPI) |
-| Wed Dec 2 | 第2讲 主动式 Agent（个人助理方向） | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) | — |
+| Wed Dec 2 | 第2讲 主动式 Agent（个人助理方向） | [讲义](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) | [视频](https://youtu.be/qGPH0rxoBwE) |
 
 ## 本周资料（飞书云空间存档）
 
@@ -72,6 +72,7 @@
 **课程材料**
 
 - Slides：https://web.stanford.edu/class/cs329z/slides/lecture19.pdf
+- Video：https://youtu.be/qGPH0rxoBwE
 
 **必读 Readings**
 

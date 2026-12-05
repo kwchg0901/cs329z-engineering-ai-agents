@@ -1,4 +1,4 @@
-# W04 第4周 · 设计模式与记忆架构
+# W04 第4周 · 设计模式与记忆架构 / Patterns & Memory
 
 > Stanford CS329Z: Engineering AI Agents（Fall 2026）
 
@@ -34,6 +34,11 @@
 6. [W04-R21-Sumers et al. Cognitive Architectures for Language Agents. TMLR (2024).pdf](https://my.feishu.cn/file/EcgabZEdOopucFxylv1cK1IenWb)
 7. [W04-R22-Packer et al. MemGPT Towards LLMs as Operating Systems. arXiv (2023).pdf](https://my.feishu.cn/file/O3KQbGHotoPWSQxZEpycdXlJnxh)
 8. [W04-R23-Park et al. Generative Agents Interactive Simulacra of Human Behavior.pdf](https://my.feishu.cn/file/J0rvba02ZoyhycxjDCzc3vsCnBc)
+
+**课程视频（2）**
+
+1. [W04-lec06-Agent Design Patterns & Scaffolds.mp4](https://my.feishu.cn/file/Blgdbqw6CoFe10xRpEoc41NNnpR)
+2. [W04-lec07-Agent Memory Architectures.mp4](https://my.feishu.cn/file/MtMMbv9EBovkirxHQKZcSJ0hndc)
 
 ## 第1讲｜Agent 设计模式与脚手架（Mon Oct 12）
 

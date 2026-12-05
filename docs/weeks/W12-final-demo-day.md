@@ -1,4 +1,4 @@
-# W12 期末 · Demo Day 与最终交付
+# W12 期末 · Demo Day 与最终交付 / Final Demo Day
 
 > Stanford CS329Z: Engineering AI Agents（Fall 2026）
 

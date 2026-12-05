@@ -1,6 +1,6 @@
-# CS329 白皮书
+# CS329 白皮书 / CS329 Whitepaper
 
-> 课程：**CS 329Z: Engineering AI Agents**｜Stanford University, Fall 2026
+> 课程 / Course：**CS 329Z: Engineering AI Agents**｜Stanford University, Fall 2026
 
 > 官网：https://cs329z.stanford.edu/ ｜ 授课时间：每周一、周三 13:30–14:50（太平洋时间），Skilling Auditorium
 
@@ -62,7 +62,7 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 | 10 | Mon Nov 23 | 停课（感恩节） | — | [W10](https://my.feishu.cn/docx/VceYdkuJUo6DD9xU73kc8pHfnXb) |
 | 10 | Wed Nov 25 | 停课（感恩节） | — |  |
 | 11 | Mon Nov 30 | 编码与软件 Agent（Coding Agents & Proactive Agents） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf) / [Video](https://youtu.be/kx6314HoVPI) | [W11](https://my.feishu.cn/docx/TI8AdyWwfozsOCxguL9c951LnMh) |
-| 11 | Wed Dec 2 | 主动式 Agent（个人助理方向） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) |  |
+| 11 | Wed Dec 2 | 主动式 Agent（个人助理方向） | [Slides](https://web.stanford.edu/class/cs329z/slides/lecture19.pdf) / [Video](https://youtu.be/qGPH0rxoBwE) |  |
 | — | Wed Dec 9 | 期末项目 Demo Day（Open Problems & Final Demos） | — | [W12](https://my.feishu.cn/docx/I2Sodg6uzoUe60xU5NJcNmD1nDf) |
 
 课表为官网标注的 tentative 版本，会随课程推进增补讲义与视频。
@@ -123,24 +123,37 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 | --- | --- | --- | --- |
 | 01 Slides 讲义 | 讲义 PDF（官网未提供 pptx） | 17 | [01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) |
 | 02 Readings 论文与博客 | 论文与博客（PDF） | 57 | [02 Readings 论文与博客](https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc) |
-| 03 Videos 课程视频 | 课程视频（高清 MP4） | 0 | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
+| 03 Videos 课程视频 | 课程视频（高清 MP4） | 9 | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
 
-| 周次 | 讲义 | 阅读 | 本周文档 |
-| --- | --- | --- | --- |
-| W01 | 1 | 3 | [W01](https://my.feishu.cn/docx/BxqGdgY9Uosl6wxxrQBck7lMnsd) |
-| W02 | 2 | 6 | [W02](https://my.feishu.cn/docx/SI33dFfecoZAeBxgtH1cZkMLnhe) |
-| W03 | 2 | 6 | [W03](https://my.feishu.cn/docx/CJXJdlrTEoXUGcxP7UwcSOEJn2f) |
-| W04 | 2 | 8 | [W04](https://my.feishu.cn/docx/Rvfedqw5YoeODYxTXQGcTBWnnxb) |
-| W05 | 2 | 6 | [W05](https://my.feishu.cn/docx/TT12dWeAvoXaMMxmKLTcCLLfnGd) |
-| W06 | 2 | 4 | [W06](https://my.feishu.cn/docx/MRywdXqBHo5dV4x5mIWcduXInJd) |
-| W07 | 2 | 6 | [W07](https://my.feishu.cn/docx/H5MxdsAkooPeB7x9p4scWlCAn7g) |
-| W08 | 1 | 4 | [W08](https://my.feishu.cn/docx/N0vWdRGUJo6GANxY4kucR9S8nuh) |
-| W09 | 1 | 7 | [W09](https://my.feishu.cn/docx/XDhldSm4XoAWQHx1Eurcd5c6ndg) |
-| W10 | 0 | 0 | [W10](https://my.feishu.cn/docx/VceYdkuJUo6DD9xU73kc8pHfnXb) |
-| W11 | 2 | 7 | [W11](https://my.feishu.cn/docx/TI8AdyWwfozsOCxguL9c951LnMh) |
-| W12 | 0 | 0 | [W12](https://my.feishu.cn/docx/I2Sodg6uzoUe60xU5NJcNmD1nDf) |
+| 周次 | 讲义 | 阅读 | 视频 | 本周文档 |
+| --- | --- | --- | --- | --- |
+| W01 | 1 | 3 | 1 | [W01](https://my.feishu.cn/docx/BxqGdgY9Uosl6wxxrQBck7lMnsd) |
+| W02 | 2 | 6 | 2 | [W02](https://my.feishu.cn/docx/SI33dFfecoZAeBxgtH1cZkMLnhe) |
+| W03 | 2 | 6 | 2 | [W03](https://my.feishu.cn/docx/CJXJdlrTEoXUGcxP7UwcSOEJn2f) |
+| W04 | 2 | 8 | 2 | [W04](https://my.feishu.cn/docx/Rvfedqw5YoeODYxTXQGcTBWnnxb) |
+| W05 | 2 | 6 | 2 | [W05](https://my.feishu.cn/docx/TT12dWeAvoXaMMxmKLTcCLLfnGd) |
+| W06 | 2 | 4 | 0 | [W06](https://my.feishu.cn/docx/MRywdXqBHo5dV4x5mIWcduXInJd) |
+| W07 | 2 | 6 | 0 | [W07](https://my.feishu.cn/docx/H5MxdsAkooPeB7x9p4scWlCAn7g) |
+| W08 | 1 | 4 | 0 | [W08](https://my.feishu.cn/docx/N0vWdRGUJo6GANxY4kucR9S8nuh) |
+| W09 | 1 | 7 | 0 | [W09](https://my.feishu.cn/docx/XDhldSm4XoAWQHx1Eurcd5c6ndg) |
+| W10 | 0 | 0 | 0 | [W10](https://my.feishu.cn/docx/VceYdkuJUo6DD9xU73kc8pHfnXb) |
+| W11 | 2 | 7 | 0 | [W11](https://my.feishu.cn/docx/TI8AdyWwfozsOCxguL9c951LnMh) |
+| W12 | 0 | 0 | 0 | [W12](https://my.feishu.cn/docx/I2Sodg6uzoUe60xU5NJcNmD1nDf) |
 
-## 九、赞助方
+## 九、课程材料产物（离线包与全流程）
+
+素材本体不进仓库：页面图、PDF、视频统一走飞书 Drive 与离线包，仓库只保留 Markdown 与索引；带图版 Markdown 由离线包提供，入库版只有文字与图片位置指引，因此在 GitHub 上不会出现裂图。
+
+| 产物 | 说明 | 位置 |
+| --- | --- | --- |
+| 全流程总览 | 从官网素材到可读课程的九个阶段、判据与入口命令 | [docs/course/PIPELINE.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/PIPELINE.md) |
+| 离线包机制 | 图片不入库的实现、文件矩阵、一键落位 | [docs/course/ASSETS.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/ASSETS.md) |
+| 读者一键落位 | `scripts/tools/setup-assets.ps1`（Windows）/ `setup-assets.sh`（macOS/Linux） | [GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/tree/main/scripts/tools) |
+| 中文进阶课 | 17 讲页级底稿与精讲章 | [docs/course/README.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/README.md) |
+
+维护者侧的素材归档与讲义重写分别沉淀为 Skill `course-material-archive` 与 `course-notes-rebuild`，换一门课只需改清单、词表与目录三处。
+
+## 十、赞助方
 
 Google ｜ Thinking Machines。
 

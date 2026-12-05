@@ -1,4 +1,4 @@
-# W10 第10周 · 感恩节停课
+# W10 第10周 · 感恩节停课 / Thanksgiving Recess
 
 > Stanford CS329Z: Engineering AI Agents（Fall 2026）
 

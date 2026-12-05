@@ -1,4 +1,4 @@
-# W01 第1周 · 基础与全景：什么是 Agentic 系统
+# W01 第1周 · 基础与全景：什么是 Agentic 系统 / Foundations & Landscape
 
 > Stanford CS329Z: Engineering AI Agents（Fall 2026）
 
@@ -27,6 +27,10 @@
 1. [W01-R01-Zaharia et al. The Shift from Models to Compound AI Systems. BAIR Blog.pdf](https://my.feishu.cn/file/Dl9ybryzBoZ1k2xgPzWcpdaHnKh)
 2. [W01-R02-Weng. LLM Powered Autonomous Agents. Lil'Log (2023).pdf](https://my.feishu.cn/file/SgYxbcRRhotR2lxyfVBcS983nQd)
 3. [W01-R03-Kapoor et al. AI Agents That Matter. TMLR (2025).pdf](https://my.feishu.cn/file/B2T2bVcfoo4zJoxSMizcBgGrngh)
+
+**课程视频（1）**
+
+1. [W01-lec01-Introduction — What Are Agentic Systems.mp4](https://my.feishu.cn/file/Nrv3bQs1LomyvixEFV1crk3XnNd)
 
 ## 第1讲｜导论：什么是 Agentic（智能体）系统（Wed Sep 23）
 

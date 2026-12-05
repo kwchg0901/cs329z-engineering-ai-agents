@@ -1,4 +1,4 @@
-# W07 第7周 · 数据选择与评测基础
+# W07 第7周 · 数据选择与评测基础 / Data Selection & Evaluation
 
 > Stanford CS329Z: Engineering AI Agents（Fall 2026）
 

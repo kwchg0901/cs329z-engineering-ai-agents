@@ -1,4 +1,4 @@
-# W02 第2周 · LLM 构建基础与 RAG
+# W02 第2周 · LLM 构建基础与 RAG / LLM Builders & RAG
 
 > Stanford CS329Z: Engineering AI Agents（Fall 2026）
 
@@ -32,6 +32,11 @@
 4. [W02-R07-Lewis et al. Retrieval-Augmented Generation for Knowledge-Intensive NL.pdf](https://my.feishu.cn/file/Eh0rb667KoEmzPx2KlCcQu2snde)
 5. [W02-R08-Karpukhin et al. Dense Passage Retrieval for Open-Domain Question Answ.pdf](https://my.feishu.cn/file/I9gQbYKnNo8HEWx68h5cL9gOnpe)
 6. [W02-R09-Khattab & Zaharia. ColBERT Efficient and Effective Passage Search via.pdf](https://my.feishu.cn/file/ZDagbBcG1o7Y82xzq1OcMEh3nSe)
+
+**课程视频（2）**
+
+1. [W02-lec02-LLMs for Builders.mp4](https://my.feishu.cn/file/UpxabVfEuo4t1rx9diJcqAA6n4c)
+2. [W02-lec03-Retrieval-Augmented Generation (RAG).mp4](https://my.feishu.cn/file/Ck6ubrNpCo9hPyxEXM5carPNn6e)
 
 ## 第1讲｜面向构建者的 LLM 内部机制（Mon Sep 28）
 

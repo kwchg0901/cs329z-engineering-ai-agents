@@ -1,4 +1,4 @@
-# W06 第6周 · Terminal-Bench 客座与 Agent 数据
+# W06 第6周 · Terminal-Bench 客座与 Agent 数据 / Terminal-Bench & Agent Data
 
 > Stanford CS329Z: Engineering AI Agents（Fall 2026）
 
