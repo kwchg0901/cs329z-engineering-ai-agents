@@ -14,7 +14,18 @@ Stanford **CS 329Z: Engineering AI Agents**（Fall 2026）的个人学习仓库�
 | --- | --- | --- |
 | 01 Slides 讲义 | 官网讲义 PDF 17 份（官网未提供 pptx） | https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc |
 | 02 Readings 论文与博客 | reading list 去重后 57 篇（PDF） | https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc |
-| 03 Videos 课程视频 | 官网 18 个 YouTube 视频的高清 MP4 | https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc |
+| 03 Videos 课程视频 | 官网 18 个 YouTube 视频的高清 MP4（720p，单条 90–109 MB） | https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc |
+
+### 课程视频双通道
+
+18 条视频有两条公开入口，内容一致（720p H.264 + AAC 64kbps），任选其一：
+
+| 通道 | 覆盖 | 适合 | 地址 |
+| --- | --- | --- | --- |
+| **GitHub Release（权威源）** | 全量 18 条 + 全量素材包，共 1.7 GB | 批量下载、脚本抓取、长期可访问 | [cs329-videos-20261204](https://github.com/kwchg0901/cs329z-engineering-ai-agents/releases/tag/cs329-videos-20261204) |
+| 飞书 03 Videos | 逐条归档 | 在线预览、手机端直接看 | [飞书目录](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
+
+以 Release 为权威分发源的原因：飞书 Drive 的分片上传走 `upload_prepare → upload_part → upload_finish`，上传会话的临时鉴权只有约 300 秒有效期，同账号连续 prepare 会命中会话过期态并返回 `temporary token expired`，批量上传必须一条一冷却；Release 单文件上限 2 GB、无令牌窗口，失败可单条重传。
 
 ## 目录结构
 

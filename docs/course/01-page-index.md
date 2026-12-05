@@ -3,13 +3,15 @@
 > Page-by-page Index · CS329: Engineering AI Agents (Chinese Remake)
 > 课程全称：**Agent 工程进阶——Stanford CS329Z 中文改编**（简称「Agent 工程进阶」）
 
-**入口**：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md)
+**入口**：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents/blob/master/docs/course/01-page-index.md)
 
 > 每一讲对应一份**全页底稿**：PDF 的每一页都有标题、文字节选和批注位。
 > 「全页底稿」= 提交到仓库的 `page_index.git.md`：无图片语法、不会裂图，链接是仓库绝对地址，在 GitHub/Gitee/飞书里都能直接点。
 > 页面图（`slides/pNNN.png`）版权归 Stanford 及课程作者，不随公开仓库分发。
 
 - 讲义：17 份｜合计 1491 页
+- 视频：18 条｜720p，单条 90–109MB；表里「视频」列的「有」指该讲有官方录像
+- 视频取用：GitHub Release [cs329-videos-20261204](https://github.com/kwchg0901/cs329z-engineering-ai-agents/releases/tag/cs329-videos-20261204)（全量 1.7GB，可单条下载）｜ 飞书 [03 Videos](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)（在线预览）
 - 精讲章：L06、L11、L13、L18 已完成；其余讲次按「主干讲次优先、超大综述讲次只留底稿」推进。
 
 | 讲 | 标题（中文 / English） | 页数 | 全页底稿 | 飞书 | 视频 | 精讲章 |
