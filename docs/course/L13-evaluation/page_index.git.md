@@ -2,7 +2,7 @@
 
 > Evaluation Fundamentals & Benchmark Design
 
-**导航**：[全页底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/page-index.md) ｜ 本讲 Git 目录：`docs/course/L13-evaluation` ｜ 图文版（带页面图）不入库，只在本机 `page_index.md` 与飞书图文版里看
+**导航**：[全页底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ 本讲 Git 目录：`docs/course/L13-evaluation` ｜ 图文版（带页面图）不入库，只在本机 `page_index.md` 与飞书图文版里看
 
 > **全页底稿（文字版）**：该讲 PDF 的每一页都在这里，按页号排列，供检索、引用和写批注。
 > 源文件：`W07-lecture13.pdf`｜页数：71。

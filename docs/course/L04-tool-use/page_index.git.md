@@ -20,6 +20,7 @@
 - [L11 全页底稿：75 页逐页讲稿对齐](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh)
 - [L11 精讲章：Agent 需要什么样的数据（轨迹、环境与五种采集策略）](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh)
 - [L13 全页底稿：71 页逐页讲稿对齐](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh)
+- [L13 精讲章：评测基础与基准设计（基准的坑与可信分数）](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh)
 
 ## 页面总览
 
@@ -354,7 +355,7 @@
 
 ### P033 — ToolkenGPT Framework
 
-> 讲义文字（节选）：ToolkenGPT Framework • LLM predicts the next token (either a word or a toolken) 34 Toolken  predicted mode switch  Generation  pauses context moved  to a new prompt Tool-mode  prompt demos in  [tool](args) syntax Arguments  filled ICL does the  easy work Tool executes return value re- enters reasoni
+> 讲义文字（节选）：ToolkenGPT Framework • LLM predicts the next token (either a word or a toolken) 34 Toolken  predicted mode switch  Generation  pauses context moved  to a new prompt Tool-mode  prompt demos in  `[tool](args)` syntax Arguments  filled ICL does the  easy work Tool executes return value re- enters reasoni
 
 页面图：`slides/p033.png`（本地）｜飞书图文版 P033
 

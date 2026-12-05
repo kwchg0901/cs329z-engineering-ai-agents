@@ -2,7 +2,7 @@
 
 > Agent Design Patterns & Scaffolds
 
-**导航**：[全页底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ [图文版（本地，带页面图）](file:///D:/Proj/HandsOnCS329/docs/course/L06-design-patterns/page_index.md)
+**导航**：[全页底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ 图文版（带页面图）不入库，见本机 `page_index.md` 与飞书图文版
 
 > **全页底稿（文字版）**：该讲 PDF 的每一页都在这里，按页号排列，供检索、引用和写批注。
 > 源文件：`W04-lecture06.pdf`｜页数：86。
