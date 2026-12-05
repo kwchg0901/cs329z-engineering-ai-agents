@@ -117,7 +117,7 @@ foreach ($f in $mdFiles) {
 }
 if ($badLinks.Count -eq 0) { Ok "死链 0（$($mdFiles.Count) 篇 Markdown，已剥离代码块与行内代码）" }
 else { Bad "死链 $($badLinks.Count) 条" $badLinks }
-if ($ghostLinks.Count -eq 0) { Ok "内链目标全部已跟踪（不存在“本地有、仓库无”的幽灵链接）" }
+if ($ghostLinks.Count -eq 0) { Ok "内链目标全部已跟踪，无本地有仓库无的幽灵链接" }
 else { Bad "幽灵内链 $($ghostLinks.Count) 条：指向被 gitignore 或未 add 的本地文件" $ghostLinks }
 
 # ---------- 3) GitHub blob 链接可解析 ----------

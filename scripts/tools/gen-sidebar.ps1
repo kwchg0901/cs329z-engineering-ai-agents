@@ -15,6 +15,7 @@
   其他       其余 docs 根目录的 .md（如 00-whitepaper.md）
 
 不进侧栏（生成器产物，由 01-page-index.md 索引）：*.git.md、*.images.md
+不进侧栏（docsify 内部页）：下划线开头的文件，如 _sidebar.md、_404.md
 新条目的标题取自文件首个 H1，截到第一个 · 或 / 之前；生成后请人工改短。
 #>
 param(
@@ -35,10 +36,10 @@ $excluded = '\.(git|images)\.md$'
 $trackedDocs = @(git -C $Root ls-files 2>$null | Where-Object { $_ -match '^docs/.+\.md$' })
 $all = if ($trackedDocs.Count) {
     $trackedDocs | ForEach-Object { ($_ -replace '^docs/', '') } |
-        Where-Object { $_ -ne '_sidebar.md' -and $_ -notmatch $excluded }
+        Where-Object { $_ -ne '_sidebar.md' -and $_ -notmatch $excluded -and (Split-Path $_ -Leaf) -notmatch '^_' }
 } else {
     Get-ChildItem $docs -Recurse -File -Filter *.md |
-        Where-Object { $_.Name -ne '_sidebar.md' -and $_.FullName -notmatch $excluded } |
+        Where-Object { $_.Name -ne '_sidebar.md' -and $_.FullName -notmatch $excluded -and $_.Name -notmatch '^_' } |
         ForEach-Object { $_.FullName.Substring($docs.Length + 1).Replace('\', '/') }
 }
 
