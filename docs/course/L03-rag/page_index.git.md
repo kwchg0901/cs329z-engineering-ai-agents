@@ -1,4 +1,4 @@
-# L03-rag · 检索增强生成（RAG）
+# L03 检索增强生成（RAG）
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L03 · 全页底稿 · 页级索引
 > Retrieval-Augmented Generation (RAG)

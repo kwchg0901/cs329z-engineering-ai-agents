@@ -1,4 +1,4 @@
-# L06-design-patterns · Agent 设计模式与脚手架
+# L06 Agent 设计模式与脚手架
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L06 · 全页底稿 · 页级索引
 > Agent Design Patterns & Scaffolds

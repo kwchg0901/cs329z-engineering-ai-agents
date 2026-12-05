@@ -1,4 +1,4 @@
-# L09-optimization · 优化
+# L09 优化
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L09 · 全页底稿 · 页级索引
 > Optimization

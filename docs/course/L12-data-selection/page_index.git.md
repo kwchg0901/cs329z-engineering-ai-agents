@@ -1,4 +1,4 @@
-# L12-data-selection · 数据选择与质量
+# L12 数据选择与质量
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L12 · 全页底稿 · 页级索引
 > Data Selection & Quality

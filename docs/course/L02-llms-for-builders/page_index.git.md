@@ -1,4 +1,4 @@
-# L02-llms-for-builders · 面向构建者的 LLM 内部机制
+# L02 面向构建者的 LLM 内部机制
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L02 · 全页底稿 · 页级索引
 > LLMs for Builders

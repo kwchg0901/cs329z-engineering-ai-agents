@@ -1,4 +1,4 @@
-# L17-safety · Agent 安全与护栏
+# L17 Agent 安全与护栏
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L17 · 全页底稿 · 页级索引
 > Agent Safety & Guardrails

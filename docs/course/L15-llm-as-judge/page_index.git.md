@@ -1,4 +1,4 @@
-# L15-llm-as-judge · LLM-as-Judge 与评测基础设施
+# L15 LLM-as-Judge 与评测基础设施
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L15 · 全页底稿 · 页级索引
 > LLM-as-Judge & Evaluation Infrastructure

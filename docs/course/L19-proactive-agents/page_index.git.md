@@ -1,4 +1,4 @@
-# L19-proactive-agents · 主动式 Agent
+# L19 主动式 Agent
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L19 · 全页底稿 · 页级索引
 > Proactive Agents

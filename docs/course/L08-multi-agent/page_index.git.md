@@ -1,4 +1,4 @@
-# L08-multi-agent · 多智能体系统
+# L08 多智能体系统
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L08 · 全页底稿 · 页级索引
 > Multi-Agent Systems

@@ -1,4 +1,4 @@
-# L07-memory · Agent 记忆架构
+# L07 Agent 记忆架构
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L07 · 全页底稿 · 页级索引
 > Agent Memory Architectures

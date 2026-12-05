@@ -60,13 +60,19 @@ function Short-Title([string]$rel) {
     if ($rel -match 'EXERCISES\.md$' -and $rel -match '(L\d+)') {
         return "$($matches[1]) 练习"
     }
-    # 全页底稿：H1 形如「L18-coding-agents · 编码 Agent：…」，取 · 之后的中文名
+    # 全页底稿：H1 形如「L18 编码与软件 Agent」；旧格式「L18-coding-agents · 中文」仍兼容
     if ($rel -match 'page_index\.git\.md$' -and $h1) {
         $code = [regex]::Match($rel, 'L\d+').Value
-        $parts = ($h1 -replace '^#\s+', '') -split '·'
-        if ($parts.Count -ge 2) {
-            $cn = $parts[1].Trim()
-            if ($cn.Length -gt 14) { $cn = $cn.Substring(0, 14) + '…' }
+        $body = ($h1 -replace '^#\s+', '').Trim()
+        $parts = $body -split '·'
+        $cn = if ($parts.Count -ge 2) { $parts[1].Trim() } else { ($body -replace '^L\d+\s+', '').Trim() }
+        if ($cn) {
+            if ($cn.length -gt 18) {
+                $cut = $cn.IndexOfAny([char[]]@('：', '（', '，'))
+                $dash = $cn.IndexOf('——')
+                if ($dash -gt $cut) { $cut = $dash }
+                $cn = if ($cut -ge 6 -and $cut -lt 18) { $cn.Substring(0, $cut) } else { $cn.Substring(0, 18) + '…' }
+            }
             return "$code $cn"
         }
     }
@@ -158,3 +164,4 @@ Write-Host "== 侧栏预览（未写入）==" -ForegroundColor Cyan
 Write-Host $newText
 if ($missing.Count) { Write-Host "缺 $($missing.Count) 条：$($missing -join ', ')" -ForegroundColor DarkYellow }
 if ($dead.Count) { Write-Host "死条目 $($dead.Count) 条：$($dead -join ', ')" -ForegroundColor DarkYellow }
+

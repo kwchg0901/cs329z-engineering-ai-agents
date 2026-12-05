@@ -1,4 +1,4 @@
-# L11-agent-data · Agent 需要什么样的数据
+# L11 Agent 需要什么样的数据
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L11 · 全页底稿 · 页级索引
 > What Data Do Agents Need?

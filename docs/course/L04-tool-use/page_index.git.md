@@ -1,4 +1,4 @@
-# L04-tool-use · 工具使用与函数调用
+# L04 工具使用与函数调用
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L04 · 全页底稿 · 页级索引
 > Tool Use & Function Calling

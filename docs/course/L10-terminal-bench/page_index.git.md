@@ -1,4 +1,4 @@
-# L10-terminal-bench · 客座讲座：Terminal-Bench
+# L10 客座讲座：Terminal-Bench
 
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L10 · 全页底稿 · 页级索引
 > Guest Lecture: Terminal-Bench
