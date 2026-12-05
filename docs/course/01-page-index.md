@@ -1,6 +1,7 @@
-# 全页底稿总索引 · CS329 中文进阶课
+# 全页底稿总索引 ·《Agent 工程进阶——Stanford CS329Z 中文改编》
 
 > Page-by-page Index · CS329: Engineering AI Agents (Chinese Remake)
+> 课程全称：**Agent 工程进阶——Stanford CS329Z 中文改编**（简称「Agent 工程进阶」）
 
 **入口**：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md)
 

@@ -1,5 +1,6 @@
 # L18 编码 Agent：评测和脚手架，是怎么互相逼出来的
 
+> 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜本讲 L18
 > 源讲：Stanford CS329Z *Coding & Software Agents*（W11，82 分钟）
 > 讲义：[lecture18.pdf](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf)｜视频：本地录播（无公开链接，时间码只标时间）
 > 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。

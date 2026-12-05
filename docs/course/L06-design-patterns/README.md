@@ -1,5 +1,6 @@
 # L06 Agent 设计模式：控制权、行动与上下文
 
+> 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜本讲 L06
 > 源讲：Stanford CS329Z *Agent Design Patterns and Scaffolds*（Mon Oct 12）
 > 讲义：[lecture06.pdf](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)｜视频：[youtu.be/JC_pLC5EX_w](https://youtu.be/JC_pLC5EX_w)
 > 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。

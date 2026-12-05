@@ -1,5 +1,6 @@
 # L13 评测基础与基准设计：把一个 Agent 系统“量”出来
 
+> 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜本讲 L13
 > 源讲：Stanford CS329Z *Evaluation Fundamentals & Benchmark Design*（W07，81 分钟）
 > 讲义：[lecture13.pdf](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf)｜视频：本地录播（无公开链接，时间码只标时间）
 > 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。

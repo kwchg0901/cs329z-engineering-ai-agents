@@ -1,5 +1,6 @@
-# Agent 工程进阶（中文改编）
+# 《Agent 工程进阶——Stanford CS329Z 中文改编》
 
+> 课程全称：**Agent 工程进阶——Stanford CS329Z 中文改编**（简称「Agent 工程进阶」）
 > 源课：Stanford CS329Z *Engineering AI Agents*（Fall 2026）
 > 不是逐讲翻译，而是按“决策点 → 讲义证据 → 视频原话 → 最小实现 → 练习”重写的中文进阶课。
 
@@ -26,6 +27,8 @@
 | 课程视频 | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
 
 离线包解压到仓库根目录即可，让 `page_index.md` / `page_speech.md` 里的 `slides/pNNN.png` 显示出来；仓库本身不含图片。
+
+想了解这套材料是怎么做出来的（从官网素材到页图、转写、对齐、写作、双轨发布的完整链路与判据），看 [PIPELINE.md](PIPELINE.md)；图片不入库的实现细节与文件矩阵看 [ASSETS.md](ASSETS.md)。
 
 ## 三层交付物：全页底稿 / 精讲章 / 速记
 

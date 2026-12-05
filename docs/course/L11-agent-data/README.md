@@ -1,5 +1,6 @@
 # L11 Agent 需要什么样的数据：轨迹、环境与五种采集策略
 
+> 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜本讲 L11
 > 源讲：Stanford CS329Z *What Data Do Agents Need?*（W06 · lecture11，75 页）
 > 讲义：`W06-lecture11.pdf`｜视频：`W06-lec11-What Data Do Agents Need.mp4`（本地；页面图与 PDF 走离线包与飞书，见 [ASSETS.md](../ASSETS.md)）
 > 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。
