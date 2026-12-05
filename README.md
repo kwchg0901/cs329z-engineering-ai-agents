@@ -2,9 +2,11 @@
 
 Stanford **CS 329Z: Engineering AI Agents**（Fall 2026）的个人学习仓库，按周整理官网公开的讲义、视频、代码与论文，并与飞书文档一一对应。
 
-- 课程官网：https://cs329z.stanford.edu/
-- 飞书白皮书：[CS329 白皮书](https://my.feishu.cn/docx/GFDFdx7TLoZ3Krxoj7FcTfGenkf)（课程定位、全季课表、关键节点、文档索引）
-- 仓库：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents)（public） ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents)（public）
+An archive of Stanford CS 329Z (Fall 2026): slides, videos, papers and a Chinese rewrite course, mirrored to Feishu docs.
+
+- 课程官网 / Course site：https://cs329z.stanford.edu/
+- 飞书白皮书 / Whitepaper：[CS329 白皮书](https://my.feishu.cn/docx/GFDFdx7TLoZ3Krxoj7FcTfGenkf)（课程定位、全季课表、关键节点、文档索引）
+- 仓库 / Repositories：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents)
 
 ## 资料存档（飞书 Drive）
 
@@ -27,25 +29,31 @@ Stanford **CS 329Z: Engineering AI Agents**（Fall 2026）的个人学习仓库�
 
 以 Release 为权威分发源的原因：飞书 Drive 的分片上传走 `upload_prepare → upload_part → upload_finish`，上传会话的临时鉴权只有约 300 秒有效期，同账号连续 prepare 会命中会话过期态并返回 `temporary token expired`，批量上传必须一条一冷却；Release 单文件上限 2 GB、无令牌窗口，失败可单条重传。
 
-## 目录结构
+## 目录结构 / Layout
 
 ```
-docs/
-  00-whitepaper.md          课程总览，对应飞书「CS329 白皮书」
-  weeks/                    按周索引（W01–W12）
-    W01-foundations-and-landscape.md
-    ...
-  course/                   中文进阶课，按讲组织
-    ASSETS.md               离线包说明（图片/PDF 如何取）
-    01-page-index.md        全页底稿总索引（文字版）
-    L09-optimization/
-      page_index.git.md     该讲文字版（无图，仓库版）
-      page_index.md         该讲图文版（离线包提供，不入库）
-      slides/pNNN.png       拆页图（离线包提供，不入库）
-scripts/tools/              离线包落位与打包脚本（入库，三个文件）
-  setup-assets.ps1          Windows 一键落位
-  setup-assets.sh           macOS/Linux 一键落位
-  pack-assets.ps1           重新打离线包
+cs329z-engineering-ai-agents/
+├── README.md                        仓库总览（本文件）
+├── docs/
+│   ├── 00-whitepaper.md             课程总览 → 飞书「CS329 白皮书」
+│   ├── weeks/                       周索引 Weekly index（W01–W12，12 篇）
+│   │   ├── W01-foundations-and-landscape.md
+│   │   └── …
+│   └── course/                      中文进阶课 Chinese rewrite（17 讲）
+│       ├── README.md                总目录
+│       ├── 00-blueprint.md          改造方案
+│       ├── 01-page-index.md         全页底稿总索引（文字版）
+│       ├── ASSETS.md                离线包说明（图片/PDF 如何取）
+│       ├── PIPELINE.md              生产流水线九阶段
+│       └── L09-optimization/        讲目录示例（共 17 个）
+│           ├── page_index.git.md    文字版（入库）
+│           ├── page_index.md        图文版（离线包提供，不入库）
+│           └── slides/pNNN.png      拆页图（离线包提供，不入库）
+└── scripts/tools/                   素材与分发脚本（入库）
+    ├── setup-assets.ps1             Windows 一键落位
+    ├── setup-assets.sh              macOS/Linux 一键落位
+    ├── pack-assets.ps1              重新打离线包
+    └── release-assets.ps1           上传单文件到 GitHub Release
 ```
 
 每个周文档的结构固定为：本周概览表 → 本周资料（飞书存档链接）→ 逐讲（中文导读 / 官方英文摘要 / 讲义与视频 / 必读 / 补充阅读）→ 本周节点。讲义 PDF、论文与视频本体放在飞书 Drive，仓库只留索引。
@@ -95,15 +103,4 @@ scripts/tools/              离线包落位与打包脚本（入库，三个文�
 
 - Markdown 是唯一内容源：先在 `docs/` 修改，再回写对应的飞书文档，避免两边各改一半。
 - 课程材料以官网为准，官网会持续增补讲义与视频；发现官网更新时，先更新周文档的「课程材料」块。
-- 本仓库为 public，可自由阅读；讲义与论文版权归原作者及 Stanford 所有，正文只放导读与链接，不搬运受版权保护的文件本体。
-
-## 维护者：凭据与推送
-
-GitHub 固定 `kwchg0901`、Gitee 固定 `chg0901`。凭据只放在仓库根的 `.env`（已 gitignore，模板见 [`.env.example`](.env.example)），不写进 `.git/config`，也不进 git。
-
-推送脚本是维护者本机私有的（`scripts/push.ps1`，位于 `.gitignore` 排除区，不入库）：从 `.env` 读凭据注入 URL，并用 `-c credential.helper=` 关掉 Windows 凭据管理器，因此不会再弹选账号窗口；Gitee 自动走直连（`NO_PROXY`），GitHub 走系统代理。其他凭据（CI token、图床等）同样加进 `.env`，`.env.*` 已整体忽略，只保留 `.env.example` 入库。
-
-```powershell
-pwsh scripts/push.ps1            # 一次推双仓
-pwsh scripts/push.ps1 -DryRun    # 只验证认证
-```
+- 本仓库可自由阅读；讲义与论文版权归原作者及 Stanford 所有，正文只放导读与链接，不搬运受版权保护的文件本体。

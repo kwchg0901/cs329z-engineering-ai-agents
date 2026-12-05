@@ -29,6 +29,12 @@ _assets/
 *.wav
 *.mp3
 
+# 五层体系（项目级）：只与本机 SSOT 库 hong-cc-practice/project/cs329z 同步，不入本仓库
+.zcode/
+.agents/
+.agents
+docs/five-layer/
+
 # 抽取流水线的中间产物
 docs/course/*/slides/
 docs/course/*/audio.wav
