@@ -65,9 +65,8 @@ scripts/tools/              离线包落位与打包脚本（入库，三个文�
 | 总目录 | [CS329 中文进阶课](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m) | [README.md](docs/course/README.md) |
 | 00 改造方案 | [00 课程改造方案](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc) | [00-blueprint.md](docs/course/00-blueprint.md) |
 | 01 全页底稿索引 | [全页底稿总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) | [01-page-index.md](docs/course/01-page-index.md) |
-| L06 精讲章 | [L06 精讲章](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) | [L06-design-patterns/README.md](docs/course/L06-design-patterns/README.md) |
-| L06 全页底稿 | [L06 全页底稿（86 页）](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) | [page_speech.git.md](docs/course/L06-design-patterns/page_speech.git.md) |
-| L11 全页底稿 | [L11 全页底稿（75 页）](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) | [page_speech.git.md](docs/course/L11-agent-data/page_speech.git.md) |
+
+逐讲入口不在这张表里复述：**四篇精讲章（L06 / L11 / L13 / L18）、六份全页底稿（L01 / L06 / L11 / L13 / L18 及逐页讲稿）、四份习题册**，全部在 [总索引](docs/course/01-page-index.md) 一表列全（17 份讲义 / 1491 页）。
 
 图片与整页讲义不在仓库里：页面图、PDF、视频统一走离线包与飞书，见下方「课程资料离线包」。仓库里的 Markdown 只保留图文结构，页面图按需取。
 

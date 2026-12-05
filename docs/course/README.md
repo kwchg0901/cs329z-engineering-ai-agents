@@ -14,6 +14,11 @@
 | [L06-design-patterns/page_speech.git.md](L06-design-patterns/page_speech.git.md) | L06 全页底稿（文字版）：86 页讲义原文 + 视频原话，不含图片语法 | [飞书](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) |
 | [L11-agent-data/README.md](L11-agent-data/README.md) | 精讲章：轨迹 vs 环境、五种采集策略、reward hacking 与 harness 过拟合 | [飞书](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) |
 | [L11-agent-data/page_speech.git.md](L11-agent-data/page_speech.git.md) | L11 全页底稿（文字版）：75 页逐页讲稿对齐，不含图片语法 | [飞书](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) |
+| [L13-evaluation/README.md](L13-evaluation/README.md) | 精讲章：基准七条性质、可信分数、44 / 16 / 11 取舍统计 | [飞书](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh) |
+| [L13-evaluation/page_speech.git.md](L13-evaluation/page_speech.git.md) | L13 全页底稿（文字版）：71 页逐页讲稿对齐 | [飞书](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) |
+| [L18-coding-agents/README.md](L18-coding-agents/README.md) | 精讲章：编码 Agent 与评测脚手架互为因果 | [飞书](https://my.feishu.cn/docx/ScI9dM0Q0obZZXxzGPpcz3ytn00) |
+| [L18-coding-agents/page_speech.git.md](L18-coding-agents/page_speech.git.md) | L18 全页底稿（文字版）：84 页逐页讲稿对齐 | [飞书](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) |
+| `L*/EXERCISES.md` | 四份习题册（L06 / L11 / L13 / L18），答案折叠、题面独立 | — |
 
 页面图、PDF 与视频不随仓库分发，统一放飞书云空间，按需下载：
 
@@ -80,8 +85,11 @@
 - L06 全页底稿：86 页，71 页稳定命中视频，88 次页面出现，讲稿按页前/页中/页后分开。
 - L11 全页底稿：75 页，60 页命中视频，78 次页面出现，6 条低质量命中已剔除；飞书正本已发，页面图与离线包同样走云空间。
 - L11 精讲章：18 张讲义页（18 / 75）、五种来源对照、可验证轨迹的最小流水线、9 道练习。与 L06 精讲章同一套结构，差异说明见上表。
+- L13 精讲章：基准设计七条性质（7.1–7.7）+ 44 / 16 / 11 的取舍统计 + 9 道练习；全页底稿 71 页逐页讲稿对齐。
+- L18 精讲章：编码 Agent 与评测脚手架互相逼出来的因果链 + 9 道练习；全页底稿 84 页逐页讲稿对齐。
+- 四篇精讲章各配一份 `EXERCISES.md`（答案折叠，题面独立成册），总索引已逐讲挂入口。
 - 17 份讲义共 1491 页全部建索引（L09 换源后 125 页），每讲同时产出图文版 `page_index.md`（本机与飞书用）与文字版 `page_index.git.md`（仓库用，不含图片语法）。
-- 转写与对齐：L06 的 76.8 分钟音频已转成文字并逐页对齐；L11 已完成逐页讲稿对齐。
+- 转写与对齐：L06 / L11 / L13 / L18 四讲完成 ASR 与逐页讲稿对齐（L06 为 76.8 分钟整讲音频）。
 
 ## 版权
 
