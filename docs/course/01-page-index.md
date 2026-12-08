@@ -20,22 +20,22 @@
 | 讲 | 标题（中文 / English） | 页数 | 全页底稿 | 飞书 | 视频 | 精讲章 |
 | --- | --- | --- | --- | --- | --- | --- |
 | L01 | 导论：什么是 Agentic 系统<br>Introduction — What Are Agentic Systems? | 71 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L01-introduction/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/CAHFdA34DoVGhdxUZBycWBIQnGL) | 有 | — |
-| L02 | 面向构建者的 LLM 内部机制<br>LLMs for Builders | 176 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L02-llms-for-builders/page_index.git.md) | 待建 | 有 | — |
-| L03 | 检索增强生成（RAG）<br>Retrieval-Augmented Generation (RAG) | 63 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L03-rag/page_index.git.md) | 待建 | 有 | — |
-| L04 | 工具使用与函数调用<br>Tool Use & Function Calling | 68 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L04-tool-use/page_index.git.md) | 待建 | 有 | — |
-| L05 | 框架与编排<br>Frameworks & Orchestration | 132 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L05-frameworks/page_index.git.md) | 待建 | 有 | — |
+| L02 | 面向构建者的 LLM 内部机制<br>LLMs for Builders | 176 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L02-llms-for-builders/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/S3K5deQH8oTZnCxZzIlc6r8inYg) | 有 | — |
+| L03 | 检索增强生成（RAG）<br>Retrieval-Augmented Generation (RAG) | 63 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L03-rag/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/F1mNdNbEkopFLLxF0t0cpmpfnVd) | 有 | — |
+| L04 | 工具使用与函数调用<br>Tool Use & Function Calling | 68 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L04-tool-use/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/WIh3dWAJOohlyfx72xzcfkoYnXd) | 有 | — |
+| L05 | 框架与编排<br>Frameworks & Orchestration | 132 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L05-frameworks/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/DfS4dBUWtojNiBxoHdGcsrbcnIb) | 有 | — |
 | L06 | Agent 设计模式与脚手架<br>Agent Design Patterns & Scaffolds | 86 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_index.git.md) · [习题](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/EXERCISES.md) | [精讲章](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) · [全页底稿](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) | 有 | 有 |
-| L07 | Agent 记忆架构<br>Agent Memory Architectures | 103 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L07-memory/page_index.git.md) | 待建 | 有 | — |
-| L08 | 多智能体系统<br>Multi-Agent Systems | 92 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L08-multi-agent/page_index.git.md) | 待建 | 有 | — |
-| L09 | 优化<br>Optimization | 125 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L09-optimization/page_index.git.md) | 待建 | 有 | — |
-| L10 | 客座讲座：Terminal-Bench<br>Guest Lecture: Terminal-Bench | 64 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L10-terminal-bench/page_index.git.md) | 待建 | 有 | — |
+| L07 | Agent 记忆架构<br>Agent Memory Architectures | 103 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L07-memory/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/AWyKd3sjfoUMwgxWSqdcYMGwnfd) | 有 | — |
+| L08 | 多智能体系统<br>Multi-Agent Systems | 92 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L08-multi-agent/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/FrPrdqf64oOe9Sx4fARc6gAGnhh) | 有 | — |
+| L09 | 优化<br>Optimization | 125 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L09-optimization/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/U8nxdGOz9o2GOixyJByc5aXRno9) | 有 | — |
+| L10 | 客座讲座：Terminal-Bench<br>Guest Lecture: Terminal-Bench | 64 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L10-terminal-bench/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/I76EdA0Bzo87cWxhcPmcM5L8ny7) | 有 | — |
 | L11 | Agent 需要什么样的数据<br>What Data Do Agents Need? | 75 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_index.git.md) · [习题](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/EXERCISES.md) | [全页底稿](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) · [精讲章](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) | 有 | 有 |
-| L12 | 数据选择与质量<br>Data Selection & Quality | 70 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L12-data-selection/page_index.git.md) | 待建 | 有 | — |
+| L12 | 数据选择与质量<br>Data Selection & Quality | 70 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L12-data-selection/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/JJ77dEA1voMO9txmyEPcamR8nkc) | 有 | — |
 | L13 | 评测基础与基准设计<br>Evaluation Fundamentals & Benchmark Design | 71 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/page_index.git.md) · [习题](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/EXERCISES.md) | [精讲章](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh) · [全页底稿](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) | 有 | 有 |
-| L15 | LLM-as-Judge 与评测基础设施<br>LLM-as-Judge & Evaluation Infrastructure | 88 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L15-llm-as-judge/page_index.git.md) | 待建 | 有 | — |
-| L17 | Agent 安全与护栏<br>Agent Safety & Guardrails | 64 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L17-safety/page_index.git.md) | 待建 | 有 | — |
+| L15 | LLM-as-Judge 与评测基础设施<br>LLM-as-Judge & Evaluation Infrastructure | 88 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L15-llm-as-judge/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/AVO7d88ncopavPx8IQqcWETJn9f) | 有 | — |
+| L17 | Agent 安全与护栏<br>Agent Safety & Guardrails | 64 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L17-safety/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/SG1QdoUshodhfExvYDpc1LxBnqh) | 有 | — |
 | L18 | 编码与软件 Agent<br>Coding & Software Agents | 84 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L18-coding-agents/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L18-coding-agents/page_index.git.md) · [习题](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L18-coding-agents/EXERCISES.md) | [精讲章](https://my.feishu.cn/docx/ScI9dM0Q0obZZXxzGPpcz3ytn00) · [全页底稿](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) | 有 | 有 |
-| L19 | 主动式 Agent<br>Proactive Agents | 59 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L19-proactive-agents/page_index.git.md) | 待建 | — | — |
+| L19 | 主动式 Agent<br>Proactive Agents | 59 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L19-proactive-agents/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/J1BZdsbdBo5NnFxyXRJcQGcKnof) | — | — |
 
 ## 飞书文档
 
@@ -54,6 +54,17 @@
 | L18 精讲章：编码 Agent（评测与脚手架如何互相逼出来） | [ScI9dM0Q0obZZXxzGPpcz3ytn00](https://my.feishu.cn/docx/ScI9dM0Q0obZZXxzGPpcz3ytn00) |
 | L18 全页底稿：84 页逐页讲稿对齐 | [S8zOd2MJNoR6ORxCzsAczblJnAe](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) |
 | L02 全页底稿：176 页逐页索引（图文版） | [S3K5deQH8oTZnCxZzIlc6r8inYg](https://my.feishu.cn/docx/S3K5deQH8oTZnCxZzIlc6r8inYg) |
+| L03 全页底稿：63 页逐页索引（图文版） | [F1mNdNbEkopFLLxF0t0cpmpfnVd](https://my.feishu.cn/docx/F1mNdNbEkopFLLxF0t0cpmpfnVd) |
+| L04 全页底稿：68 页逐页索引（图文版） | [WIh3dWAJOohlyfx72xzcfkoYnXd](https://my.feishu.cn/docx/WIh3dWAJOohlyfx72xzcfkoYnXd) |
+| L05 全页底稿：132 页逐页索引（图文版） | [DfS4dBUWtojNiBxoHdGcsrbcnIb](https://my.feishu.cn/docx/DfS4dBUWtojNiBxoHdGcsrbcnIb) |
+| L07 全页底稿：103 页逐页索引（图文版） | [AWyKd3sjfoUMwgxWSqdcYMGwnfd](https://my.feishu.cn/docx/AWyKd3sjfoUMwgxWSqdcYMGwnfd) |
+| L08 全页底稿：92 页逐页索引（图文版） | [FrPrdqf64oOe9Sx4fARc6gAGnhh](https://my.feishu.cn/docx/FrPrdqf64oOe9Sx4fARc6gAGnhh) |
+| L09 全页底稿：125 页逐页索引（图文版） | [U8nxdGOz9o2GOixyJByc5aXRno9](https://my.feishu.cn/docx/U8nxdGOz9o2GOixyJByc5aXRno9) |
+| L10 全页底稿：64 页逐页索引（图文版） | [I76EdA0Bzo87cWxhcPmcM5L8ny7](https://my.feishu.cn/docx/I76EdA0Bzo87cWxhcPmcM5L8ny7) |
+| L12 全页底稿：70 页逐页索引（图文版） | [JJ77dEA1voMO9txmyEPcamR8nkc](https://my.feishu.cn/docx/JJ77dEA1voMO9txmyEPcamR8nkc) |
+| L15 全页底稿：88 页逐页索引（图文版） | [AVO7d88ncopavPx8IQqcWETJn9f](https://my.feishu.cn/docx/AVO7d88ncopavPx8IQqcWETJn9f) |
+| L17 全页底稿：64 页逐页索引（图文版） | [SG1QdoUshodhfExvYDpc1LxBnqh](https://my.feishu.cn/docx/SG1QdoUshodhfExvYDpc1LxBnqh) |
+| L19 全页底稿：59 页逐页索引（图文版） | [J1BZdsbdBo5NnFxyXRJcQGcKnof](https://my.feishu.cn/docx/J1BZdsbdBo5NnFxyXRJcQGcKnof) |
 
 ## 说明
 

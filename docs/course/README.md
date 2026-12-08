@@ -10,9 +10,9 @@
 
 ## 一眼看全课
 
-| 17 讲 | 4 篇精讲章 | 4 讲逐页讲稿 | 更新至 2026-12-05 |
+| 17 讲 | 4 篇精讲章 | 4 讲逐页讲稿 | 更新至 2026-12-08 |
 | --- | --- | --- | --- |
-| L01–L19（L14/L16 无讲义 PDF）全部建了页级索引 | L06 / L11 / L13 / L18 | L06 / L11 / L13 / L18 | 精讲 + 习题 + 飞书镜像 |
+| L01–L19（L14/L16 无讲义 PDF）全部建了页级索引；13 讲底稿索引已上飞书 | L06 / L11 / L13 / L18 | L06 / L11 / L13 / L18 | 精讲 + 习题 + 飞书镜像 |
 
 ## 四篇精讲章（现在就能读）
 
@@ -83,7 +83,7 @@ L01–L05 速通 → L06 设计模式 → L07 记忆 → L08 多智能体
 | `L06 / L11 / L13 / L18` | 四篇精讲章（`README.md`）+ 四份习题册（`EXERCISES.md`） | 见上表 |
 | `L*/page_speech.git.md` | 四讲逐页讲稿（文字版），每页：图位 + 原文 + 原话 + 出现时段 | 见下 |
 
-全页底稿飞书正本：[L06](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) · [L11](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) · [L13](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) · [L18](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) · [L01 索引](https://my.feishu.cn/docx/CAHFdA34DoVGhdxUZBycWBIQnGL)。
+逐页讲稿飞书正本：[L06](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) · [L11](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) · [L13](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) · [L18](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe)。13 讲全页底稿索引的逐讲飞书链接齐全，见 [飞书总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)。
 
 ## 素材
 
@@ -120,7 +120,7 @@ L01–L05 速通 → L06 设计模式 → L07 记忆 → L08 多智能体
 - **四篇精讲章**：L06 20 页 / 9 题、L11 18 页 / 9 题、L13 44 页 / 4 题（7.1–7.7 七节 + 取舍统计）、L18 33 页 / 10 题；四篇均带 A/B/C 或分层说明，课堂未讲的页单独标注。
 - **四份习题册**：`EXERCISES.md` 只放题面，答案在精讲章内折叠；总索引逐讲挂了入口。
 - **全页底稿**：17 讲全部建索引（L09 换源后 125 页），每讲同时产出图文版与文字版；L06 / L11 / L13 / L18 四讲完成逐页讲稿对齐（L06 76.8 分钟、L11 75 页 78 次出现、L13 53/71 命中、L18 74/84 命中 81.5 分钟）。
-- **飞书镜像**：13 篇文档与仓库同源，图随文走，重复推送原地覆盖。
+- **飞书镜像**：24 篇文档（3 总览 + 4 精讲章 + 4 讲稿 + 13 底稿索引）与仓库同源，图随文走，重复推送原地覆盖。
 
 ## 版权与致谢
 
