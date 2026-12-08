@@ -4,7 +4,7 @@
 >
 > 课程全称：**Agent 工程进阶——Stanford CS329Z 中文改编**（简称「Agent 工程进阶」）
 
-**入口**：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents/blob/master/docs/course/01-page-index.md)
+**入口**：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md)
 
 > 每一讲对应一份**全页底稿**：PDF 的每一页都有标题、文字节选和批注位。
 >
@@ -12,8 +12,8 @@
 >
 > 页面图（`slides/pNNN.png`）版权归 Stanford 及课程作者，不随公开仓库分发。
 
-- 讲义：17 份｜合计 1491 页
-- 视频：18 条｜720p，单条 90–109MB；表里「视频」列的「有」指该讲有官方录像
+- 讲义：17 份｜合计 1491 页（L14 吴恩达炉边谈话、L16 SWE-bench 客座无讲义 PDF，未建目录）
+- 视频：18 条｜720p，单条 90–109MB；表里「视频」列的「有」指该讲有官方录像；仅 L19 无视频
 - 视频取用：飞书 [03 Videos](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)（逐条归档，可在线预览／下载）；官方原片地址见各周文档表格。仓库与 Release 均不分发视频。
 - 精讲章：L06、L11、L13、L18 已完成；其余讲次按「主干讲次优先、超大综述讲次只留底稿」推进。
 
@@ -51,6 +51,9 @@
 | L11 精讲章：Agent 需要什么样的数据（轨迹、环境与五种采集策略） | [LYyPdl4Yno6QrWxMumKcc58LnHh](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) |
 | L13 精讲章：评测基础与基准设计（基准的坑与可信分数） | [FAQfdcovZo8hcRxtaACcP2VWnlh](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh) |
 | L13 全页底稿：71 页逐页讲稿对齐 | [I24rd2zOCoreLJxZCmwcmHMIneh](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) |
+| L18 精讲章：编码 Agent（评测与脚手架如何互相逼出来） | [ScI9dM0Q0obZZXxzGPpcz3ytn00](https://my.feishu.cn/docx/ScI9dM0Q0obZZXxzGPpcz3ytn00) |
+| L18 全页底稿：84 页逐页讲稿对齐 | [S8zOd2MJNoR6ORxCzsAczblJnAe](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) |
+| L02 全页底稿：176 页逐页索引（图文版） | [S3K5deQH8oTZnCxZzIlc6r8inYg](https://my.feishu.cn/docx/S3K5deQH8oTZnCxZzIlc6r8inYg) |
 
 ## 说明
 

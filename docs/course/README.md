@@ -12,7 +12,7 @@
 
 | 17 讲 | 4 篇精讲章 | 4 讲逐页讲稿 | 更新至 2026-12-05 |
 | --- | --- | --- | --- |
-| L01–L19（缺 L14）全部建了页级索引 | L06 / L11 / L13 / L18 | L06 / L11 / L13 / L18 | 精讲 + 习题 + 飞书镜像 |
+| L01–L19（L14/L16 无讲义 PDF）全部建了页级索引 | L06 / L11 / L13 / L18 | L06 / L11 / L13 / L18 | 精讲 + 习题 + 飞书镜像 |
 
 ## 四篇精讲章（现在就能读）
 
@@ -70,16 +70,16 @@ L01–L05 速通 → L06 设计模式 → L07 记忆 → L08 多智能体
 
 逐页底稿同理：`page_speech.git.md` 入库（文字版），`page_speech.md` 只在本机与飞书用（带页面图）。
 
-> 现状：L14 没有 PDF；L15–L19 没有视频；L06 / L11 / L13 / L18 四讲完成 ASR 与逐页讲稿对齐。
+> 现状：L14（吴恩达炉边谈话）、L16（SWE-bench 客座）没有讲义 PDF；仅 L19（主动式 Agent）没有视频；L06 / L11 / L13 / L18 四讲完成 ASR 与逐页讲稿对齐。
 
 ## 文档
 
 | 文档 | 内容 | 飞书正本 |
 | --- | --- | --- |
-| [00-blueprint.md](00-blueprint.md) | 课程定位、受众、模块地图、单章模板、练习体系、验收标准 | [飞书](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc) |
-| [01-page-index.md](01-page-index.md) | **全页底稿总索引**（仓库版）：每讲页数、底稿链接、视频/讲稿状态 | [飞书](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) |
-| [PIPELINE.md](PIPELINE.md) | 从官网素材到页图、转写、对齐、写作、双轨发布的完整链路与判据 | — |
-| [ASSETS.md](ASSETS.md) | 图片不入库的实现细节与文件矩阵 | — |
+| `00-blueprint.md` | 课程定位、受众、模块地图、单章模板、练习体系、验收标准 | [飞书](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc) |
+| `01-page-index.md` | **全页底稿总索引**（仓库版）：每讲页数、底稿链接、视频/讲稿状态 | [飞书](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) |
+| `PIPELINE.md` | 从官网素材到页图、转写、对齐、写作、双轨发布的完整链路与判据 | — |
+| `ASSETS.md` | 图片不入库的实现细节与文件矩阵 | — |
 | `L06 / L11 / L13 / L18` | 四篇精讲章（`README.md`）+ 四份习题册（`EXERCISES.md`） | 见上表 |
 | `L*/page_speech.git.md` | 四讲逐页讲稿（文字版），每页：图位 + 原文 + 原话 + 出现时段 | 见下 |
 
@@ -87,7 +87,7 @@ L01–L05 速通 → L06 设计模式 → L07 记忆 → L08 多智能体
 
 ## 素材
 
-页面图、PDF 与视频不随仓库分发，统一放飞书云空间与 Release，按需下载：
+页面图、PDF 与视频不随仓库分发，统一放飞书云空间，按需下载：
 
 | 资源 | 位置 |
 | --- | --- |
@@ -96,8 +96,7 @@ L01–L05 速通 → L06 设计模式 → L07 记忆 → L08 多智能体
 | L11 离线包（75 张页面图 + 图文版 md，17.6 MB） | [下载 zip](https://my.feishu.cn/file/WkjlbD8bToySvHxu1wzceY7Fnmh) |
 | L11 页面图（75 张 PNG，可单张取） | [飞书文件夹](https://my.feishu.cn/drive/folder/J85cfiUnolko9mdqOguczZhwn31) |
 | 17 份讲义 PDF | [01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) |
-| 课程视频（18 条，权威源） | [GitHub Release · cs329-videos-20261204](https://github.com/kwchg0901/cs329z-engineering-ai-agents/releases/tag/cs329-videos-20261204)（1.7 GB） |
-| 课程视频（在线预览） | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
+| 课程视频（18 条 MP4，权威正本） | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
 
 离线包解压到仓库根目录即可，让 `page_index.md` / `page_speech.md` 里的 `slides/pNNN.png` 显示出来；仓库本身不含图片。
 
@@ -121,7 +120,7 @@ L01–L05 速通 → L06 设计模式 → L07 记忆 → L08 多智能体
 - **四篇精讲章**：L06 20 页 / 9 题、L11 18 页 / 9 题、L13 44 页 / 4 题（7.1–7.7 七节 + 取舍统计）、L18 33 页 / 10 题；四篇均带 A/B/C 或分层说明，课堂未讲的页单独标注。
 - **四份习题册**：`EXERCISES.md` 只放题面，答案在精讲章内折叠；总索引逐讲挂了入口。
 - **全页底稿**：17 讲全部建索引（L09 换源后 125 页），每讲同时产出图文版与文字版；L06 / L11 / L13 / L18 四讲完成逐页讲稿对齐（L06 76.8 分钟、L11 75 页 78 次出现、L13 53/71 命中、L18 74/84 命中 81.5 分钟）。
-- **飞书镜像**：11 篇文档与仓库同源，图随文走，重复推送原地覆盖。
+- **飞书镜像**：13 篇文档与仓库同源，图随文走，重复推送原地覆盖。
 
 ## 版权与致谢
 
