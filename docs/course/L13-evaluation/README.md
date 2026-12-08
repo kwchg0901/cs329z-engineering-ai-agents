@@ -1,16 +1,10 @@
 # L13 评测基础与基准设计：把一个 Agent 系统“量”出来
 
-> 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜本讲 L13
-> 读完你能做到：设计一个基准，并主动说出它牺牲了七条性质里的哪一条。
-> 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。
-> 源讲：Stanford CS329Z *Evaluation Fundamentals & Benchmark Design*（W07，81 分钟）
-> 讲义：[lecture13.pdf](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf)｜视频：本地录播（无公开链接，时间码只标时间）
-> 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。
-> 全页底稿：[71 页逐页对照](page_speech.git.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲。
-> 本讲解决一个决策：**当你要说“我的系统更好了”，凭什么这句话成立。**
+> 《Agent 工程进阶——Stanford CS329Z 中文改编》 · L13
+> 本讲解决：当你要说“我的系统更好了”，凭什么这句话成立。设计一个基准，并主动说出它牺牲了七条性质里的哪一条。
 
 <details>
-<summary>本讲目录（16 节，点击展开）</summary>
+<summary>本讲目录（17 节，点击展开）</summary>
 
 - 0. 一个熟悉的翻车现场
 - 1. 概念卡
@@ -28,6 +22,7 @@
 - 13. 一页速记
 - 14. 附录 A：选页说明（71 页去哪了）
 - 15. 附录 B：页面与时间码
+- 出处与素材
 
 </details>
 
@@ -582,3 +577,11 @@ agent benchmark = task formulation（problem / environment / verification）
 | p57 | Easy to Run | 75:34 |
 | p61 | 生命周期 | 80:28 |
 | p62 | 检查清单 | 80:52 |
+
+## 出处与素材
+
+- 源讲：Stanford CS329Z *Evaluation Fundamentals & Benchmark Design*（W07，81 分钟）
+- 讲义 / 视频：[lecture13.pdf](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf)｜视频：本地录播（无公开链接，时间码只标时间）
+- 全页底稿：[71 页逐页对照](page_speech.git.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲。
+- 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。
+- 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。

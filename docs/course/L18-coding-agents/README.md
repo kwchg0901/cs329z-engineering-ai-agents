@@ -1,23 +1,10 @@
 # L18 编码 Agent：评测和脚手架，是怎么互相逼出来的
 
-> 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜本讲 L18
->
-> 读完你能做到：看懂 SWE-bench 分数怎么被脚手架抬起来，并写出 80 行 ACI 骨架。
->
-> 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。
->
-> 源讲：Stanford CS329Z *Coding & Software Agents* （W11，82 分钟）
->
-> 讲义：[lecture18.pdf](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf)｜视频：本地录播（无公开链接，时间码只标时间）
->
-> 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。
->
-> 全页底稿：[84 页逐页对照](page_speech.git.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲。
->
-> 本讲解决一个决策：**你敢不敢在周报里写“我们的 agent 在 SWE-bench 上比上月高 5 个点”。**
+> 《Agent 工程进阶——Stanford CS329Z 中文改编》 · L18
+> 本讲解决：你敢不敢在周报里写“我们的 agent 在 SWE-bench 上比上月高 5 个点”。看懂 SWE-bench 分数怎么被脚手架抬起来，并写出 80 行 ACI 骨架。
 
 <details>
-<summary>本讲目录（14 节，点击展开）</summary>
+<summary>本讲目录（15 节，点击展开）</summary>
 
 - 0. 一个熟悉的现场
 - 1. 概念卡
@@ -33,6 +20,7 @@
 - 11. 一页速记
 - 12. 附录 A：选页说明（84 页去哪了）
 - 13. 附录 B：页面与时间码
+- 出处与素材
 
 </details>
 
@@ -597,3 +585,11 @@ def open_file(self, path, start=1, end=100):
 | P81 | CyBench / CyberGym | 80:06–80:50 | 视觉 |
 | P82 | SWE-sweep / SWEeper-bench | 80:50–81:16 | 视觉 |
 | P84 | 收尾六条 | 81:48–82:22 | 视觉 |
+
+## 出处与素材
+
+- 源讲：Stanford CS329Z *Coding & Software Agents*（W11，82 分钟）
+- 讲义 / 视频：[lecture18.pdf](https://web.stanford.edu/class/cs329z/slides/lecture18.pdf)｜视频：本地录播（无公开链接，时间码只标时间）
+- 全页底稿：[84 页逐页对照](page_speech.git.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲。
+- 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。
+- 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。

@@ -1,25 +1,10 @@
 # L06 Agent 设计模式：控制权、行动与上下文
 
-> 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜本讲 L06
->
-> 读完你能做到：给定一个任务，能说清该用 workflow 还是 agent，并写出失败条件与回滚点。
->
-> 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。
->
-> 源讲：Stanford CS329Z *Agent Design Patterns and Scaffolds* （Mon Oct 12）
->
-> 讲义：[lecture06.pdf](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)｜视频：[youtu.be/JC_pLC5EX_w](https://youtu.be/JC_pLC5EX_w)
->
-> 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。
->
-> 课程位置：L05 之后的第一篇正文；L01–L05 压成三篇先修速通，见[课程地图](../00-blueprint.md)。
->
-> 全页底稿：[86 页逐页对照](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_speech.git.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲。
->
-> 本讲解决一个决策：**哪些控制权交给代码，哪些交给模型，模型每一步又该看到什么。**
+> 《Agent 工程进阶——Stanford CS329Z 中文改编》 · L06
+> 本讲解决：哪些控制权交给代码，哪些交给模型，模型每一步又该看到什么。给定一个任务，能说清该用 workflow 还是 agent，并写出失败条件与回滚点。
 
 <details>
-<summary>本讲目录（13 节，点击展开）</summary>
+<summary>本讲目录（14 节，点击展开）</summary>
 
 - 0. 一个熟悉的翻车现场
 - 1. 概念卡
@@ -34,6 +19,7 @@
 - 10. 延伸阅读
 - 11. 一页速记
 - 12. 附录：页面与视频时间码
+- 出处与素材
 
 </details>
 
@@ -461,7 +447,7 @@ Harness：每个功能都是取舍；极简不是更好，是把责任换了个�
 
 ## 12. 附录：页面与视频时间码
 
-下表是本讲用到的讲义页在视频里首次稳定出现的位置，点时间码可直接跳转。时间码来自 0.5fps 抽帧 + dHash 页面对比，讲者镜头切换会带来几秒误差。完整 86 页（含未命中页与无投影时段）见[逐页对照底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_speech.git.md)。
+下表是本讲用到的讲义页在视频里首次稳定出现的位置，点时间码可直接跳转。时间码来自 0.5fps 抽帧 + dHash 页面对比，讲者镜头切换会带来几秒误差。完整 86 页（含未命中页与无投影时段）见[逐页对照底稿](page_speech.git.md)。
 
 | 讲义页 | 主题 | 视频 |
 | --- | --- | --- |
@@ -484,6 +470,17 @@ Harness：每个功能都是取舍；极简不是更好，是把责任换了个�
 | p70 | 渐进披露 | [68:24](https://youtu.be/JC_pLC5EX_w?t=4104) |
 | p78 | Pi 设计哲学 | [72:12](https://youtu.be/JC_pLC5EX_w?t=4332) |
 | p80 | Pi Agent Loop | [73:12](https://youtu.be/JC_pLC5EX_w?t=4392) |
+
+---
+
+## 出处与素材
+
+- 源讲：Stanford CS329Z *Agent Design Patterns and Scaffolds*（Mon Oct 12）
+- 讲义 / 视频：[lecture06.pdf](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)｜视频：[youtu.be/JC_pLC5EX_w](https://youtu.be/JC_pLC5EX_w)
+- 全页底稿：[86 页逐页对照](page_speech.git.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲。
+- 课程位置：L05 之后的第一篇正文；L01–L05 压成三篇先修速通，见[课程地图](../00-blueprint.md)。
+- 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。
+- 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。
 
 ---
 

@@ -1,25 +1,10 @@
 # L11 Agent 需要什么样的数据：轨迹、环境与五种采集策略
 
-> 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜本讲 L11
->
-> 读完你能做到：判断一个 agent 缺的是轨迹还是环境，并给出“先录 200 条当金标准”的采集方案。
->
-> 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。
->
-> 源讲：Stanford CS329Z *What Data Do Agents Need?* （W06 · lecture11，75 页）
->
-> 讲义：`W06-lecture11.pdf`｜视频：`W06-lec11-What Data Do Agents Need.mp4`（本地；页面图与 PDF 走离线包与飞书，见 [ASSETS.md](../ASSETS.md)）
->
-> 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。
->
-> 课程位置：L06 之后第二篇正文。L06 讲“控制权怎么放”，本篇讲“数据怎么造”。
->
-> 全页底稿：[75 页逐页对照](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.git.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲，只选 18 页。
->
-> 本讲解决一个决策：**你的 agent 缺的是更好的提示，还是它从来没在环境里练过？**
+> 《Agent 工程进阶——Stanford CS329Z 中文改编》 · L11
+> 本讲解决：你的 agent 缺的是更好的提示，还是它从来没在环境里练过。判断一个 agent 缺的是轨迹还是环境，并给出“先录 200 条当金标准”的采集方案。
 
 <details>
-<summary>本讲目录（18 节，点击展开）</summary>
+<summary>本讲目录（19 节，点击展开）</summary>
 
 - 0 翻车现场：十万条对话，agent 还是不会跑测试
 - 1 概念卡
@@ -39,6 +24,7 @@
 - 15 一页速记
 - 16 与“全页底稿”的区别
 - 17 附录：页面与视频时间码
+- 出处与素材
 
 </details>
 
@@ -449,11 +435,11 @@ A. 最真但最贵　B. 真跑但便宜　C. 不执行、纯合成　D. 连世�
 
 ## 16 与“全页底稿”的区别
 
-本篇是精讲章，只覆盖 18 / 75 页；剩下 57 页（含大量论文细节图、实验表格、逐条引用）在[全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.git.md)里逐页保留。两者的分工与取舍规则见[docs/course/README.md § 三层交付物](../README.md#三层交付物全页底稿精讲章速记)。
+本篇是精讲章，只覆盖 18 / 75 页；剩下 57 页（含大量论文细节图、实验表格、逐条引用）在[全页底稿](page_speech.git.md)里逐页保留。两者的分工与取舍规则见[docs/course/README.md § 三层交付物](../README.md#三层交付物全页底稿精讲章速记)。
 
 ## 17 附录：页面与视频时间码
 
-下表是本篇用到的讲义页在视频里首次稳定出现的位置。时间码来自 0.5fps 抽帧 + dHash 页面对比，讲者镜头切换会带来几秒误差；完整 75 页（含 15 个未命中页与 39 段无投影时段）见[逐页对照底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.git.md)。
+下表是本篇用到的讲义页在视频里首次稳定出现的位置。时间码来自 0.5fps 抽帧 + dHash 页面对比，讲者镜头切换会带来几秒误差；完整 75 页（含 15 个未命中页与 39 段无投影时段）见[逐页对照底稿](page_speech.git.md)。
 
 | 讲义页 | 主题 | 视频 |
 | --- | --- | --- |
@@ -475,6 +461,17 @@ A. 最真但最贵　B. 真跑但便宜　C. 不执行、纯合成　D. 连世�
 | p63 | CoT 监控与作弊 | 79:28 |
 | p70 | 过拟合到 harness | 82:42 |
 | p75 | Takeaways | 84:00 |
+
+---
+
+## 出处与素材
+
+- 源讲：Stanford CS329Z *What Data Do Agents Need?*（W06 · lecture11，75 页）
+- 讲义 / 视频：`W06-lecture11.pdf`｜视频：`W06-lec11-What Data Do Agents Need.mp4`（本地；页面图与 PDF 走离线包与飞书，见 [ASSETS.md](../ASSETS.md)）
+- 全页底稿：[75 页逐页对照](page_speech.git.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲，只选 18 页。
+- 课程位置：L06 之后第二篇正文。L06 讲“控制权怎么放”，本篇讲“数据怎么造”。
+- 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。
+- 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。
 
 ---
 

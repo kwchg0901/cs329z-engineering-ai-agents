@@ -16,12 +16,12 @@
 
 ## 四篇精讲章（现在就能读）
 
-| 讲 | 一句话能拿走什么 | 选中页 | 练习 | 仓库 | 飞书 |
+| 讲 | 什么时候读它 | 选中页 | 练习 | 仓库 | 飞书 |
 | --- | --- | --- | --- | --- | --- |
-| **L06** Agent 设计模式 | 给定任务，说清该用 workflow 还是 agent，并写出失败条件与回滚点 | 20 / 86 | 9 题 | [读](L06-design-patterns/README.md) · [习题](L06-design-patterns/EXERCISES.md) | [飞书](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) |
-| **L11** Agent 需要什么数据 | 判断你的 agent 是缺轨迹还是缺环境，并给出“200 条金标准”的采集方案 | 18 / 75 | 9 题 | [读](L11-agent-data/README.md) · [习题](L11-agent-data/EXERCISES.md) | [飞书](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) |
-| **L13** 评测与基准设计 | 设计一个基准，并主动说出它牺牲了七条性质里的哪一条 | 44 / 71 | 4 题 | [读](L13-evaluation/README.md) · [习题](L13-evaluation/EXERCISES.md) | [飞书](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh) |
-| **L18** 编码 Agent | 看懂 SWE-bench 分数怎么被脚手架抬起来，并写出 80 行 ACI 骨架 | 33 / 84 | 10 题 | [读](L18-coding-agents/README.md) · [习题](L18-coding-agents/EXERCISES.md) | [飞书](https://my.feishu.cn/docx/ScI9dM0Q0obZZXxzGPpcz3ytn00) |
+| **L06** Agent 设计模式 | 你正犹豫：这个需求该写成固定 workflow，还是放手让 agent 自己决策？ | 20 / 86 | 9 题 | [读](L06-design-patterns/README.md) · [习题](L06-design-patterns/EXERCISES.md) | [飞书](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) |
+| **L11** Agent 需要什么数据 | 团队要训练/微调一个 agent，却不知道该收哪些轨迹和环境数据？ | 18 / 75 | 9 题 | [读](L11-agent-data/README.md) · [习题](L11-agent-data/EXERCISES.md) | [飞书](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) |
+| **L13** 评测与基准设计 | 你要给团队立一套评测规矩，又怕分数好看其实是自欺？ | 44 / 71 | 4 题 | [读](L13-evaluation/README.md) · [习题](L13-evaluation/EXERCISES.md) | [飞书](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh) |
+| **L18** 编码 Agent | 老板问“SWE-bench 比上月高 5 个点，是不是真的变好了”，你接得住吗？ | 33 / 84 | 10 题 | [读](L18-coding-agents/README.md) · [习题](L18-coding-agents/EXERCISES.md) | [飞书](https://my.feishu.cn/docx/ScI9dM0Q0obZZXxzGPpcz3ytn00) |
 
 练习三处形态一致：仓库 md 里答案折叠（`<details>`）、每讲一份纯题面的 `EXERCISES.md`、飞书版平铺（飞书不渲染折叠标签）。
 

@@ -1,5 +1,6 @@
-# Agent Design Patterns and Scaffolds · 逐页讲稿对齐（初稿）
+# L06 Agent 设计模式与脚手架 · 全页底稿（86 页逐页讲稿）
 
+> Agent Design Patterns and Scaffolds（Stanford CS329Z, W04）
 > 课程：《Agent 工程进阶——Stanford CS329Z 中文改编》｜L06 · 全页底稿 · 逐页讲稿
 > 这是**全页底稿**，不是精讲章：每页一张讲义图、讲义原文，以及该页每次出现时的讲稿。
 > 页前/页后只取相邻页面之间的空档，分别截断到 20s / 20s；ASR 原样保留，术语与数字需人工复核。
