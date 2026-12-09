@@ -8,6 +8,9 @@
 
 ## 统计
 
+<details>
+<summary>展开统计指标</summary>
+
 | 指标 | 值 |
 | --- | --- |
 | 讲义页数 | 86 |
@@ -16,7 +19,12 @@
 | 剔除的低质量命中 | 9 |
 | 无投影时段 | 29 段 / 24.6 分钟 |
 
+</details>
+
 ## 页面索引
+
+<details>
+<summary>展开页标题索引表</summary>
 
 | 页 | 标题 | 命中 | 首次出现 |
 | --- | --- | --- | --- |
@@ -106,6 +114,8 @@
 | P84 | Summary | 0 | — |
 | P85 | Summary | 1 | [76:32](https://youtu.be/JC_pLC5EX_w?t=4592) |
 | P86 | Remember to come to class Wednesday | 0 | — |
+
+</details>
 
 ## 逐页对照
 

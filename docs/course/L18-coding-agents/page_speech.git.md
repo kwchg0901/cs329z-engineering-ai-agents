@@ -8,6 +8,9 @@
 
 ## 统计
 
+<details>
+<summary>展开统计指标</summary>
+
 | 指标 | 值 |
 | --- | --- |
 | 讲义页数 | 84 |
@@ -16,7 +19,12 @@
 | 剔除的低质量命中 | 7 |
 | 无投影时段 | 0 段 / 0.0 分钟 |
 
+</details>
+
 ## 页面索引
+
+<details>
+<summary>展开页标题索引表</summary>
 
 | 页 | 标题 | 命中 | 首次出现 |
 | --- | --- | --- | --- |
@@ -104,6 +112,8 @@
 | P82 | Evaluation Pt. 2 · SWE-sweep, SWEeper-bench puts the burden of ﬁn | 1 | 80:50 |
 | P83 | Summary | 0 | — |
 | P84 | Summary | 1 | 81:48 |
+
+</details>
 
 ## 逐页对照
 

@@ -8,6 +8,9 @@
 
 ## 统计
 
+<details>
+<summary>展开统计指标</summary>
+
 | 指标 | 值 |
 | --- | --- |
 | 讲义页数 | 71 |
@@ -16,7 +19,12 @@
 | 剔除的低质量命中 | 8 |
 | 无投影时段 | 1 段 / 0.4 分钟 |
 
+</details>
+
 ## 页面索引
+
+<details>
+<summary>展开页标题索引表</summary>
 
 | 页 | 标题 | 命中 | 首次出现 |
 | --- | --- | --- | --- |
@@ -91,6 +99,8 @@
 | P69 | Trustworthy Score Checklist | 0 | — |
 | P70 | Summary | 0 | — |
 | P71 | Summary | 0 | — |
+
+</details>
 
 ## 逐页对照
 

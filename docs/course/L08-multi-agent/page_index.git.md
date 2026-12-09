@@ -10,7 +10,10 @@
 > 页面图未随仓库分发（版权归 Stanford 及作者）。图在本地 `slides/pNNN.png`，
 > 也在飞书图文版里；本篇刻意不写图片语法，避免在 GitHub/Gitee 上出现裂图。
 
-**飞书在线文档**：
+## 飞书在线文档
+
+<details>
+<summary>展开飞书在线文档索引</summary>
 
 - [00 课程改造方案 ·《Agent 工程进阶——Stanford CS329Z 中文改编》](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc)
 - [01 全页底稿总索引（17 份讲义 / 1491 页）](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)
@@ -37,7 +40,12 @@
 - [L18 精讲章：编码 Agent（评测与脚手架如何互相逼出来）](https://my.feishu.cn/docx/ScI9dM0Q0obZZXxzGPpcz3ytn00)
 - [L19 全页底稿：59 页逐页索引（图文版）](https://my.feishu.cn/docx/J1BZdsbdBo5NnFxyXRJcQGcKnof)
 
+</details>
+
 ## 页面总览
+
+<details>
+<summary>展开页标题总览表</summary>
 
 | 页 | 标题 |
 | --- | --- |
@@ -133,6 +141,8 @@
 | P090 | Summary |
 | P091 | Summary |
 | P092 | See you Wednesday for Optimization! |
+
+</details>
 
 ## 逐页
 

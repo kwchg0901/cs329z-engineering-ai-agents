@@ -8,6 +8,9 @@
 
 ## 统计
 
+<details>
+<summary>展开统计指标</summary>
+
 | 指标 | 值 |
 | --- | --- |
 | 讲义页数 | 75 |
@@ -16,7 +19,12 @@
 | 剔除的低质量命中 | 6 |
 | 无投影时段 | 39 段 / 34.1 分钟 |
 
+</details>
+
 ## 页面索引
+
+<details>
+<summary>展开页标题索引表</summary>
 
 | 页 | 标题 | 命中 | 首次出现 |
 | --- | --- | --- | --- |
@@ -95,6 +103,8 @@
 | P73 | Training Trends · RL can overshoot: OpenThoughts-Agent’s best RL | 1 | 83:30 |
 | P74 | Training Trends · Best model != Best teacher: In OpenThoughts-Ag | 0 | — |
 | P75 | Takeaways | 1 | 84:00 |
+
+</details>
 
 ## 逐页对照
 
