@@ -33,6 +33,11 @@
 5. [W07-R38-Press. How to Build Good Language Modeling Benchmarks. (2024).pdf](https://my.feishu.cn/file/BkS1b28sMovzt6xk2ZEcHjnFnMc)
 6. [W07-R39-Polo et al. tinyBenchmarks Evaluating LLMs with Fewer Examples. ICML (.pdf](https://my.feishu.cn/file/XUgAbt7OVonIOaxaJqPcMKqLnpf)
 
+**课程视频（2）**
+
+1. [W07-lec12-Data Selection & Quality.mp4](https://my.feishu.cn/file/KMXfbuAWvoelXIxD55bcARl6nTe)
+2. [W07-lec13-Evaluation Fundamentals & Benchmark Design.mp4](https://my.feishu.cn/file/GMo7bozp4osTQyxJZGucc9LCnue)
+
 ## 第1讲｜数据选择与质量（Mon Nov 2）
 
 **English title**：Data Selection & Quality

@@ -33,6 +33,11 @@
 6. [W09-R49-OpenAI. Understanding Prompt Injections A Frontier Security Challenge.pdf](https://my.feishu.cn/file/DwLQbOmDRoelTNxpVwccBo0Jnfg)
 7. [W09-R50-Anthropic. Anthropic's Responsible Scaling Policy. (2023).pdf](https://my.feishu.cn/file/HOEdbREcdoD8RoxvU77cCO6HnNc)
 
+**课程视频（2）**
+
+1. [W09-lec16-📺 Guest Lecture SWE-bench.mp4](https://my.feishu.cn/file/VcYrblkOYoOn0FxtxKucDW8Gn1d)
+2. [W09-lec17-Agent Safety & Guardrails.mp4](https://my.feishu.cn/file/HSo2bro86oJSHZxynENcsXHunib)
+
 ## 第1讲｜客座讲座：SWE-bench（Mon Nov 16）
 
 **English title**：📺 Guest Lecture: SWE-bench

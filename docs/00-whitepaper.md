@@ -6,6 +6,8 @@
 
 > 代码仓库：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents)
 
+> 框架文档：[仓库总目录](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/README.md) ｜ [改造蓝图](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/00-blueprint.md) ｜ [底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md)
+
 ## 一、课程定位
 
 CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大模型，转向由 LLM、检索器、工具与优化器共同组成的**复合 AI 系统**。课程覆盖从简单 LLM 流水线，到复合系统，再到自主 agent 的完整谱系。
@@ -123,7 +125,7 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 | --- | --- | --- | --- |
 | 01 Slides 讲义 | 讲义 PDF（官网未提供 pptx） | 17 | [01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) |
 | 02 Readings 论文与博客 | 论文与博客（PDF） | 57 | [02 Readings 论文与博客](https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc) |
-| 03 Videos 课程视频 | 课程视频（高清 MP4） | 10 | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
+| 03 Videos 课程视频 | 课程视频（高清 MP4） | 18 | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
 
 | 周次 | 讲义 | 阅读 | 视频 | 本周文档 |
 | --- | --- | --- | --- | --- |
@@ -132,12 +134,12 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 | W03 | 2 | 6 | 2 | [W03](https://my.feishu.cn/docx/CJXJdlrTEoXUGcxP7UwcSOEJn2f) |
 | W04 | 2 | 8 | 2 | [W04](https://my.feishu.cn/docx/Rvfedqw5YoeODYxTXQGcTBWnnxb) |
 | W05 | 2 | 6 | 2 | [W05](https://my.feishu.cn/docx/TT12dWeAvoXaMMxmKLTcCLLfnGd) |
-| W06 | 2 | 4 | 1 | [W06](https://my.feishu.cn/docx/MRywdXqBHo5dV4x5mIWcduXInJd) |
-| W07 | 2 | 6 | 0 | [W07](https://my.feishu.cn/docx/H5MxdsAkooPeB7x9p4scWlCAn7g) |
-| W08 | 1 | 4 | 0 | [W08](https://my.feishu.cn/docx/N0vWdRGUJo6GANxY4kucR9S8nuh) |
-| W09 | 1 | 7 | 0 | [W09](https://my.feishu.cn/docx/XDhldSm4XoAWQHx1Eurcd5c6ndg) |
+| W06 | 2 | 4 | 2 | [W06](https://my.feishu.cn/docx/MRywdXqBHo5dV4x5mIWcduXInJd) |
+| W07 | 2 | 6 | 2 | [W07](https://my.feishu.cn/docx/H5MxdsAkooPeB7x9p4scWlCAn7g) |
+| W08 | 1 | 4 | 2 | [W08](https://my.feishu.cn/docx/N0vWdRGUJo6GANxY4kucR9S8nuh) |
+| W09 | 1 | 7 | 2 | [W09](https://my.feishu.cn/docx/XDhldSm4XoAWQHx1Eurcd5c6ndg) |
 | W10 | 0 | 0 | 0 | [W10](https://my.feishu.cn/docx/VceYdkuJUo6DD9xU73kc8pHfnXb) |
-| W11 | 2 | 7 | 0 | [W11](https://my.feishu.cn/docx/TI8AdyWwfozsOCxguL9c951LnMh) |
+| W11 | 2 | 7 | 1 | [W11](https://my.feishu.cn/docx/TI8AdyWwfozsOCxguL9c951LnMh) |
 | W12 | 0 | 0 | 0 | [W12](https://my.feishu.cn/docx/I2Sodg6uzoUe60xU5NJcNmD1nDf) |
 
 ## 九、课程材料产物（离线包与全流程）
@@ -149,11 +151,22 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 | 全流程总览 | 从官网素材到可读课程的九个阶段、判据与入口命令 | [docs/course/PIPELINE.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/PIPELINE.md) |
 | 离线包机制 | 图片不入库的实现、文件矩阵、一键落位 | [docs/course/ASSETS.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/ASSETS.md) |
 | 读者一键落位 | `scripts/tools/setup-assets.ps1`（Windows）/ `setup-assets.sh`（macOS/Linux） | [GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/tree/main/scripts/tools) |
-| 中文进阶课《Agent 工程进阶》 | 17 讲页级底稿与精讲章 | [docs/course/README.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/README.md) |
+| 中文进阶课 | 17 讲页级索引、4 篇精讲章、4 篇逐页讲稿、配套习题册，24 篇飞书镜像 | [课程总目录](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/README.md) ｜ [底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) |
 
-维护者侧的素材归档与讲义重写分别沉淀为 Skill `course-material-archive` 与 `course-notes-rebuild`，换一门课只需改清单、词表与目录三处。
+维护者侧沉淀为三个 Skill：`course-material-archive`（素材下载 / 压缩 / 上传 / 打包 / 双仓）、`course-notes-rebuild`（页图 / 转写 / 对齐 / 双语写作 / 双轨发布）、`course-repo-ops`（仓库边界 / 编号重构 / 生成器防漂移 / 双远端 / 质量门）；换一门课只需改清单、词表与目录三处。
 
-## 十、赞助方
+## 十、当前落地进度（目标 vs 现状）
+
+蓝图目标与当前落地对照如下；逐讲页数、底稿 / 精讲 / 讲稿 / 视频状态以[底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md)为准。
+
+| 交付物 | 目标 | 当前落地 |
+| --- | --- | --- |
+| 全页底稿 | 17 讲逐页不落 | 17 讲索引全部建成（1491 页） |
+| 精讲章 | 主干讲次选页讲透 + 练习 | L06 / L11 / L13 / L18 四篇，配套习题册 |
+| 逐页讲稿 | 有视频的讲次完成 ASR 与逐页对齐 | L06 / L11 / L13 / L18 四篇 |
+| 飞书镜像 | 正文随图走、重复推送原地覆盖 | 24 篇（3 总览 + 4 精讲 + 4 讲稿 + 13 底稿索引） |
+
+## 十一、赞助方
 
 Google ｜ Thinking Machines。
 

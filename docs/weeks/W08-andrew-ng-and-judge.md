@@ -30,6 +30,11 @@
 3. [W08-R42-Ryan et al. AutoMetrics Approximate Human Judgements with Automaticall.pdf](https://my.feishu.cn/file/GucNbU6zEoxReXxrch1cXzDrnub)
 4. [W08-R43-Zhu et al. AutoLibra Agent Metric Induction from Open-Ended Human Feed.pdf](https://my.feishu.cn/file/TUtfbYDNMoqa6DxtOyocoXoBnrg)
 
+**课程视频（2）**
+
+1. [W08-lec14-📺 Fireside Chat with Andrew Ng.mp4](https://my.feishu.cn/file/EuAwb9MqHoharwxuPwVcCDF8ngd)
+2. [W08-lec15-LLM-as-Judge & Evaluation Infrastructure.mp4](https://my.feishu.cn/file/Y3VJbakeMomp6oxPneAcncvrnRh)
+
 ## 第1讲｜炉边对话：吴恩达（Mon Nov 9）
 
 **English title**：📺 Fireside Chat with Andrew Ng

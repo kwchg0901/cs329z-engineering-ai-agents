@@ -34,6 +34,10 @@
 6. [W11-R56-Shaikh et al. Learning Next Action Predictors from Human-Computer Inte.pdf](https://my.feishu.cn/file/XMhkbfWSqocLRtxqxijcbhScnxU)
 7. [W11-R57-Steinberger. OpenClaw Open-source proactive AI agent. (2025).pdf](https://my.feishu.cn/file/LrCBbckVlorJ4sxjuKGcCmH5nhe)
 
+**课程视频（1）**
+
+1. [W11-lec18-Coding & Software Agents.mp4](https://my.feishu.cn/file/E2JNb8wkUo85Six1Nbjcf1ZlnNh)
+
 ## 第1讲｜编码与软件 Agent（Mon Nov 30）
 
 **English title**：Coding & Software Agents

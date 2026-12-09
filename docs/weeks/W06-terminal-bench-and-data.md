@@ -31,9 +31,10 @@
 3. [W06-R32-Shankar. Data Flywheels for LLM Applications. (2024).pdf](https://my.feishu.cn/file/KuyJbi0syo1duTxyv0zcQHhsn6b)
 4. [W06-R33-Tan et al. Large Language Models for Data Annotation and Synthesis A S.pdf](https://my.feishu.cn/file/AU9IbyCpnogEWHxtr8kc3LxgnCZ)
 
-**课程视频（1）**
+**课程视频（2）**
 
 1. [W06-lec10-📺 Guest Lecture Terminal-Bench.mp4](https://my.feishu.cn/file/AuFFbP6Lrob38CxHZj3cwFT6nxw)
+2. [W06-lec11-What Data Do Agents Need.mp4](https://my.feishu.cn/file/EbHFbI2NNofhPNxAxg4cjoYpned)
 
 ## 第1讲｜客座讲座：Terminal-Bench（Mon Oct 26）
 

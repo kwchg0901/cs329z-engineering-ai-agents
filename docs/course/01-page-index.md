@@ -6,6 +6,8 @@
 
 **入口**：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md)
 
+> 框架定位：本文件是**逐讲台账**（每讲页数 / 底稿 / 精讲 / 讲稿 / 视频状态）；写作规范与验收口径见[改造蓝图](00-blueprint.md)，学习者入口见[仓库总目录](../README.md)，对外课程全貌见[白皮书](../00-whitepaper.md)。
+
 > 每一讲对应一份**全页底稿**：PDF 的每一页都有标题、文字节选和批注位。
 >
 > 「全页底稿」= 提交到仓库的 `page_index.git.md`：无图片语法、不会裂图，链接是仓库绝对地址，在 GitHub/Gitee/飞书里都能直接点。
@@ -71,3 +73,4 @@
 - 「全页底稿」列只给仓库里的 `page_index.git.md`：无图片语法，手机上点开也不会裂图；链接写的是仓库绝对地址，在飞书、微信、Issue 里都能直接点。
 - 页面图（`slides/pNNN.png`）不随仓库分发（版权归 Stanford 及作者）；老版本里指向 `page_index.md` 和相对路径的链接，在别人的机器上必然是裂图/死链，已全部替换。
 - 「飞书」列是该讲的飞书在线文档；没有发布过的写「待建」。
+- 讲次状态分四种：底稿已建 / 精讲已成 / 讲稿已对齐 / 视频已归档，口径与[改造蓝图 §8.1](00-blueprint.md)一致；四篇精讲章（L06/L11/L13/L18）同时含逐页讲稿与习题册。
