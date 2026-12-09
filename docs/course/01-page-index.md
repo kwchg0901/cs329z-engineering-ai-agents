@@ -29,7 +29,7 @@
 | L08 | 多智能体系统<br>Multi-Agent Systems | 92 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L08-multi-agent/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/FrPrdqf64oOe9Sx4fARc6gAGnhh) | 有 | — |
 | L09 | 优化<br>Optimization | 125 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L09-optimization/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/U8nxdGOz9o2GOixyJByc5aXRno9) | 有 | — |
 | L10 | 客座讲座：Terminal-Bench<br>Guest Lecture: Terminal-Bench | 64 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L10-terminal-bench/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/I76EdA0Bzo87cWxhcPmcM5L8ny7) | 有 | — |
-| L11 | Agent 需要什么样的数据<br>What Data Do Agents Need? | 75 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_index.git.md) · [习题](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/EXERCISES.md) | [全页底稿](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) · [精讲章](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) | 有 | 有 |
+| L11 | Agent 需要什么样的数据<br>What Data Do Agents Need? | 75 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_index.git.md) · [习题](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/EXERCISES.md) | [精讲章](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) · [全页底稿](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) | 有 | 有 |
 | L12 | 数据选择与质量<br>Data Selection & Quality | 70 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L12-data-selection/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/JJ77dEA1voMO9txmyEPcamR8nkc) | 有 | — |
 | L13 | 评测基础与基准设计<br>Evaluation Fundamentals & Benchmark Design | 71 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/page_index.git.md) · [习题](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L13-evaluation/EXERCISES.md) | [精讲章](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh) · [全页底稿](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) | 有 | 有 |
 | L15 | LLM-as-Judge 与评测基础设施<br>LLM-as-Judge & Evaluation Infrastructure | 88 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L15-llm-as-judge/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/AVO7d88ncopavPx8IQqcWETJn9f) | 有 | — |
@@ -44,26 +44,26 @@
 | 00 课程改造方案：Agent 工程进阶 | [QGEWdoDEjon6erxKkL0c689nnXc](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc) |
 | Agent 工程进阶 · 总目录 | [KLGZdrQRboNixxxoSZ8c3p5fn2m](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m) |
 | 01 全页底稿总索引（17 份讲义 / 1491 页） | [BSbEdOp4KoueWpx7ig3c4L6cnpe](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) |
-| L06 精讲章：Agent 设计模式（控制权、行动与上下文） | [Z2y8duZjsoUjiOxgVqHcuouvn0d](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) |
-| L06 全页底稿：86 页逐页讲稿对齐 | [MxMedwAZuogjyRxLCiGcBAren5e](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) |
-| L11 全页底稿：75 页逐页讲稿对齐 | [Cb3JdrdCZomeyBxJWRgcTcI3nVh](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) |
 | L01 全页底稿：71 页逐页索引（图文版） | [CAHFdA34DoVGhdxUZBycWBIQnGL](https://my.feishu.cn/docx/CAHFdA34DoVGhdxUZBycWBIQnGL) |
-| L11 精讲章：Agent 需要什么样的数据（轨迹、环境与五种采集策略） | [LYyPdl4Yno6QrWxMumKcc58LnHh](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) |
-| L13 精讲章：评测基础与基准设计（基准的坑与可信分数） | [FAQfdcovZo8hcRxtaACcP2VWnlh](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh) |
-| L13 全页底稿：71 页逐页讲稿对齐 | [I24rd2zOCoreLJxZCmwcmHMIneh](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) |
-| L18 精讲章：编码 Agent（评测与脚手架如何互相逼出来） | [ScI9dM0Q0obZZXxzGPpcz3ytn00](https://my.feishu.cn/docx/ScI9dM0Q0obZZXxzGPpcz3ytn00) |
-| L18 全页底稿：84 页逐页讲稿对齐 | [S8zOd2MJNoR6ORxCzsAczblJnAe](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) |
 | L02 全页底稿：176 页逐页索引（图文版） | [S3K5deQH8oTZnCxZzIlc6r8inYg](https://my.feishu.cn/docx/S3K5deQH8oTZnCxZzIlc6r8inYg) |
 | L03 全页底稿：63 页逐页索引（图文版） | [F1mNdNbEkopFLLxF0t0cpmpfnVd](https://my.feishu.cn/docx/F1mNdNbEkopFLLxF0t0cpmpfnVd) |
 | L04 全页底稿：68 页逐页索引（图文版） | [WIh3dWAJOohlyfx72xzcfkoYnXd](https://my.feishu.cn/docx/WIh3dWAJOohlyfx72xzcfkoYnXd) |
 | L05 全页底稿：132 页逐页索引（图文版） | [DfS4dBUWtojNiBxoHdGcsrbcnIb](https://my.feishu.cn/docx/DfS4dBUWtojNiBxoHdGcsrbcnIb) |
+| L06 精讲章：Agent 设计模式（控制权、行动与上下文） | [Z2y8duZjsoUjiOxgVqHcuouvn0d](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) |
+| L06 全页底稿：86 页逐页讲稿对齐 | [MxMedwAZuogjyRxLCiGcBAren5e](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) |
 | L07 全页底稿：103 页逐页索引（图文版） | [AWyKd3sjfoUMwgxWSqdcYMGwnfd](https://my.feishu.cn/docx/AWyKd3sjfoUMwgxWSqdcYMGwnfd) |
 | L08 全页底稿：92 页逐页索引（图文版） | [FrPrdqf64oOe9Sx4fARc6gAGnhh](https://my.feishu.cn/docx/FrPrdqf64oOe9Sx4fARc6gAGnhh) |
 | L09 全页底稿：125 页逐页索引（图文版） | [U8nxdGOz9o2GOixyJByc5aXRno9](https://my.feishu.cn/docx/U8nxdGOz9o2GOixyJByc5aXRno9) |
 | L10 全页底稿：64 页逐页索引（图文版） | [I76EdA0Bzo87cWxhcPmcM5L8ny7](https://my.feishu.cn/docx/I76EdA0Bzo87cWxhcPmcM5L8ny7) |
+| L11 精讲章：Agent 需要什么样的数据（轨迹、环境与五种采集策略） | [LYyPdl4Yno6QrWxMumKcc58LnHh](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) |
+| L11 全页底稿：75 页逐页讲稿对齐 | [Cb3JdrdCZomeyBxJWRgcTcI3nVh](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) |
 | L12 全页底稿：70 页逐页索引（图文版） | [JJ77dEA1voMO9txmyEPcamR8nkc](https://my.feishu.cn/docx/JJ77dEA1voMO9txmyEPcamR8nkc) |
+| L13 精讲章：评测基础与基准设计（基准的坑与可信分数） | [FAQfdcovZo8hcRxtaACcP2VWnlh](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh) |
+| L13 全页底稿：71 页逐页讲稿对齐 | [I24rd2zOCoreLJxZCmwcmHMIneh](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) |
 | L15 全页底稿：88 页逐页索引（图文版） | [AVO7d88ncopavPx8IQqcWETJn9f](https://my.feishu.cn/docx/AVO7d88ncopavPx8IQqcWETJn9f) |
 | L17 全页底稿：64 页逐页索引（图文版） | [SG1QdoUshodhfExvYDpc1LxBnqh](https://my.feishu.cn/docx/SG1QdoUshodhfExvYDpc1LxBnqh) |
+| L18 精讲章：编码 Agent（评测与脚手架如何互相逼出来） | [ScI9dM0Q0obZZXxzGPpcz3ytn00](https://my.feishu.cn/docx/ScI9dM0Q0obZZXxzGPpcz3ytn00) |
+| L18 全页底稿：84 页逐页讲稿对齐 | [S8zOd2MJNoR6ORxCzsAczblJnAe](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) |
 | L19 全页底稿：59 页逐页索引（图文版） | [J1BZdsbdBo5NnFxyXRJcQGcKnof](https://my.feishu.cn/docx/J1BZdsbdBo5NnFxyXRJcQGcKnof) |
 
 ## 说明
