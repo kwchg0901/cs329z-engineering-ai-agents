@@ -1,5 +1,6 @@
 - [首页 / 仓库总目录](README.md)
 - **课程**
+  - [课程白皮书](00-whitepaper.md)
   - [课程总目录](course/README.md)
   - [00 改造方案（蓝图）](course/00-blueprint.md)
   - [全页底稿总索引](course/01-page-index.md)
@@ -49,5 +50,3 @@
   - [W10 感恩节停课](weeks/W10-thanksgiving-recess.md)
   - [W11 编码 Agent 与主动式 Agent](weeks/W11-coding-and-proactive-agents.md)
   - [W12 Demo Day](weeks/W12-final-demo-day.md)
-- **其他**
-  - [课程白皮书](00-whitepaper.md)
