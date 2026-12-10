@@ -181,5 +181,19 @@
     "document_id": "YhF4dYGfBoWbkOxA1TOc4BLynNe",
     "source": "L07-memory/page_speech.md",
     "synced_at": "2026-12-10 15:51"
+  },
+  "L08-chapter": {
+    "title": "L08 精讲章：多智能体系统（编排、通信与协调）",
+    "url": "https://my.feishu.cn/docx/DKyJdmgBLoooQmxhZKBcnm9Fnvd",
+    "document_id": "DKyJdmgBLoooQmxhZKBcnm9Fnvd",
+    "source": "L08-multi-agent/README.images.md",
+    "synced_at": "2026-12-10 17:16"
+  },
+  "L08-page-speech": {
+    "title": "L08 全页底稿：92 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/Y1EndueghoCT5GxG8Zhc0CGynnh",
+    "document_id": "Y1EndueghoCT5GxG8Zhc0CGynnh",
+    "source": "L08-multi-agent/page_speech.md",
+    "synced_at": "2026-12-10 17:20"
   }
 }

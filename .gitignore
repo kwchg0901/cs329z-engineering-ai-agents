@@ -42,6 +42,7 @@ docs/course/*/transcript.json
 docs/course/*/lecture.json
 docs/course/*/page_index.json
 docs/course/*/page_speech.json
+docs/course/*/transcript.c*.json
 docs/course/*/page_speech.html
 # 图文版（带页面图，file:/// 绝对路径）只在本机/飞书用；仓库只收 page_index.git.md
 docs/course/*/page_index.md

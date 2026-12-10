@@ -28,7 +28,7 @@
 | L05 | 框架与编排<br>Frameworks & Orchestration | 132 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L05-frameworks/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/DfS4dBUWtojNiBxoHdGcsrbcnIb) | 有 | — |
 | L06 | Agent 设计模式与脚手架<br>Agent Design Patterns & Scaffolds | 86 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/page_index.git.md) · [习题](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L06-design-patterns/EXERCISES.md) | [精讲章](https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d) · [全页底稿](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) | 有 | 有 |
 | L07 | Agent 记忆架构<br>Agent Memory Architectures | 103 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L07-memory/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L07-memory/page_index.git.md) · [习题](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L07-memory/EXERCISES.md) | [精讲章](https://my.feishu.cn/docx/SHjEde6KzoxuQtxt6PQcm3Yanie) · [全页底稿](https://my.feishu.cn/docx/YhF4dYGfBoWbkOxA1TOc4BLynNe) | 有 | 有 |
-| L08 | 多智能体系统<br>Multi-Agent Systems | 92 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L08-multi-agent/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/FrPrdqf64oOe9Sx4fARc6gAGnhh) | 有 | — |
+| L08 | 多智能体系统<br>Multi-Agent Systems | 92 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L08-multi-agent/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L08-multi-agent/page_index.git.md) · [习题](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L08-multi-agent/EXERCISES.md) | [精讲章](https://my.feishu.cn/docx/DKyJdmgBLoooQmxhZKBcnm9Fnvd) · [全页底稿](https://my.feishu.cn/docx/Y1EndueghoCT5GxG8Zhc0CGynnh) | 有 | 有 |
 | L09 | 优化<br>Optimization | 125 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L09-optimization/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/U8nxdGOz9o2GOixyJByc5aXRno9) | 有 | — |
 | L10 | 客座讲座：Terminal-Bench<br>Guest Lecture: Terminal-Bench | 64 | [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L10-terminal-bench/page_index.git.md) | [全页底稿](https://my.feishu.cn/docx/I76EdA0Bzo87cWxhcPmcM5L8ny7) | 有 | — |
 | L11 | Agent 需要什么样的数据<br>What Data Do Agents Need? | 75 | [逐页讲稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_speech.git.md) · [全页底稿](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/page_index.git.md) · [习题](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L11-agent-data/EXERCISES.md) | [精讲章](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) · [全页底稿](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) | 有 | 有 |
@@ -56,6 +56,8 @@
 | L07 精讲章：Agent 记忆架构（存什么、何时取、怎么存） | [SHjEde6KzoxuQtxt6PQcm3Yanie](https://my.feishu.cn/docx/SHjEde6KzoxuQtxt6PQcm3Yanie) |
 | L07 全页底稿：103 页逐页讲稿对齐 | [YhF4dYGfBoWbkOxA1TOc4BLynNe](https://my.feishu.cn/docx/YhF4dYGfBoWbkOxA1TOc4BLynNe) |
 | L07 全页底稿：103 页逐页索引（图文版） | [AWyKd3sjfoUMwgxWSqdcYMGwnfd](https://my.feishu.cn/docx/AWyKd3sjfoUMwgxWSqdcYMGwnfd) |
+| L08 精讲章：多智能体系统（编排、通信与协调） | [DKyJdmgBLoooQmxhZKBcnm9Fnvd](https://my.feishu.cn/docx/DKyJdmgBLoooQmxhZKBcnm9Fnvd) |
+| L08 全页底稿：92 页逐页讲稿对齐 | [Y1EndueghoCT5GxG8Zhc0CGynnh](https://my.feishu.cn/docx/Y1EndueghoCT5GxG8Zhc0CGynnh) |
 | L08 全页底稿：92 页逐页索引（图文版） | [FrPrdqf64oOe9Sx4fARc6gAGnhh](https://my.feishu.cn/docx/FrPrdqf64oOe9Sx4fARc6gAGnhh) |
 | L09 全页底稿：125 页逐页索引（图文版） | [U8nxdGOz9o2GOixyJByc5aXRno9](https://my.feishu.cn/docx/U8nxdGOz9o2GOixyJByc5aXRno9) |
 | L10 全页底稿：64 页逐页索引（图文版） | [I76EdA0Bzo87cWxhcPmcM5L8ny7](https://my.feishu.cn/docx/I76EdA0Bzo87cWxhcPmcM5L8ny7) |
@@ -75,4 +77,4 @@
 - 「全页底稿」列只给仓库里的 `page_index.git.md`：无图片语法，手机上点开也不会裂图；链接写的是仓库绝对地址，在飞书、微信、Issue 里都能直接点。
 - 页面图（`slides/pNNN.png`）不随仓库分发（版权归 Stanford 及作者）；老版本里指向 `page_index.md` 和相对路径的链接，在别人的机器上必然是裂图/死链，已全部替换。
 - 「飞书」列是该讲的飞书在线文档；没有发布过的写「待建」。
-- 讲次状态分四种：底稿已建 / 精讲已成 / 讲稿已对齐 / 视频已归档，口径与[改造蓝图 §8.1](00-blueprint.md)一致；五篇精讲章（L06/L07/L11/L13/L18）同时含逐页讲稿与习题册。
+- 讲次状态分四种：底稿已建 / 精讲已成 / 讲稿已对齐 / 视频已归档，口径与[改造蓝图 §8.1](00-blueprint.md)一致；六篇精讲章（L06/L07/L08/L11/L13/L18）同时含逐页讲稿与习题册。

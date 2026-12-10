@@ -1,6 +1,5 @@
 - [首页 / 仓库总目录](README.md)
 - **课程**
-  - [课程白皮书](00-whitepaper.md)
   - [课程总目录](course/README.md)
   - [00 改造方案（蓝图）](course/00-blueprint.md)
   - [全页底稿总索引](course/01-page-index.md)
@@ -9,6 +8,8 @@
   - [L06 练习](course/L06-design-patterns/EXERCISES.md)
   - [L07 Agent 记忆架构：存什么、何时取、怎么存](course/L07-memory/README.md)
   - [L07 练习](course/L07-memory/EXERCISES.md)
+  - [L08 多智能体系统：编排、通信与协调](course/L08-multi-agent/README.md)
+  - [L08 练习](course/L08-multi-agent/EXERCISES.md)
   - [L11 Agent 数据](course/L11-agent-data/README.md)
   - [L11 练习](course/L11-agent-data/EXERCISES.md)
   - [L13 评测基础](course/L13-evaluation/README.md)
@@ -50,3 +51,5 @@
   - [W10 感恩节停课](weeks/W10-thanksgiving-recess.md)
   - [W11 编码 Agent 与主动式 Agent](weeks/W11-coding-and-proactive-agents.md)
   - [W12 Demo Day](weeks/W12-final-demo-day.md)
+- **其他**
+  - [课程白皮书](00-whitepaper.md)
