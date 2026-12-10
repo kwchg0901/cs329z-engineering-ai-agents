@@ -167,5 +167,19 @@
     "document_id": "J1BZdsbdBo5NnFxyXRJcQGcKnof",
     "source": "L19-proactive-agents/page_index.md",
     "synced_at": "2026-12-09 08:58"
+  },
+  "L07-chapter": {
+    "title": "L07 精讲章：Agent 记忆架构（存什么、何时取、怎么存）",
+    "url": "https://my.feishu.cn/docx/SHjEde6KzoxuQtxt6PQcm3Yanie",
+    "document_id": "SHjEde6KzoxuQtxt6PQcm3Yanie",
+    "source": "L07-memory/README.images.md",
+    "synced_at": "2026-12-10 15:45"
+  },
+  "L07-page-speech": {
+    "title": "L07 全页底稿：103 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/YhF4dYGfBoWbkOxA1TOc4BLynNe",
+    "document_id": "YhF4dYGfBoWbkOxA1TOc4BLynNe",
+    "source": "L07-memory/page_speech.md",
+    "synced_at": "2026-12-10 15:51"
   }
 }

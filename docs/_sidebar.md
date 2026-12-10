@@ -6,6 +6,8 @@
 - **精讲章**
   - [L06 设计模式](course/L06-design-patterns/README.md)
   - [L06 练习](course/L06-design-patterns/EXERCISES.md)
+  - [L07 Agent 记忆架构：存什么、何时取、怎么存](course/L07-memory/README.md)
+  - [L07 练习](course/L07-memory/EXERCISES.md)
   - [L11 Agent 数据](course/L11-agent-data/README.md)
   - [L11 练习](course/L11-agent-data/EXERCISES.md)
   - [L13 评测基础](course/L13-evaluation/README.md)
