@@ -10,7 +10,7 @@
 ## 从哪开始
 
 - 第一次来：先看[课程总目录](course/README.md)，里面有受众、先修、单章结构与三层交付物的口径。
-- 想直接读一讲：[L06 设计模式](course/L06-design-patterns/README.md)、[L11 Agent 数据](course/L11-agent-data/README.md)、[L13 评测](course/L13-evaluation/README.md)、[L18 编码 Agent](course/L18-coding-agents/README.md)。
+- 想直接读一讲：[L06 设计模式](course/L06-design-patterns/README.md)、[L07 记忆架构](course/L07-memory/README.md)、[L11 Agent 数据](course/L11-agent-data/README.md)、[L13 评测](course/L13-evaluation/README.md)、[L18 编码 Agent](course/L18-coding-agents/README.md)。
 - 想按页核对讲义：[全页底稿总索引](course/01-page-index.md)（17 份讲义 / 1491 页，逐讲链到页级底稿）。
 - 想按周跟进：[周文档](weeks/) 里有每周资料、导读与节点。
 
@@ -21,12 +21,12 @@
 | 段 | 讲次 | 这一段解决什么 | 读完手上有 |
 | --- | --- | --- | --- |
 | 0 先修 | L01–L05（压成速通） | 术语、模型内部、RAG、工具调用、框架 | 能读懂后面所有页，不被名词卡住 |
-| 1 骨架 | **L06** → L07 → L08 | 控制权怎么放、记忆放哪、多 agent 什么时候值得 | 一张「任务 → 形态」选择表 |
+| 1 骨架 | **L06** → **L07** → L08 | 控制权怎么放、记忆放哪、多 agent 什么时候值得 | 一张「任务 → 形态」选择表 |
 | 2 数据 | **L11** → L12 | 轨迹与环境怎么造、怎么选、怎么防教坏 | 一份数据采集与验收方案 |
 | 3 评测 | **L13** → L15 | 基准性质、可信分数、LLM-as-judge | 一个能自证「变好了」的评测集 |
 | 4 落地 | **L18** → L19 | 编码 agent、脚手架、真实仓库里的失败链 | 一套 harness 与消融实验 |
 
-> 目前 **L06 / L11 / L13 / L18** 四讲完成精讲章与逐页讲稿；其余 13 讲已建全页底稿，精讲章按主干讲次优先推进，状态见底稿总索引。
+> 目前 **L06 / L07 / L11 / L13 / L18** 五讲完成精讲章与逐页讲稿；其余 13 讲已建全页底稿，精讲章按主干讲次优先推进，状态见底稿总索引。
 
 ## 这套材料的分层
 
