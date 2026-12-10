@@ -1,0 +1,27 @@
+flowchart TB
+    subgraph S0["0 先修"]
+        A["L01–L05 速通<br/>术语 · RAG · 工具调用 · 框架"]
+    end
+    subgraph S1["1 骨架"]
+        B["L06 设计模式"] --> C["L07 记忆"] --> D["L08 多智能体"]
+    end
+    subgraph S2["2 数据"]
+        E["L11 Agent 数据"] --> F["L12 数据选择"]
+    end
+    subgraph S3["3 评测"]
+        G["L13 评测基础"] --> H["L15 LLM-as-Judge"]
+    end
+    subgraph S4["4 落地"]
+        I["L18 编码 Agent"] --> J["L19 主动式"]
+    end
+    K["L17 安全护栏 · 选读"]
+    A --> B
+    D --> E
+    F --> G
+    H --> I
+    K -. 选读 .-> G
+
+    classDef stage fill:#eef3ff,stroke:#2f6feb,color:#1a3a6b;
+    classDef optional fill:#f6f6f8,stroke:#9aa4b2,color:#444;
+    class A,B,C,D,E,F,G,H,I,J stage;
+    class K optional;

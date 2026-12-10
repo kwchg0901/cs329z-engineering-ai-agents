@@ -101,6 +101,11 @@ foreach ($f in $mdFiles) {
             if ($url -match '^(https?:|mailto:|#)') { continue }
             $local = ($url -replace '#.*$', '')
             if ($local -eq '') { continue }
+            if ($local -match '^file:///') {
+                $abs = ($local -replace '^file:///', '')
+                if (-not (Test-Path -LiteralPath ($abs -replace '/', '\'))) { $badLinks += "$f -> $url" }
+                continue
+            }
             if ($local -match '^[A-Za-z]:/') {
                 if (-not (Test-Path -LiteralPath ($local -replace '/', '\'))) { $badLinks += "$f -> $url" }
                 continue

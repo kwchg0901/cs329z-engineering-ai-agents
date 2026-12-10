@@ -43,6 +43,10 @@
             var path = (vm.route.path || '').replace(/^\//, '');
             var dir = path.indexOf('/') >= 0 ? path.slice(0, path.lastIndexOf('/')) : '';
             var inFence = false;
+            // ```mermaid 代码块在 Markdown 解析前换成 <div class="mermaid">，交给 mermaid 渲染
+            md = md.replace(/```mermaid\s*\n([\s\S]*?)\n```/g, function (_, src) {
+              return '<div class="mermaid">' + src + '</div>';
+            });
             return md.split('\n').map(function (line) {
               if (/^\s*(```|~~~)/.test(line)) { inFence = !inFence; return line; }
               if (inFence) return line;
@@ -51,6 +55,11 @@
                 return '](/' + resolveRel(dir, target) + '.md' + (hash || '') + ')';
               });
             }).join('\n');
+          });
+          hook.doneEach(function () {
+            if (window.mermaid && document.querySelector('.mermaid')) {
+              window.mermaid.run({ querySelector: '.mermaid' }).catch(function () {});
+            }
           });
         }
       ],
@@ -66,6 +75,12 @@
     }
   </script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+    if (window.mermaid) {
+      window.mermaid.initialize({ startOnLoad: false, theme: 'neutral', flowchart: { curve: 'basis', useMaxWidth: true } });
+    }
+  </script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code@2"></script>
   <script src="https://cdn.jsdelivr.net/npm/prismjs@1/components/prism-powershell.min.js"></script>

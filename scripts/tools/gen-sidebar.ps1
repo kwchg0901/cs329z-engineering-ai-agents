@@ -49,7 +49,7 @@ function Section-Of([string]$rel) {
     if ($rel -in @('course/README.md', 'course/00-blueprint.md', 'course/01-page-index.md')) { return 'course' }
     if ($rel -match '^course/L\d+[^/]*/(README|EXERCISES)\.md$') { return 'chapter' }
     if ($rel -match '^course/L\d+[^/]*/page_index\.git\.md$') { return 'lecture' }
-    if ($rel -in @('course/PIPELINE.md', 'course/ASSETS.md')) { return 'flow' }
+    if ($rel -in @('course/PIPELINE.md', 'course/ASSETS.md', 'course/CONTRIBUTING.md')) { return 'flow' }
     if ($rel -match '^weeks/[^/]+\.md$') { return 'week' }
     return 'other'
 }
@@ -86,7 +86,7 @@ function Short-Title([string]$rel) {
 $known = [ordered]@{}
 if (Test-Path $sidebarPath) {
     Get-Content $sidebarPath -Encoding UTF8 | ForEach-Object {
-        if ($_ -match '^\s*-\s*\[([^\]]+)\]\(([^)]+)\)') { $known[$matches[2]] = $matches[1] }
+        if ($_ -match '^\s*[-*]\s*\[([^\]]+)\]\(([^)]+)\)') { $known[$matches[2]] = $matches[1] }
     }
 }
 
@@ -102,7 +102,7 @@ function Reorder([object[]]$items, [string[]]$order) {
     return @($ranked)
 }
 $groups['course'] = Reorder $groups['course'] @('course/README.md', 'course/00-blueprint.md', 'course/01-page-index.md')
-$groups['flow'] = Reorder $groups['flow'] @('course/PIPELINE.md', 'course/ASSETS.md')
+$groups['flow'] = Reorder $groups['flow'] @('course/PIPELINE.md', 'course/ASSETS.md', 'course/CONTRIBUTING.md')
 
 $treeHrefs = @($groups.Values | ForEach-Object { $_ } | ForEach-Object { $_.href })
 $inSidebar = @($known.Keys | Where-Object { $_ -notmatch '^https?:' })
