@@ -31,6 +31,22 @@
       // .md 链接按“当前文档所在目录”解析成站根绝对路径，再交给 docsify 编译。
       plugins: [
         function (hook, vm) {
+          // mermaid 源码不能以纯文本节点塞进 HTML：docsify(marked) 渲染时会把源码里的
+          // `-->` 转义成 `--&gt;`，mermaid 收到后直接报 Syntax error。这里改成 base64 存进
+          // data-src 属性，渲染前再解码写回 textContent，源码全程不经过 Markdown/HTML 解析。
+          function b64enc(str) {
+            var bytes = new TextEncoder().encode(str);
+            var bin = '';
+            for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+            return btoa(bin);
+          }
+          function b64dec(b64) {
+            if (!b64) return '';
+            var bin = atob(b64);
+            var bytes = new Uint8Array(bin.length);
+            for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+            return new TextDecoder().decode(bytes);
+          }
           function resolveRel(dir, rel) {
             var stack = dir ? dir.split('/') : [];
             rel.split('/').forEach(function (s) {
@@ -43,9 +59,10 @@
             var path = (vm.route.path || '').replace(/^\//, '');
             var dir = path.indexOf('/') >= 0 ? path.slice(0, path.lastIndexOf('/')) : '';
             var inFence = false;
-            // ```mermaid 代码块在 Markdown 解析前换成 <div class="mermaid">，交给 mermaid 渲染
+            // ```mermaid 代码块在 Markdown 解析前换成占位 div（源码走 base64），
+            // 由 doneEach 解码后交给 mermaid 渲染
             md = md.replace(/```mermaid\s*\n([\s\S]*?)\n```/g, function (_, src) {
-              return '<div class="mermaid">' + src + '</div>';
+              return '<div class="mermaid-src" data-src="' + b64enc(src) + '"></div>';
             });
             return md.split('\n').map(function (line) {
               if (/^\s*(```|~~~)/.test(line)) { inFence = !inFence; return line; }
@@ -57,6 +74,15 @@
             }).join('\n');
           });
           hook.doneEach(function () {
+            // 占位 div 解码成真正的 .mermaid 节点（textContent 赋值，不做 HTML 转义干扰）
+            var holders = document.querySelectorAll('.mermaid-src');
+            for (var i = 0; i < holders.length; i++) {
+              var el = holders[i];
+              var div = document.createElement('div');
+              div.className = 'mermaid';
+              div.textContent = b64dec(el.getAttribute('data-src'));
+              el.parentNode.replaceChild(div, el);
+            }
             if (window.mermaid && document.querySelector('.mermaid')) {
               window.mermaid.run({ querySelector: '.mermaid' }).catch(function () {});
             }
