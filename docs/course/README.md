@@ -41,7 +41,7 @@
 | **L10** Terminal-Bench 客座 | agent 时代的“事实来源”从代码变成了评测。一套能落地的 agent 评测基准长什么样：任务怎么写、环境怎么隔离、验证器怎么防作弊、基础设施怎么做到可复现。 | 64 页 | 9 题 | [读](L10-terminal-bench/README.md) · [习题](L10-terminal-bench/EXERCISES.md) | [底稿](L10-terminal-bench/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/FyuBdLXTio4dxnxuUr4cndBonCd) |
 | **L12** 数据选择与质量 | 任务和轨迹造起来已经很便宜，难的是决定留什么。判断一个候选任务/轨迹该不该进训练集，识别“通过测试但靠作弊”的示范，并在“小而精”与“大规模”之间选对阶段策略。 | 70 页 | 9 题 | [读](L12-data-selection/README.md) · [习题](L12-data-selection/EXERCISES.md) | [底稿](L12-data-selection/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/AXDIdMLwZovHiYxHiPkcWi1Fnpd) |
 
-练习三处形态一致：仓库 md 里答案折叠（`<details>`）、每讲一份纯题面的 `EXERCISES.md`、飞书版平铺（飞书不渲染折叠标签）。
+练习三处形态一致：仓库 md 里答案折叠（`<details>`）、每讲一份纯题面的 `EXERCISES.md`、飞书版答案 / 出处 / 超长列表用原生折叠标题默认收起，正文概念卡与表格保持展开。
 
 ## 学习路径
 
