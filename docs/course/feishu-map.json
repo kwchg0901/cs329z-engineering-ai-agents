@@ -195,5 +195,54 @@
     "document_id": "Y1EndueghoCT5GxG8Zhc0CGynnh",
     "source": "L08-multi-agent/page_speech.md",
     "synced_at": "2026-12-10 17:20"
+  },
+  "L01-chapter": {
+    "title": "L01 精讲章：智能体系统导论（什么是 Agentic Systems）",
+    "url": "https://my.feishu.cn/docx/VmBXdkapHoeOBExgOeUcAv4Vnzh",
+    "document_id": "VmBXdkapHoeOBExgOeUcAv4Vnzh",
+    "source": "L01-introduction/README.images.md",
+    "synced_at": "2026-12-11 08:52"
+  },
+  "L02-chapter": {
+    "title": "L02 精讲章：给工程师的 LLM 基础（LLMs for Builders）",
+    "url": "https://my.feishu.cn/docx/TRTQdGEtCo34HuxzStMcZD6en3e",
+    "document_id": "TRTQdGEtCo34HuxzStMcZD6en3e",
+    "source": "L02-llms-for-builders/README.images.md",
+    "synced_at": "2026-12-11 08:52"
+  },
+  "L03-chapter": {
+    "title": "L03 精讲章：检索增强生成（RAG）",
+    "url": "https://my.feishu.cn/docx/DS41d66vMoZSmZxUMVHc43nqnbf",
+    "document_id": "DS41d66vMoZSmZxUMVHc43nqnbf",
+    "source": "L03-rag/README.images.md",
+    "synced_at": "2026-12-11 08:52"
+  },
+  "L04-chapter": {
+    "title": "L04 精讲章：工具调用（Tool Use & Function Calling）",
+    "url": "https://my.feishu.cn/docx/XEDXdUU1HomMpNxsa3BcLmIon9b",
+    "document_id": "XEDXdUU1HomMpNxsa3BcLmIon9b",
+    "source": "L04-tool-use/README.images.md",
+    "synced_at": "2026-12-11 08:52"
+  },
+  "L05-chapter": {
+    "title": "L05 精讲章：框架与编排（Frameworks & Orchestration）",
+    "url": "https://my.feishu.cn/docx/Myh8dZAg4ovNpYxC2rschIuLnAg",
+    "document_id": "Myh8dZAg4ovNpYxC2rschIuLnAg",
+    "source": "L05-frameworks/README.images.md",
+    "synced_at": "2026-12-11 08:52"
+  },
+  "L10-chapter": {
+    "title": "L10 精讲章：Terminal-Bench 与 Harbor（Agent 评测怎么搭）",
+    "url": "https://my.feishu.cn/docx/FyuBdLXTio4dxnxuUr4cndBonCd",
+    "document_id": "FyuBdLXTio4dxnxuUr4cndBonCd",
+    "source": "L10-terminal-bench/README.images.md",
+    "synced_at": "2026-12-11 08:52"
+  },
+  "L12-chapter": {
+    "title": "L12 精讲章：数据选择与质量（任务、轨迹与留什么的取舍）",
+    "url": "https://my.feishu.cn/docx/AXDIdMLwZovHiYxHiPkcWi1Fnpd",
+    "document_id": "AXDIdMLwZovHiYxHiPkcWi1Fnpd",
+    "source": "L12-data-selection/README.images.md",
+    "synced_at": "2026-12-11 08:53"
   }
 }
