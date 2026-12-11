@@ -90,7 +90,7 @@ flowchart TB
     class K optional;
 ```
 
-> 图源码：[`diagrams/learning-path.mmd`](diagrams/learning-path.mmd)（本地 `file:///D:/Proj/HandsOnCS329/docs/course/diagrams/learning-path.mmd`）。横屏回环多列排版以飞书画板为准；本 Mermaid 源码是结构/文字源——dagre 对这条严格主链排不出手工对齐的回环网格，需要对齐与回环走线时走画板 DSL / SVG。
+> 图源码：[`diagrams/learning-path.mmd`](diagrams/learning-path.mmd)（本地 `file:///D:/Proj/HandsOnCS329/docs/course/diagrams/learning-path.mmd`）。飞书画板是手工对齐的三列回环排版：dagre 对这条严格主链排不出该网格；画板节点备份见同目录 `learning-path.board.json`（原始节点）与 `learning-path.svg`（视觉快照），若被全量覆盖重建为竖向链路，用备份恢复，不要改动既有图的连线与配色。
 
 判断某讲该读到哪一层，只有三条标准：
 

@@ -220,7 +220,7 @@ A. ToolBench　B. τ-bench　C. BFCL
 
 评分 rubric（每项 0–2）：工具划分与 schema 合理；安全与鉴权落地；评测覆盖失败模式；指标区分单次正确率与重复可靠性。
 
-## 8 答案与解析（点击展开）（点击展开）
+## 8 答案与解析（点击展开）
 
 <details>
 <summary>第 7.1 题答案</summary>
