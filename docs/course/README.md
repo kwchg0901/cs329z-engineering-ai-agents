@@ -46,6 +46,7 @@
 
 
 ```mermaid
+%%{init: {"securityLevel": "loose", "flowchart": {"nodeSpacing": 36, "rankSpacing": 44, "curve": "basis"}}}%%
 flowchart TB
     subgraph S0["0 先修"]
         A["L01–L05 速通<br/>术语 · RAG · 工具调用 · 框架"]
@@ -75,7 +76,7 @@ flowchart TB
     class K optional;
 ```
 
-> 图源码：[`diagrams/learning-path.mmd`](diagrams/learning-path.mmd)（本地 `file:///D:/Proj/HandsOnCS329/docs/course/diagrams/learning-path.mmd`）。
+> 图源码：[`diagrams/learning-path.mmd`](diagrams/learning-path.mmd)（本地 `file:///D:/Proj/HandsOnCS329/docs/course/diagrams/learning-path.mmd`）。横屏回环多列排版以飞书画板为准；本 Mermaid 源码是结构/文字源——dagre 对这条严格主链排不出手工对齐的回环网格，需要对齐与回环走线时走画板 DSL / SVG。
 
 判断某讲该读到哪一层，只有三条标准：
 
