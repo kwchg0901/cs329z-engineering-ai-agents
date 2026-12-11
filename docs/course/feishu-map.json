@@ -251,5 +251,26 @@
     "document_id": "WU8ld1jgposPvlx7dutcm0z0nHc",
     "source": "L09-optimization/README.images.md",
     "synced_at": "2026-12-11 13:08"
+  },
+  "L15-chapter": {
+    "title": "L15 精讲章：判分（判官选择、偏见与 pass^k）",
+    "url": "https://my.feishu.cn/docx/ESwbdujU0oOWZ4xrGN3cPakZnMc",
+    "document_id": "ESwbdujU0oOWZ4xrGN3cPakZnMc",
+    "source": "L15-llm-as-judge/README.images.md",
+    "synced_at": "2026-12-11 17:34"
+  },
+  "L17-chapter": {
+    "title": "L17 精讲章：安全（事故、注入与防线）",
+    "url": "https://my.feishu.cn/docx/XZeDdYrIdoJfZyxB9HlcHVacngc",
+    "document_id": "XZeDdYrIdoJfZyxB9HlcHVacngc",
+    "source": "L17-safety/README.images.md",
+    "synced_at": "2026-12-11 17:37"
+  },
+  "L19-chapter": {
+    "title": "L19 精讲章：主动式 Agent（何时该开口）",
+    "url": "https://my.feishu.cn/docx/VQradOtzMos47dxU05Xc5LHznfb",
+    "document_id": "VQradOtzMos47dxU05Xc5LHznfb",
+    "source": "L19-proactive-agents/README.images.md",
+    "synced_at": "2026-12-11 17:37"
   }
 }
