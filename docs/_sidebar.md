@@ -20,6 +20,8 @@
   - [L07 练习](course/L07-memory/EXERCISES.md)
   - [L08 多智能体系统：编排、通信与协调](course/L08-multi-agent/README.md)
   - [L08 练习](course/L08-multi-agent/EXERCISES.md)
+  - [L09 优化：上下文、权重与自优化](course/L09-optimization/README.md)
+  - [L09 练习](course/L09-optimization/EXERCISES.md)
   - [L10 客座讲座：Terminal-Bench 与 Harb…](course/L10-terminal-bench/README.md)
   - [L10 练习](course/L10-terminal-bench/EXERCISES.md)
   - [L11 Agent 数据](course/L11-agent-data/README.md)

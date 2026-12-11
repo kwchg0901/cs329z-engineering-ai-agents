@@ -151,7 +151,7 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 | 全流程总览 | 从官网素材到可读课程的九个阶段、判据与入口命令 | [docs/course/PIPELINE.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/PIPELINE.md) |
 | 离线包机制 | 图片不入库的实现、文件矩阵、一键落位 | [docs/course/ASSETS.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/ASSETS.md) |
 | 读者一键落位 | `scripts/tools/setup-assets.ps1`（Windows）/ `setup-assets.sh`（macOS/Linux） | [GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/tree/main/scripts/tools) |
-| 中文进阶课 | 17 讲页级索引、13 篇精讲章（6 篇讲稿已对齐）、6 篇逐页讲稿、配套习题册，35 篇飞书镜像 | [课程总目录](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/README.md) ｜ [底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) |
+| 中文进阶课 | 17 讲页级索引、14 篇精讲章（6 篇讲稿已对齐）、6 篇逐页讲稿、配套习题册，36 篇飞书镜像 | [课程总目录](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/README.md) ｜ [底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) |
 
 维护者侧沉淀为三个 Skill：`course-material-archive`（素材下载 / 压缩 / 上传 / 打包 / 双仓）、`course-notes-rebuild`（页图 / 转写 / 对齐 / 双语写作 / 双轨发布）、`course-repo-ops`（仓库边界 / 编号重构 / 生成器防漂移 / 双远端 / 质量门）；换一门课只需改清单、词表与目录三处。
 
@@ -162,9 +162,9 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 | 交付物 | 目标 | 当前落地 |
 | --- | --- | --- |
 | 全页底稿 | 17 讲逐页不落 | 17 讲索引全部建成（1491 页） |
-| 精讲章 | 主干讲次选页讲透 + 练习 | 六篇讲稿已对齐（L06/L07/L08/L11/L13/L18）+ 七篇讲稿待对齐（L01–L05/L10/L12），配套习题册 |
+| 精讲章 | 主干讲次选页讲透 + 练习 | 六篇讲稿已对齐（L06/L07/L08/L11/L13/L18）+ 八篇讲稿待对齐（L01–L05/L09/L10/L12），配套习题册 |
 | 逐页讲稿 | 有视频的讲次完成 ASR 与逐页对齐 | L06 / L07 / L08 / L11 / L13 / L18 六篇 |
-| 飞书镜像 | 正文随图走、重复推送原地覆盖 | 35 篇（3 总览 + 13 精讲 + 6 讲稿 + 13 底稿索引） |
+| 飞书镜像 | 正文随图走、重复推送原地覆盖 | 36 篇（3 总览 + 14 精讲 + 6 讲稿 + 13 底稿索引） |
 
 ## 十一、赞助方
 

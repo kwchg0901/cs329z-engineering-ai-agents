@@ -244,5 +244,12 @@
     "document_id": "AXDIdMLwZovHiYxHiPkcWi1Fnpd",
     "source": "L12-data-selection/README.images.md",
     "synced_at": "2026-12-11 08:53"
+  },
+  "L09-chapter": {
+    "title": "L09 精讲章：优化（上下文、权重与 agent 自优化）",
+    "url": "https://my.feishu.cn/docx/WU8ld1jgposPvlx7dutcm0z0nHc",
+    "document_id": "WU8ld1jgposPvlx7dutcm0z0nHc",
+    "source": "L09-optimization/README.images.md",
+    "synced_at": "2026-12-11 13:08"
   }
 }
