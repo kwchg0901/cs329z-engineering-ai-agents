@@ -272,5 +272,61 @@
     "document_id": "VQradOtzMos47dxU05Xc5LHznfb",
     "source": "L19-proactive-agents/README.images.md",
     "synced_at": "2026-12-11 17:37"
+  },
+  "L01-page-speech": {
+    "title": "L01 全页底稿：71 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/IPkzdqLs6oFo0bxg3TncHxULnJg",
+    "document_id": "IPkzdqLs6oFo0bxg3TncHxULnJg",
+    "source": "L01-introduction/page_speech.md",
+    "synced_at": "2026-12-11 18:21"
+  },
+  "L09-page-speech": {
+    "title": "L09 全页底稿：125 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/O9a4df2FdoBn9jxjqa2cJhK9nNe",
+    "document_id": "O9a4df2FdoBn9jxjqa2cJhK9nNe",
+    "source": "L09-optimization/page_speech.md",
+    "synced_at": "2026-12-11 18:36"
+  },
+  "L02-page-speech": {
+    "title": "L02 全页底稿：176 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/N8oOdFkw2oqRbXxZr3CcZ9amnY8",
+    "document_id": "N8oOdFkw2oqRbXxZr3CcZ9amnY8",
+    "source": "L02-llms-for-builders/page_speech.md",
+    "synced_at": "2026-12-11 18:43"
+  },
+  "L03-page-speech": {
+    "title": "L03 全页底稿：63 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/BdVfdMMBSoQJ4UxFLxSczVC6nJh",
+    "document_id": "BdVfdMMBSoQJ4UxFLxSczVC6nJh",
+    "source": "L03-rag/page_speech.md",
+    "synced_at": "2026-12-11 18:46"
+  },
+  "L04-page-speech": {
+    "title": "L04 全页底稿：68 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/Ar57dvt4joRcDgxzOM7cOcAvn8b",
+    "document_id": "Ar57dvt4joRcDgxzOM7cOcAvn8b",
+    "source": "L04-tool-use/page_speech.md",
+    "synced_at": "2026-12-11 18:49"
+  },
+  "L05-page-speech": {
+    "title": "L05 全页底稿：132 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/KqJkdG8cpoXnUbxbtgMcifN1nRc",
+    "document_id": "KqJkdG8cpoXnUbxbtgMcifN1nRc",
+    "source": "L05-frameworks/page_speech.md",
+    "synced_at": "2026-12-11 19:03"
+  },
+  "L10-page-speech": {
+    "title": "L10 全页底稿：64 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/EUFDdc1xVox6Pzxpdk5ckh7gnxh",
+    "document_id": "EUFDdc1xVox6Pzxpdk5ckh7gnxh",
+    "source": "L10-terminal-bench/page_speech.md",
+    "synced_at": "2026-12-11 19:05"
+  },
+  "L12-page-speech": {
+    "title": "L12 全页底稿：70 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/KyVQdWaACojNyMx1noLcZPjVnSe",
+    "document_id": "KyVQdWaACojNyMx1noLcZPjVnSe",
+    "source": "L12-data-selection/page_speech.md",
+    "synced_at": "2026-12-11 19:07"
   }
 }
