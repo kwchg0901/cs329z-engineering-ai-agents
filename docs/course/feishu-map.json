@@ -5,7 +5,7 @@
     "url": "https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m",
     "document_id": "KLGZdrQRboNixxxoSZ8c3p5fn2m",
     "source": "README.md",
-    "synced_at": "2026-12-14 09:42"
+    "synced_at": "2026-12-14 11:07"
   },
   "blueprint": {
     "title": "00 课程改造方案 ·《Agent 工程进阶——Stanford CS329Z 中文改编》",
@@ -19,7 +19,7 @@
     "url": "https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe",
     "document_id": "BSbEdOp4KoueWpx7ig3c4L6cnpe",
     "source": "01-page-index.md",
-    "synced_at": "2026-12-14 09:42"
+    "synced_at": "2026-12-14 11:07"
   },
   "L01-page-index": {
     "title": "L01 全页底稿：71 页逐页索引（图文版）",
@@ -342,5 +342,12 @@
     "document_id": "J8a5dWOv5oJp99xoM6QcPsBinTc",
     "source": "L17-safety/page_speech.md",
     "synced_at": "2026-12-14 09:30"
+  },
+  "L18-page-index": {
+    "title": "L18 全页底稿：84 页逐页索引（图文版）",
+    "url": "https://my.feishu.cn/docx/O1u0dPKqAoxF2RxNYZEcTe5Nnrg",
+    "document_id": "O1u0dPKqAoxF2RxNYZEcTe5Nnrg",
+    "source": "L18-coding-agents/page_index.md",
+    "synced_at": "2026-12-14 11:04"
   }
 }

@@ -12,7 +12,7 @@
 
 | 全页底稿 | 精讲章 | 逐页讲稿 | 更新至 |
 | --- | --- | --- | --- |
-| L01–L19（L14/L16 无讲义 PDF）页级索引齐全，13 讲底稿索引已上飞书 | 17 篇成文：16 讲讲稿已对齐（L01–L13、L15、L17、L18），1 篇待对齐（L19 无录像） | 16 讲已对齐 | 2026-12-14 |
+| L01–L19（L14/L16 无讲义 PDF）页级索引齐全，14 讲底稿索引已上飞书 | 17 篇成文：16 讲讲稿已对齐（L01–L13、L15、L17、L18），1 篇待对齐（L19 无录像） | 16 讲已对齐 | 2026-12-14 |
 
 ## 精讲章目录
 
@@ -152,7 +152,7 @@ flowchart TB
 | 17 篇精讲章 | 十七份 `README.md` + 十七份习题册（`EXERCISES.md`） | 见上表 | 见上表 | 见上表 |
 | `L*/page_speech.git.md` | 十六讲逐页讲稿（文字版），每页：图位 + 原文 + 原话 + 出现时段 | 见[总索引](01-page-index.md) | 见[总索引](01-page-index.md) | 见下 |
 
-逐页讲稿飞书正本：[L01](https://my.feishu.cn/docx/IPkzdqLs6oFo0bxg3TncHxULnJg) · [L02](https://my.feishu.cn/docx/N8oOdFkw2oqRbXxZr3CcZ9amnY8) · [L03](https://my.feishu.cn/docx/BdVfdMMBSoQJ4UxFLxSczVC6nJh) · [L04](https://my.feishu.cn/docx/Ar57dvt4joRcDgxzOM7cOcAvn8b) · [L05](https://my.feishu.cn/docx/KqJkdG8cpoXnUbxbtgMcifN1nRc) · [L06](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) · [L07](https://my.feishu.cn/docx/YhF4dYGfBoWbkOxA1TOc4BLynNe) · [L08](https://my.feishu.cn/docx/Y1EndueghoCT5GxG8Zhc0CGynnh) · [L09](https://my.feishu.cn/docx/O9a4df2FdoBn9jxjqa2cJhK9nNe) · [L10](https://my.feishu.cn/docx/EUFDdc1xVox6Pzxpdk5ckh7gnxh) · [L11](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) · [L12](https://my.feishu.cn/docx/KyVQdWaACojNyMx1noLcZPjVnSe) · [L13](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) · [L18](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) · [L15](https://my.feishu.cn/docx/EKIqdx7uMovBVLxoudVc47Icnoh) · [L17](https://my.feishu.cn/docx/J8a5dWOv5oJp99xoM6QcPsBinTc)。13 讲全页底稿索引的逐讲飞书链接齐全，见 [飞书总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)。
+逐页讲稿飞书正本：[L01](https://my.feishu.cn/docx/IPkzdqLs6oFo0bxg3TncHxULnJg) · [L02](https://my.feishu.cn/docx/N8oOdFkw2oqRbXxZr3CcZ9amnY8) · [L03](https://my.feishu.cn/docx/BdVfdMMBSoQJ4UxFLxSczVC6nJh) · [L04](https://my.feishu.cn/docx/Ar57dvt4joRcDgxzOM7cOcAvn8b) · [L05](https://my.feishu.cn/docx/KqJkdG8cpoXnUbxbtgMcifN1nRc) · [L06](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) · [L07](https://my.feishu.cn/docx/YhF4dYGfBoWbkOxA1TOc4BLynNe) · [L08](https://my.feishu.cn/docx/Y1EndueghoCT5GxG8Zhc0CGynnh) · [L09](https://my.feishu.cn/docx/O9a4df2FdoBn9jxjqa2cJhK9nNe) · [L10](https://my.feishu.cn/docx/EUFDdc1xVox6Pzxpdk5ckh7gnxh) · [L11](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) · [L12](https://my.feishu.cn/docx/KyVQdWaACojNyMx1noLcZPjVnSe) · [L13](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) · [L18](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) · [L15](https://my.feishu.cn/docx/EKIqdx7uMovBVLxoudVc47Icnoh) · [L17](https://my.feishu.cn/docx/J8a5dWOv5oJp99xoM6QcPsBinTc)。14 讲全页底稿索引的逐讲飞书链接齐全，见 [飞书总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)。
 
 ## 素材
 
@@ -202,7 +202,7 @@ flowchart TB
 
 * **全页底稿**：17 讲全部建索引（L09 换源后 125 页），每讲同时产出图文版与文字版；十六讲完成逐页讲稿对齐（L01 59/71 页命中、L02 113/176、L03 56/63、L04 57/68、L05 63/132、L09 93/125、L10 30/64、L12 51/70、L15 70/88、L17 60/64）。
 
-* **飞书镜像**：49 篇文档（3 总览 + 17 精讲章 + 16 讲稿 + 13 底稿索引）与仓库同源，图随文走，重复推送原地覆盖。
+* **飞书镜像**：50 篇文档（3 总览 + 17 精讲章 + 16 讲稿 + 14 底稿索引）与仓库同源，图随文走，重复推送原地覆盖。
 
 ## 版权与致谢
 
