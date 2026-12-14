@@ -19,7 +19,7 @@
     "url": "https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe",
     "document_id": "BSbEdOp4KoueWpx7ig3c4L6cnpe",
     "source": "01-page-index.md",
-    "synced_at": "2026-12-14 11:07"
+    "synced_at": "2026-12-14 16:06"
   },
   "L01-page-index": {
     "title": "L01 全页底稿：71 页逐页索引（图文版）",
@@ -271,7 +271,7 @@
     "url": "https://my.feishu.cn/docx/VQradOtzMos47dxU05Xc5LHznfb",
     "document_id": "VQradOtzMos47dxU05Xc5LHznfb",
     "source": "L19-proactive-agents/README.images.md",
-    "synced_at": "2026-12-11 17:37"
+    "synced_at": "2026-12-14 16:07"
   },
   "L01-page-speech": {
     "title": "L01 全页底稿：71 页逐页讲稿对齐",
@@ -349,5 +349,12 @@
     "document_id": "O1u0dPKqAoxF2RxNYZEcTe5Nnrg",
     "source": "L18-coding-agents/page_index.md",
     "synced_at": "2026-12-14 11:04"
+  },
+  "L19-page-speech": {
+    "title": "L19 全页底稿：59 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/Zg82dDPxYo2nLDxTsF6cMXfbncN",
+    "document_id": "Zg82dDPxYo2nLDxTsF6cMXfbncN",
+    "source": "L19-proactive-agents/page_speech.md",
+    "synced_at": "2026-12-14 16:05"
   }
 }
