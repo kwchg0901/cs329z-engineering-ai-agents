@@ -14,10 +14,10 @@
 | 指标 | 值 |
 | --- | --- |
 | 讲义页数 | 132 |
-| 命中页 / 未命中页 | 59 / 73 |
-| 页面出现次数 | 66 |
+| 命中页 / 未命中页 | 63 / 69 |
+| 页面出现次数 | 73 |
 | 剔除的低质量命中 | 14 |
-| 无投影时段 | 19 段 / 44.2 分钟 |
+| 无投影时段 | 21 段 / 40.7 分钟 |
 
 </details>
 
@@ -35,7 +35,7 @@
 | P05 | Frameworks abstract away some of the | 1 | 01:14 |
 | P06 | Learning Objectives | 1 | 01:32 |
 | P07 | Lecture Overview | 1 | 01:54 |
-| P08 | Want to follow along with code today? | 0 | — |
+| P08 | Want to follow along with code today? | 1 | 02:20 |
 | P09 | What does it mean to “Engineer” | 0 | — |
 | P10 | Three Pillars of AI Systems · Data | 1 | 02:54 |
 | P11 | Three Pillars of AI Systems · Data | 1 | 03:36 |
@@ -47,13 +47,13 @@
 | P17 | Are these frameworks actually used? | 1 | 07:02 |
 | P18 | Recap · Engineering AI Systems requires three core com | 1 | 07:32 |
 | P19 | Frameworks for Workflows and | 1 | 08:02 |
-| P20 | Framework Landscape · Model | 1 | 09:08 |
+| P20 | Framework Landscape · Model | 2 | 08:58 |
 | P21 | （图示页） | 0 | — |
 | P22 | Signatures | 1 | 09:28 |
 | P23 | Live Programming Demo | 1 | 10:08 |
 | P24 | This is a backup slide in case we cannot do the live demo. · Signatures | 0 | — |
 | P25 | This is a backup slide in case we cannot do the live demo. · Signatures | 0 | — |
-| P26 | This is a backup slide in case we cannot do the live demo. · Signatures | 2 | 12:56 |
+| P26 | This is a backup slide in case we cannot do the live demo. · Signatures | 3 | 11:57 |
 | P27 | This is a backup slide in case we cannot do the live demo. · Signatures | 0 | — |
 | P28 | This is a backup slide in case we cannot do the live demo. · Signatures | 1 | 19:28 |
 | P29 | This is a backup slide in case we cannot do the live demo. · Modules | 0 | — |
@@ -90,8 +90,8 @@
 | P60 | This is a backup slide in case we cannot do the live demo. · Building the Graph | 0 | — |
 | P61 | This is a backup slide in case we cannot do the live demo. · Structured I/O | 1 | 43:49 |
 | P62 | State | 0 | — |
-| P63 | Node | 1 | 45:06 |
-| P64 | Graph · This is a backup slide in case we cannot do th | 0 | — |
+| P63 | Node | 2 | 45:06 |
+| P64 | Graph · This is a backup slide in case we cannot do th | 1 | 47:23 |
 | P65 | Graph · This is a backup slide in case we cannot do th | 0 | — |
 | P66 | Conditional Edges and Workflows | 1 | 49:14 |
 | P67 | State | 0 | — |
@@ -131,11 +131,11 @@
 | P101 | Making a Durable Workflow: Activities | 0 | — |
 | P102 | Making a Durable Workflow: Workflow | 0 | — |
 | P103 | Making a Durable Workflow: Worker | 0 | — |
-| P104 | Making a Durable Workflow: Run it | 0 | — |
+| P104 | Making a Durable Workflow: Run it | 1 | 64:00 |
 | P105 | Making a Durable Workflow | 0 | — |
 | P106 | Making a Durable Workflow | 0 | — |
 | P107 | This is a backup slide in case we cannot do the live demo. · Retries | 0 | — |
-| P108 | Retrying Flaky Activities · This is a backup slide in case we cannot do th | 0 | — |
+| P108 | Retrying Flaky Activities · This is a backup slide in case we cannot do th | 1 | 64:55 |
 | P109 | Retrying Flaky Activities · This is a backup slide in case we cannot do th | 0 | — |
 | P110 | Retrying Flaky Activities · This is a backup slide in case we cannot do th | 0 | — |
 | P111 | Retrying Flaky Activities · This is a backup slide in case we cannot do th | 0 | — |
@@ -247,7 +247,11 @@
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Want to follow along with code today? This lecture notebook will use about $1 or less of OpenRouter credits.
 
-- 视频中**未稳定命中**该页，讲义文字（节选）：CS329Z: Engineering AI Agents Want to follow along with code today? This lecture notebook will use about $1 or less of OpenRouter credits.
+**出现 1 · 02:20–02:46**（文本对齐）
+
+- **本页讲解**：[02:18] challenges in the space. [02:20] So one thing, I'll leave this up for a second. [02:22] So if you want to take a picture or type this into your terminal, [02:27] we're going to have code today. [02:28] And if you want to scroll through the code locally, [02:30] I posted the slides on the website. [02:32] They should be up. [02:33] And then also, you can use this GitHub repository. [02:36] We have a Jupyter Notebook. [02:39] If you put your open router key in that we've sent to you all, [02:41] it should cost less than $1 to run this. [02:44] So you can follow along with the code. …（另有 1 句）
+- **页前语境**：[01:59] We're going to talk about frameworks for writing workflows and agent programs. [02:03] Open source agent harnesses, that'll be a brief summary [02:06] of what exists in the space. [02:08] Then we'll talk about different libraries [02:09] for orchestration, telemetry, and observation of agent workflows. [02:15] And then finally, we'll conclude with some best practices and ongoing
+- **页后语境**：[02:50] All right. [02:50] So let's get started with, what does it mean to engineer agents?
 
 ### P09 — What does it mean to “Engineer”
 
@@ -266,7 +270,7 @@
 **出现 1 · 02:54–03:36**（置信距离 3）
 
 - **本页讲解**：[02:50] So let's get started with, what does it mean to engineer agents? [02:55] I would say there are these three pillars of AI systems. [02:59] We talked about this a little bit in the f- [03:00] first lecture, but there are three things. [03:02] There's the system itself, so the language model, [03:05] or the compound AI system, or the agent, [03:08] is something that you have to build. [03:09] You also have your data. [03:11] This could be training data, rollouts, [03:13] demonstrations, human feedback, all of these things [03:15] that are passed into your system to make it better [03:18] or actually produced by your system in the case of rollouts. …（另有 6 句）
-- **页前语境**：[02:33] And then also, you can use this GitHub repository. [02:36] We have a Jupyter Notebook. [02:39] If you put your open router key in that we've sent to you all, [02:41] it should cost less than $1 to run this. [02:44] So you can follow along with the code. [02:46] But that's up to you if you want to do that. [02:50] All right.
+- **页前语境**：[02:46] But that's up to you if you want to do that. [02:50] All right.
 - **页后语境**：（无）
 
 ### P11 — Three Pillars of AI Systems · Data
@@ -393,7 +397,13 @@
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Framework Landscape Model Workflow or  Compound AI System Agent Small part of  a larger  system Logic and  Orchestration  Lies in the  Program Control flow  is role of the  AI Model OpenAI API Anthropic API … … … Reliability:  … Observability:  … , , ,
 
-**出现 1 · 09:08–09:14**（置信距离 1）
+**出现 1 · 08:58–09:12**（文本对齐）
+
+- **本页讲解**：[08:58] or is it automatically handling it? [08:59] And then you look at it later. [09:00] basically yeah good question any other questions cool then we are going to [09:07] start here on our framework landscape so we're gonna talk about these workflows
+- **页前语境**：[08:35] to be about looking at what is happening and traces [08:39] and if there is errors and stuff like that. [08:41] It's surfacing it to you to go and fix it, [08:44] whereas the reliability tools, they do all of those things. [08:47] But on top of that, it's like, I [08:49] need to make sure that if this crashes, [08:50] it comes back online. [08:51] And it's automatically healing the system and stuff [08:54] like that to make sure it continues running. [08:56] So the difference is, is it surfacing it to you
+- **页后语境**：[09:12] and compound AI systems and first I'm gonna talk about DSPI now full [09:16] disclosure I'm biased because I worked on DSPI for a time a few years ago but I [09:21] think this is like a really really good library so you know I'm coming with a [09:25] bit of bias but I think it's really great so we're gonna start by talking
+
+**出现 2 · 09:08–09:14**（置信距离 1）
 
 - **本页讲解**：[09:07] start here on our framework landscape so we're gonna talk about these workflows [09:12] and compound AI systems and first I'm gonna talk about DSPI now full
 - **页前语境**：[08:47] But on top of that, it's like, I [08:49] need to make sure that if this crashes, [08:50] it comes back online. [08:51] And it's automatically healing the system and stuff [08:54] like that to make sure it continues running. [08:56] So the difference is, is it surfacing it to you [08:58] or is it automatically handling it? [08:59] And then you look at it later. [09:00] basically yeah good question any other questions cool then we are going to
@@ -453,13 +463,19 @@
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents This is a backup slide in case we cannot do the live demo. Signatures Not good that these are not following same format…
 
-**出现 1 · 12:56–14:15**（文本对齐）
+**出现 1 · 11:57–12:24**（文本对齐）
+
+- **本页讲解**：[11:57] with a GPT 5.4 nano or something. [12:00] like that. [12:01] And so now, the thing that's great about signatures is it's [12:05] useful for structured input and output. [12:07] So you can imagine before I would have to write a prompt. [12:09] If I want to do sentiment classification, I'd have to [12:12] write a prompt that describes answer in this format and make [12:16] sure you respond in a specific way. [12:18] But if I just say I want message and I want to get [12:20] sentiment, I can run this on I'm happy, I'm angry, I'm
+- **页前语境**：[11:36] And so I'm going to send. [11:37] I have built my chat module. [11:39] So I pass a message to it, and I say, hello, how are you? [11:42] And I ask for the response. [11:43] So notice that the response here matches this. [11:47] The message here matches this. [11:49] And if I run this, we should see, well, there we go. [11:53] Hello, I'm doing well, thanks for asking. [11:55] So I'm talking to, I believe I set this up
+- **页后语境**：[12:24] confused, and we get positive, negative, negative. [12:28] But something's actually bad here. [12:30] I'll answer your question in a second. [12:31] I just want to point out what's bad. [12:32] Look, we've got positive, lowercase, negative, [12:35] uppercase, negative. [12:36] We didn't actually do a very strict way [12:38] of defining what we wanted the output to look like. [12:40] And I'm going to show you in a second how [12:42] we can make this more strict. [12:42] But there was a question. [12:44] I'm enforcing the signature because it's very good.
+
+**出现 2 · 12:56–14:15**（文本对齐）
 
 - **本页讲解**：[12:56] That's a good question. [12:57] So the question for anyone who didn't hear is, [13:00] how do you actually enforce that it follows the signature? [13:02] So there's something in DFI that I'm not [13:03] going to talk about today in depth, [13:05] but it's called adapters. [13:06] Adapters are what turn your signature into a prompt [13:09] that allows it to be processed and strictly adhered to, [13:12] but it follows, basically, the adapter is, [13:15] and I'll show you what a prompt actually looks like, [13:18] but it enforces either JSON following [13:21] or like following a certain format, …（另有 21 句）
 - **页前语境**：[12:36] We didn't actually do a very strict way [12:38] of defining what we wanted the output to look like. [12:40] And I'm going to show you in a second how [12:42] we can make this more strict. [12:42] But there was a question. [12:44] I'm enforcing the signature because it's very good.
 - **页后语境**：[14:15] And here I'm actually also adding comma here which says like we want another output and [14:20] we want a confidence which is a float. [14:23] And you could also do things to specify that I want a float between like X and Y and stuff [14:27] like that. [14:29] But now if I run this, we get these predictions which says sentiment positive with confidence
 
-**出现 2 · 14:42–15:11**（文本对齐）
+**出现 3 · 14:42–15:11**（文本对齐）
 
 - **本页讲解**：[14:38] So you get this structured output here. [14:42] And now, to the question of how does this actually get enforced, [14:45] we can look at how the prompt is actually written. [14:49] So you can see the adapter converted your prompt [14:51] into something like this, which is your input fields are this, this, and this. [14:54] All interactions will be structured like this. [14:56] You have message, then the sentiment. [14:58] This is where you put your sentiment. [15:00] And then you can see, respond with the following output fields. [15:04] And then the response is in this format. [15:06] And then dspy parses this back into the prediction
 - **页前语境**：[14:20] we want a confidence which is a float. [14:23] And you could also do things to specify that I want a float between like X and Y and stuff [14:27] like that. [14:29] But now if I run this, we get these predictions which says sentiment positive with confidence [14:35] 0.98, sentiment negative 0.9.
@@ -779,11 +795,11 @@
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents This is a backup slide in case we cannot do the live demo. Structured I/O
 
-**出现 1 · 43:49–44:41**（文本对齐）
+**出现 1 · 43:49–45:06**（文本对齐）
 
-- **本页讲解**：[43:47] And the state could be something like message history. [43:49] So I have a live programming demo for lane graph as well. [43:53] Let's make sure to be efficient with it, but let's [43:59] go back. Okay, so defining a graph. So here we go. So structured output is [44:08] possible in line graph too. So here I'm doing, so that you don't have to [44:11] re-internalize the program. I'm going to be writing the same program again in [44:15] line graph and temporal when we get to temporal. But so we have event details [44:19] where we are going to extract the event details from an email. And then so this [44:26] is the same thing. We have the event name, date, start time, duration, and then [44:29] then you can lock in your LLM to have a structured output. [44:33] So we say Lang chain LLM, which I defined at the top, [44:35] so you can look at how you initialize everything later. …（另有 1 句）
+- **本页讲解**：[43:47] And the state could be something like message history. [43:49] So I have a live programming demo for lane graph as well. [43:53] Let's make sure to be efficient with it, but let's [43:59] go back. Okay, so defining a graph. So here we go. So structured output is [44:08] possible in line graph too. So here I'm doing, so that you don't have to [44:11] re-internalize the program. I'm going to be writing the same program again in [44:15] line graph and temporal when we get to temporal. But so we have event details [44:19] where we are going to extract the event details from an email. And then so this [44:26] is the same thing. We have the event name, date, start time, duration, and then [44:29] then you can lock in your LLM to have a structured output. [44:33] So we say Lang chain LLM, which I defined at the top, [44:35] so you can look at how you initialize everything later. …（另有 12 句）
 - **页前语境**：[43:33] And then here is what a lane graph agent looks like. [43:39] It's a very simple graph here. [43:40] We have the LLM and tools, and you can loop as many times [43:43] as you need to, and then you finally decide to end.
-- **页后语境**：[44:41] and then you give it this structure here. [44:44] And so I'll run this, and now we [44:46] have our LLM that has a structured input and output. [44:50] And then we'll say the state is going [44:53] to be an email and details. [44:55] So remember, the state is shared amongst the whole graph. [44:59] And so I'll run this. [45:01] Now I want to define a node.
+- **页后语境**：（无）
 
 ### P62 — State
 
@@ -802,8 +818,14 @@
 **出现 1 · 45:06–46:02**（文本对齐）
 
 - **本页讲解**：[45:06] So I'm going to say I need an extract node, which [45:09] will take the state, and it will add this details thing. [45:13] So I have email, which will already be in the state, [45:15] so I'll use that. [45:17] And then I will write details. [45:18] And the Lang chain engine will look at this and say, [45:22] OK, the only field that you touched was details, [45:24] so I will update the details field. [45:27] So this is what a node will look like. [45:29] And then I'm going to build the graph. [45:31] So I'll make a state graph builder. [45:33] I'll add an extract node, which just is this function. …（另有 12 句）
-- **页前语境**：[44:46] have our LLM that has a structured input and output. [44:50] And then we'll say the state is going [44:53] to be an email and details. [44:55] So remember, the state is shared amongst the whole graph. [44:59] And so I'll run this. [45:01] Now I want to define a node. [45:02] So the node will take the state as input [45:04] and update the state as output.
+- **页前语境**：（无）
 - **页后语境**：[46:02] and say we have a meeting scheduled for this Friday [46:04] and I'll run it. [46:06] And now you can see that the output is the state. [46:11] So the state is the email and now the details, [46:14] which all the extracted details go here. [46:18] Okay, so I know I went a little quicker here. [46:20] Any questions about Lang graph?
+
+**出现 2 · 46:29–46:56**（文本对齐）
+
+- **本页讲解**：[46:27] would you make like an edge conditional? [46:29] Good question, which is exactly what we'll talk about [46:31] in just a second. [46:32] No, no, no, a good perfect question. [46:33] I like the transition. [46:34] Any other questions before I do that? [46:36] Yes. [46:36] What's the unique utility of land graph? [46:40] Yeah, what's the unique utility of land graph? [46:42] Why would we put it in this format? [46:43] It's about like the orchestration of the graph. [46:46] So like you can do things like, …（另有 4 句）
+- **页前语境**：[46:06] And now you can see that the output is the state. [46:11] So the state is the email and now the details, [46:14] which all the extracted details go here. [46:18] Okay, so I know I went a little quicker here. [46:20] Any questions about Lang graph? [46:22] And I will do my best to answer them, [46:24] but I know DSpile a lot better than a Lang graph. [46:26] Yes.
+- **页后语境**：[46:56] going to be a nice way to think of a problem. [46:58] It's also good for distributed computing, too. [47:00] You could have each node operate on a different machine [47:02] and stuff like that. [47:04] So there's some perks like that, essentially. [47:08] So does Langgraph produce this graph for you, [47:10] or does the user need to put it in? [47:13] So the question is, does Langgraph produce this graph [47:15] for you, or does the user need to put it in?
 
 ### P64 — Graph · This is a backup slide in case we cannot do th
 
@@ -811,7 +833,11 @@
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Graph This is a backup slide in case we cannot do the live demo.
 
-- 视频中**未稳定命中**该页，讲义文字（节选）：CS329Z: Engineering AI Agents Graph This is a backup slide in case we cannot do the live demo.
+**出现 1 · 47:23–47:52**（文本对齐）
+
+- **本页讲解**：[47:23] So you have to do everything I did here. [47:25] you have to do when you're using lane graph. [47:27] And then it depends on, I guess, to ask you a question, [47:31] do you consider the user to be the person writing code [47:34] with lane graph, or the person using your agent system? [47:38] The latter person using your system, then, no, [47:41] they don't have to touch this graph or anything like that. [47:43] You know, just hand off your output, [47:44] and it'll run through the graph and stuff like that. [47:48] OK, so conditional edges. [47:51] So now I'm going to define this calendar state, which
+- **页前语境**：[47:02] and stuff like that. [47:04] So there's some perks like that, essentially. [47:08] So does Langgraph produce this graph for you, [47:10] or does the user need to put it in? [47:13] So the question is, does Langgraph produce this graph [47:15] for you, or does the user need to put it in? [47:17] I guess the way I would think about it [47:19] is that you define the graph in Langgraph.
+- **页后语境**：[47:56] is going to be the emoji and the status. [47:59] So we're building a new graph. [48:00] here, this has a new state to it. [48:03] And I'm going to create nodes. [48:05] So pick emoji is going to be a node on this graph. [48:08] And add to calendar is going to be a node on this graph.
 
 ### P65 — Graph · This is a backup slide in case we cannot do th
 
@@ -1217,7 +1243,11 @@
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Making a Durable Workflow: Run it This is a backup slide in case we cannot do the live demo.
 
-- 视频中**未稳定命中**该页，讲义文字（节选）：CS329Z: Engineering AI Agents Making a Durable Workflow: Run it This is a backup slide in case we cannot do the live demo.
+**出现 1 · 64:00–64:28**（文本对齐）
+
+- **本页讲解**：[64:00] So I think based on how much time we have, [64:04] I think we have time to run the temporal code. [64:07] But maybe what I'll just quickly do is a quick demo. [64:10] I think if you want to learn how to use temporal, [64:13] it's a very, very popular tool. [64:14] I've spoken to many agent engineers that use this. [64:17] So I do recommend you take a look at this. [64:19] But I'm just going to run it and show you what the output is. [64:22] So essentially, I'll run these three things.
+- **页前语境**：[63:47] And these are actually executing the code. [63:50] And then on the server, you have a queue that says, OK, next I'm [63:53] going to dispatch to this worker and this worker based on everything [63:56] that you've linked together. [63:57] And it stores all the execution history and state.
+- **页后语境**：[64:28] I want to pull up the temporal server [64:30] so I can show you the observability aspect. [64:33] So suffice it to say, I rewrote the same program in temporal. [64:37] So if you're looking at it on your own time, [64:38] we did the same thing where we add events to the calendar. [64:42] And I'm going to go, I think, up at the top here, [64:45] I have a local host server that was set up for temporal.
 
 ### P105 — Making a Durable Workflow
 
@@ -1249,7 +1279,11 @@
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Retrying Flaky Activities This is a backup slide in case we cannot do the live demo.
 
-- 视频中**未稳定命中**该页，讲义文字（节选）：CS329Z: Engineering AI Agents Retrying Flaky Activities This is a backup slide in case we cannot do the live demo.
+**出现 1 · 64:55–65:22**（文本对齐）
+
+- **本页讲解**：[64:55] OK. [64:56] Should be local host 82.33. [64:59] So now I will go back here and open this up. [65:03] And so when I go here, you'll see the interface for temporal. [65:08] And you can see all the things that we ran. [65:11] And some of the things were like adding things [65:15] to the calendar under a flaky worker. [65:18] So you can imagine, let's say my pick emoji function fails every once [65:22] in a while.
+- **页前语境**：[64:33] So suffice it to say, I rewrote the same program in temporal. [64:37] So if you're looking at it on your own time, [64:38] we did the same thing where we add events to the calendar. [64:42] And I'm going to go, I think, up at the top here, [64:45] I have a local host server that was set up for temporal. [64:50] So let me open this up and make [64:52] Should I have the correct port?
+- **页后语境**：[65:24] I can look at this retry workflow, and you can see I [65:27] started by extracting the event. [65:28] And then I had to retry selecting the emoji three times [65:31] before I added it to the calendar, which took two [65:33] seconds, and then it finally did it. [65:36] And so you can do things like this to look at it and try to [65:38] debug, look through the event history, and see how the [65:42] time stamps of everything and how things executed.
 
 ### P109 — Retrying Flaky Activities · This is a backup slide in case we cannot do th
 
@@ -1501,21 +1535,21 @@
 
 ## 无投影时段（讲者镜头 / 白板）
 
-### 02:20–02:54（0.6 分钟）
-
-[02:20] So one thing, I'll leave this up for a second. [02:22] So if you want to take a picture or type this into your terminal, [02:27] we're going to have code today. [02:28] And if you want to scroll through the code locally, [02:30] I posted the slides on the website. [02:32] They should be up. [02:33] And then also, you can use this GitHub repository. [02:36] We have a Jupyter Notebook. [02:39] If you put your open router key in that we've sent to you all, [02:41] it should cost less than $1 to run this. [02:44] So you can follow along with the code. [02:46] But that's up to you if you want to do that. [02:50] All right. [02:50] So let's get started with, what does it mean to engineer agents?
-
 ### 04:48–05:08（0.3 分钟）
 
 [04:46] together to complete a task. [04:48] There could be some sort of looping and control flow. [04:51] The main thing is that the control flow [04:52] lies in the program. [04:53] So you are writing what goes into the logic. [04:57] So we need to call the model three times. [05:00] We need to route to this model for this case, this model for the other case. [05:03] So you're writing a program that gets stepped through, [05:06] and the model is just a piece of that program. [05:08] And then finally, all the way to the right, we have agents.
 
-### 08:08–09:08（1.0 分钟）
+### 08:08–08:58（0.8 分钟）
 
-[08:05] But before I jump into it, any questions so far? [08:13] Yes. [08:14] It's interesting between the observability [08:17] and the reliability. [08:19] Yeah, yeah, that's a good question. [08:20] So the question is, what is the difference [08:22] between observability and reliability? [08:24] In practice, a lot of these things blend together. [08:27] So I'm creating a bit of a taxonomy [08:29] where there isn't necessarily one. [08:31] But the way I would draw the distinction [08:33] is that the observability is meant [08:35] to be about looking at what is happening and traces [08:39] and if there is errors and stuff like that. [08:41] It's surfacing it to you to go and fix it, [08:44] whereas the reliability tools, they do all of those things. [08:47] But on top of that, it's like, I [08:49] need to make sure that if this crashes, [08:50] it comes back online. [08:51] And it's automatically healing the system and stuff …（另有 6 句）
+[08:05] But before I jump into it, any questions so far? [08:13] Yes. [08:14] It's interesting between the observability [08:17] and the reliability. [08:19] Yeah, yeah, that's a good question. [08:20] So the question is, what is the difference [08:22] between observability and reliability? [08:24] In practice, a lot of these things blend together. [08:27] So I'm creating a bit of a taxonomy [08:29] where there isn't necessarily one. [08:31] But the way I would draw the distinction [08:33] is that the observability is meant [08:35] to be about looking at what is happening and traces [08:39] and if there is errors and stuff like that. [08:41] It's surfacing it to you to go and fix it, [08:44] whereas the reliability tools, they do all of those things. [08:47] But on top of that, it's like, I [08:49] need to make sure that if this crashes, [08:50] it comes back online. [08:51] And it's automatically healing the system and stuff …（另有 3 句）
 
-### 10:35–12:56（2.4 分钟）
+### 10:35–11:57（1.4 分钟）
 
-[10:32] that we're going to refer back to today. [10:35] So this is going to be our external tool calling environment. [10:41] So the tools will be things like adding to the calendar, [10:43] deleting from the calendar, [10:44] or moving events around and stuff. [10:46] So this is just to make things [10:47] a little bit more visually interpretable [10:50] instead of just all text today. [10:52] But we'll come back to this library. [10:54] sorry, the calendar here. [10:57] So we're going to start with DSPY. [11:00] And within DSPY, we're going to start with signatures. [11:03] So right here, this is a signature. [11:06] And it's very simple. [11:07] I'll show you a class-based signature in a bit. [11:10] But this is extremely simple. [11:11] We're just defining the inputs and outputs. [11:13] We're saying the input to the model is going to be a message. [11:15] And the output will be a response. [11:18] And so this is like you can imagine a little chat …（另有 37 句）
+[10:32] that we're going to refer back to today. [10:35] So this is going to be our external tool calling environment. [10:41] So the tools will be things like adding to the calendar, [10:43] deleting from the calendar, [10:44] or moving events around and stuff. [10:46] So this is just to make things [10:47] a little bit more visually interpretable [10:50] instead of just all text today. [10:52] But we'll come back to this library. [10:54] sorry, the calendar here. [10:57] So we're going to start with DSPY. [11:00] And within DSPY, we're going to start with signatures. [11:03] So right here, this is a signature. [11:06] And it's very simple. [11:07] I'll show you a class-based signature in a bit. [11:10] But this is extremely simple. [11:11] We're just defining the inputs and outputs. [11:13] We're saying the input to the model is going to be a message. [11:15] And the output will be a response. [11:18] And so this is like you can imagine a little chat …（另有 16 句）
+
+### 12:24–12:56（0.5 分钟）
+
+[12:20] sentiment, I can run this on I'm happy, I'm angry, I'm [12:24] confused, and we get positive, negative, negative. [12:28] But something's actually bad here. [12:30] I'll answer your question in a second. [12:31] I just want to point out what's bad. [12:32] Look, we've got positive, lowercase, negative, [12:35] uppercase, negative. [12:36] We didn't actually do a very strict way [12:38] of defining what we wanted the output to look like. [12:40] And I'm going to show you in a second how [12:42] we can make this more strict. [12:42] But there was a question. [12:44] I'm enforcing the signature because it's very good.
 
 ### 14:15–14:42（0.5 分钟）
 
@@ -1537,13 +1571,17 @@
 
 [42:04] Cool. [42:04] Any final questions about dspy? [42:09] Yes. [42:11] For the optimizer, what is the model J can use? [42:14] You specify it. [42:15] You specify a teacher model for the optimizer. [42:17] In this case, I use GPT 5.4. [42:20] Cool. [42:21] So we're going to talk about land graph now. [42:23] So this is an outline of what a land graph workflow looks like.
 
-### 44:41–45:06（0.4 分钟）
+### 46:02–46:29（0.5 分钟）
 
-[44:38] But Lang chain LLM dot with structured output, [44:41] and then you give it this structure here. [44:44] And so I'll run this, and now we [44:46] have our LLM that has a structured input and output. [44:50] And then we'll say the state is going [44:53] to be an email and details. [44:55] So remember, the state is shared amongst the whole graph. [44:59] And so I'll run this. [45:01] Now I want to define a node. [45:02] So the node will take the state as input [45:04] and update the state as output. [45:06] So I'm going to say I need an extract node, which
+[45:59] So I can invoke the graph on an email [46:02] and say we have a meeting scheduled for this Friday [46:04] and I'll run it. [46:06] And now you can see that the output is the state. [46:11] So the state is the email and now the details, [46:14] which all the extracted details go here. [46:18] Okay, so I know I went a little quicker here. [46:20] Any questions about Lang graph? [46:22] And I will do my best to answer them, [46:24] but I know DSpile a lot better than a Lang graph. [46:26] Yes. [46:27] would you make like an edge conditional?
 
-### 46:02–49:14（3.2 分钟）
+### 46:56–47:23（0.4 分钟）
 
-[45:59] So I can invoke the graph on an email [46:02] and say we have a meeting scheduled for this Friday [46:04] and I'll run it. [46:06] And now you can see that the output is the state. [46:11] So the state is the email and now the details, [46:14] which all the extracted details go here. [46:18] Okay, so I know I went a little quicker here. [46:20] Any questions about Lang graph? [46:22] And I will do my best to answer them, [46:24] but I know DSpile a lot better than a Lang graph. [46:26] Yes. [46:27] would you make like an edge conditional? [46:29] Good question, which is exactly what we'll talk about [46:31] in just a second. [46:32] No, no, no, a good perfect question. [46:33] I like the transition. [46:34] Any other questions before I do that? [46:36] Yes. [46:36] What's the unique utility of land graph? [46:40] Yeah, what's the unique utility of land graph? …（另有 60 句）
+[46:54] And so I know like, I think it's like state machines [46:56] going to be a nice way to think of a problem. [46:58] It's also good for distributed computing, too. [47:00] You could have each node operate on a different machine [47:02] and stuff like that. [47:04] So there's some perks like that, essentially. [47:08] So does Langgraph produce this graph for you, [47:10] or does the user need to put it in? [47:13] So the question is, does Langgraph produce this graph [47:15] for you, or does the user need to put it in? [47:17] I guess the way I would think about it [47:19] is that you define the graph in Langgraph. [47:23] So you have to do everything I did here.
+
+### 47:52–49:14（1.4 分钟）
+
+[47:51] So now I'm going to define this calendar state, which [47:56] is going to be the emoji and the status. [47:59] So we're building a new graph. [48:00] here, this has a new state to it. [48:03] And I'm going to create nodes. [48:05] So pick emoji is going to be a node on this graph. [48:08] And add to calendar is going to be a node on this graph. [48:12] And this will just be an LLM call to reply with the emoji. [48:16] And then this is going to be a call to have our tiny [48:19] calendar at an event. [48:21] So hopefully you remember what all the nodes do and how [48:23] that works. [48:24] And then to create a conditional edge, you [48:26] actually define a function. [48:27] And the function is going to, or a method. [48:30] I guess we're working in Python, so it's a method. [48:32] And we're going to say a route that takes a state as input. [48:36] And the output is going to be the name of the next node [48:41] that you should go to. [48:42] So if the state contains details, if it has an event name, date, and start …（另有 12 句）
 
 ### 49:42–54:44（5.0 分钟）
 
@@ -1553,9 +1591,13 @@
 
 [61:22] Any questions about that? [61:25] Cool. [61:26] Oh, okay, yeah, one question. [61:30] Are there existing processes that actually uses, [61:34] like let's say, the part-on-cloud subscription credits [61:38] instead of doing individual body calls? [61:42] Oh, good question. [61:43] Is there some that use your subscription [61:45] instead of using API calls? [61:50] Yeah, yeah. [61:52] I think this sort of works. [61:54] I think there are people that have set up stuff to do this. [61:58] It's maybe against the terms of service [62:00] of some of these providers, [62:01] so you have to be careful to read into that. [62:04] But I mean, a very simple answer to your question [62:06] is quad code, I mean, it works with your subscription [62:10] instead, but open harnesses, maybe not in a way [62:14] that abides by the terms of service, I guess. [62:18] Cool, I'm gonna talk quickly about …（另有 1 句）
 
-### 64:02–66:17（2.3 分钟）
+### 64:28–64:55（0.5 分钟）
 
-[64:00] So I think based on how much time we have, [64:04] I think we have time to run the temporal code. [64:07] But maybe what I'll just quickly do is a quick demo. [64:10] I think if you want to learn how to use temporal, [64:13] it's a very, very popular tool. [64:14] I've spoken to many agent engineers that use this. [64:17] So I do recommend you take a look at this. [64:19] But I'm just going to run it and show you what the output is. [64:22] So essentially, I'll run these three things. [64:28] I want to pull up the temporal server [64:30] so I can show you the observability aspect. [64:33] So suffice it to say, I rewrote the same program in temporal. [64:37] So if you're looking at it on your own time, [64:38] we did the same thing where we add events to the calendar. [64:42] And I'm going to go, I think, up at the top here, [64:45] I have a local host server that was set up for temporal. [64:50] So let me open this up and make [64:52] Should I have the correct port? [64:55] OK. [64:56] Should be local host 82.33. …（另有 24 句）
+[64:28] I want to pull up the temporal server [64:30] so I can show you the observability aspect. [64:33] So suffice it to say, I rewrote the same program in temporal. [64:37] So if you're looking at it on your own time, [64:38] we did the same thing where we add events to the calendar. [64:42] And I'm going to go, I think, up at the top here, [64:45] I have a local host server that was set up for temporal. [64:50] So let me open this up and make [64:52] Should I have the correct port? [64:55] OK.
+
+### 65:22–66:17（0.9 分钟）
+
+[65:22] in a while. [65:24] I can look at this retry workflow, and you can see I [65:27] started by extracting the event. [65:28] And then I had to retry selecting the emoji three times [65:31] before I added it to the calendar, which took two [65:33] seconds, and then it finally did it. [65:36] And so you can do things like this to look at it and try to [65:38] debug, look through the event history, and see how the [65:42] time stamps of everything and how things executed. [65:45] So this helps you observe what happened. [65:48] And also, it has these robust mechanisms built in to retry [65:52] when parts of the system fail. [65:54] So I encourage you, if you have some of your own time, [65:57] to clone the repo and try this out, or at least just [66:00] look at the code. [66:00] But you could see this is another example, I guess, of what a timeline will look like, [66:07] so how it extracted the event and different things to look at here. [66:13] But I think I want to make sure we finish talking about all the things I have prepared
 
 ### 67:44–68:06（0.4 分钟）
 

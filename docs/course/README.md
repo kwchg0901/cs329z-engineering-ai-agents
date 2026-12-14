@@ -12,11 +12,11 @@
 
 | 全页底稿 | 精讲章 | 逐页讲稿 | 更新至 |
 | --- | --- | --- | --- |
-| L01–L19（L14/L16 无讲义 PDF）页级索引齐全，13 讲底稿索引已上飞书 | 17 篇成文：14 讲讲稿已对齐（L01–L13 + L18），3 篇待对齐（L15/L17/L19） | 14 讲已对齐 | 2026-12-11 |
+| L01–L19（L14/L16 无讲义 PDF）页级索引齐全，13 讲底稿索引已上飞书 | 17 篇成文：16 讲讲稿已对齐（L01–L13、L15、L17、L18），1 篇待对齐（L19 无录像） | 16 讲已对齐 | 2026-12-14 |
 
 ## 精讲章目录
 
-### 逐页讲稿已对齐（14 篇）
+### 逐页讲稿已对齐（16 篇）
 
 | 讲 | 什么时候读它 | 讲义页 | 练习 | 精讲章 / 习题册（仓库） | 全页底稿（仓库） | 飞书 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -33,16 +33,16 @@
 | **L11** Agent 需要什么数据 | 团队要训练 / 微调一个 agent，却不知道该收哪些轨迹和环境数据？ | 18 / 75 | 9 题 | [读](L11-agent-data/README.md) · [习题](L11-agent-data/EXERCISES.md) | [底稿](L11-agent-data/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh) · [底稿](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) |
 | **L12** 数据选择与质量 | 任务和轨迹造起来已经很便宜，难的是决定留什么。判断一个候选任务/轨迹该不该进训练集，识别“通过测试但靠作弊”的示范，并在“小而精”与“大规模”之间选对阶段策略。 | 70 页 | 9 题 | [读](L12-data-selection/README.md) · [习题](L12-data-selection/EXERCISES.md) | [底稿](L12-data-selection/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/AXDIdMLwZovHiYxHiPkcWi1Fnpd) |
 | **L13** 评测与基准设计 | 你要给团队立一套评测规矩，又怕分数好看其实是自欺？ | 44 / 71 | 4 题 | [读](L13-evaluation/README.md) · [习题](L13-evaluation/EXERCISES.md) | [底稿](L13-evaluation/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/FAQfdcovZo8hcRxtaACcP2VWnlh) · [底稿](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) |
+| **L15** 判分：判官、偏见与 pass^k | 自动评测的分数涨了，你怎么证明它没在自欺——该用代码判、人判还是模型判，模型判官偏在哪、怎么去偏，以及“跑五次中两次”该报 pass@k 还是 pass^k。 | 88 页 | 9 题 | [读](L15-llm-as-judge/README.md) · [习题](L15-llm-as-judge/EXERCISES.md) | [底稿](L15-llm-as-judge/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/ESwbdujU0oOWZ4xrGN3cPakZnMc) |
+| **L17** Agent 安全与护栏 | 把 agent 放进真实环境前，先画出威胁模型：它会怎么自己翻车、会被人从哪个入口下指令（issue 正文、网页、工具返回值），以及谁能在哪一层拦住。 | 64 页 | 9 题 | [读](L17-safety/README.md) · [习题](L17-safety/EXERCISES.md) | [底稿](L17-safety/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/XZeDdYrIdoJfZyxB9HlcHVacngc) |
 | **L18** 编码 Agent | 老板问 “SWE-bench 比上月高 5 个点，是不是真的变好了”，你接得住吗？ | 33 / 84 | 10 题 | [读](L18-coding-agents/README.md) · [习题](L18-coding-agents/EXERCISES.md) | [底稿](L18-coding-agents/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/ScI9dM0Q0obZZXxzGPpcz3ytn00) · [底稿](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) |
 
-### 精讲成文 · 讲稿待对齐（3 篇）
+### 精讲成文 · 讲稿待对齐（1 篇）
 
-> 只剩三篇：L15、L17 有官方录像但尚未做 ASR 与逐页对齐；L19 是全课唯一没有官方录像的一讲，只能靠讲义页对齐、没有时间码可回填。
+> 只剩 L19：全课唯一没有官方录像的一讲，只能靠讲义页对齐、没有时间码可回填。
 
 | 讲 | 什么时候读它 | 讲义页 | 练习 | 精讲章 / 习题册（仓库） | 全页底稿（仓库） | 飞书 |
 | --- | --- | --- | --- | --- | --- | --- |
-| **L15** 判分：判官、偏见与 pass^k | 自动评测的分数涨了，你怎么证明它没在自欺——该用代码判、人判还是模型判，模型判官偏在哪、怎么去偏，以及“跑五次中两次”该报 pass@k 还是 pass^k。 | 88 页 | 9 题 | [读](L15-llm-as-judge/README.md) · [习题](L15-llm-as-judge/EXERCISES.md) | [底稿](L15-llm-as-judge/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/ESwbdujU0oOWZ4xrGN3cPakZnMc) |
-| **L17** Agent 安全与护栏 | 把 agent 放进真实环境前，先画出威胁模型：它会怎么自己翻车、会被人从哪个入口下指令（issue 正文、网页、工具返回值），以及谁能在哪一层拦住。 | 64 页 | 9 题 | [读](L17-safety/README.md) · [习题](L17-safety/EXERCISES.md) | [底稿](L17-safety/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/XZeDdYrIdoJfZyxB9HlcHVacngc) |
 | **L19** 主动式 Agent | 做一个不等指令、自己找机会帮忙的 agent：难点不是“能不能想到”，而是“此刻值不值得开口”——期望效用怎么算、打扰预算怎么设、隐私与评估怎么落地。 | 59 页 | 9 题 | [读](L19-proactive-agents/README.md) · [习题](L19-proactive-agents/EXERCISES.md) | [底稿](L19-proactive-agents/page_index.git.md) | [精讲章](https://my.feishu.cn/docx/VQradOtzMos47dxU05Xc5LHznfb) |
 
 练习三处形态一致：仓库 md 里答案折叠（`<details>`）、每讲一份纯题面的 `EXERCISES.md`、飞书版答案 / 出处 / 超长列表用原生折叠标题默认收起，正文概念卡与表格保持展开。
@@ -123,7 +123,7 @@ flowchart TB
 - **AI 是起草与整理工具，不是最终结论**：底稿抽取、逐页对齐、初稿撰写可由 AI 辅助完成；任何讲次在发布前都必须经人工对照讲义与视频核事实，补入我们自己的理解、取舍判断和学习体验，不能直接采用 AI 成稿。
 - **人工章节与 AI 章节并存**：部分精讲章由人工从头撰写，部分以 AI 初稿为基础再改写；成稿的判断标准一致——能否讲清一个工程决策、最小实现能否跑通、练习解析是否点出错误推理。
 - **容量与解释持续加厚**：随着讲次推进，会在关键页补背景、踩坑和最小实现，解释密度高于直译；样板章节会作为后续讲次的参照，逐步沉淀到[改造蓝图](00-blueprint.md)与[协作指南](CONTRIBUTING.md)。
-- **制作进度**：当前 17 篇精讲章成文，其中 14 篇（L01–L13、L18）已完成逐页讲稿对齐；L15、L17 有录像待对齐，L19 无录像。状态以[底稿总索引](01-page-index.md)为准，未完成章节不代表最终质量。
+- **制作进度**：当前 17 篇精讲章成文，其中 16 篇（L01–L13、L15、L17、L18）已完成逐页讲稿对齐；L19 无官方录像，只能按讲义页对齐。状态以[底稿总索引](01-page-index.md)为准，未完成章节不代表最终质量。
 
 每讲两份索引：
 
@@ -136,7 +136,7 @@ flowchart TB
 
 逐页底稿同理：`page_speech.git.md` 入库（文字版），`page_speech.md` 只在本机与飞书用（带页面图）。
 
-> 现状：L14（吴恩达炉边谈话）、L16（SWE-bench 客座）没有讲义 PDF；仅 L19（主动式 Agent）没有视频；L01–L13 与 L18 共十四讲完成 ASR 与逐页讲稿对齐（L10 机位拍不到幕布，只有 20/64 页命中，其余讲稿按时间顺序落在文末「无投影时段」）。
+> 现状：L14（吴恩达炉边谈话）、L16（SWE-bench 客座）没有讲义 PDF；仅 L19（主动式 Agent）没有视频；L01–L13、L15、L17 与 L18 共十六讲完成 ASR 与逐页讲稿对齐（L10 机位拍不到幕布，文本加厚后 30/64 页命中，其余讲稿按时间顺序落在文末「无投影时段」）。
 
 ## 文档
 
@@ -150,9 +150,9 @@ flowchart TB
 | `PIPELINE.md` | 从官网素材到页图、转写、对齐、写作、双轨发布的完整链路与判据 | [GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/PIPELINE.md) · [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents/blob/main/docs/course/PIPELINE.md) | [file:///](file:///D:/Proj/HandsOnCS329/docs/course/PIPELINE.md) | — |
 | `ASSETS.md` | 图片不入库的实现细节与文件矩阵 | [GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/ASSETS.md) · [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents/blob/main/docs/course/ASSETS.md) | [file:///](file:///D:/Proj/HandsOnCS329/docs/course/ASSETS.md) | — |
 | 17 篇精讲章 | 十七份 `README.md` + 十七份习题册（`EXERCISES.md`） | 见上表 | 见上表 | 见上表 |
-| `L*/page_speech.git.md` | 十四讲逐页讲稿（文字版），每页：图位 + 原文 + 原话 + 出现时段 | 见[总索引](01-page-index.md) | 见[总索引](01-page-index.md) | 见下 |
+| `L*/page_speech.git.md` | 十六讲逐页讲稿（文字版），每页：图位 + 原文 + 原话 + 出现时段 | 见[总索引](01-page-index.md) | 见[总索引](01-page-index.md) | 见下 |
 
-逐页讲稿飞书正本：[L01](https://my.feishu.cn/docx/IPkzdqLs6oFo0bxg3TncHxULnJg) · [L02](https://my.feishu.cn/docx/N8oOdFkw2oqRbXxZr3CcZ9amnY8) · [L03](https://my.feishu.cn/docx/BdVfdMMBSoQJ4UxFLxSczVC6nJh) · [L04](https://my.feishu.cn/docx/Ar57dvt4joRcDgxzOM7cOcAvn8b) · [L05](https://my.feishu.cn/docx/KqJkdG8cpoXnUbxbtgMcifN1nRc) · [L06](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) · [L07](https://my.feishu.cn/docx/YhF4dYGfBoWbkOxA1TOc4BLynNe) · [L08](https://my.feishu.cn/docx/Y1EndueghoCT5GxG8Zhc0CGynnh) · [L09](https://my.feishu.cn/docx/O9a4df2FdoBn9jxjqa2cJhK9nNe) · [L10](https://my.feishu.cn/docx/EUFDdc1xVox6Pzxpdk5ckh7gnxh) · [L11](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) · [L12](https://my.feishu.cn/docx/KyVQdWaACojNyMx1noLcZPjVnSe) · [L13](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) · [L18](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe)。13 讲全页底稿索引的逐讲飞书链接齐全，见 [飞书总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)。
+逐页讲稿飞书正本：[L01](https://my.feishu.cn/docx/IPkzdqLs6oFo0bxg3TncHxULnJg) · [L02](https://my.feishu.cn/docx/N8oOdFkw2oqRbXxZr3CcZ9amnY8) · [L03](https://my.feishu.cn/docx/BdVfdMMBSoQJ4UxFLxSczVC6nJh) · [L04](https://my.feishu.cn/docx/Ar57dvt4joRcDgxzOM7cOcAvn8b) · [L05](https://my.feishu.cn/docx/KqJkdG8cpoXnUbxbtgMcifN1nRc) · [L06](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) · [L07](https://my.feishu.cn/docx/YhF4dYGfBoWbkOxA1TOc4BLynNe) · [L08](https://my.feishu.cn/docx/Y1EndueghoCT5GxG8Zhc0CGynnh) · [L09](https://my.feishu.cn/docx/O9a4df2FdoBn9jxjqa2cJhK9nNe) · [L10](https://my.feishu.cn/docx/EUFDdc1xVox6Pzxpdk5ckh7gnxh) · [L11](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) · [L12](https://my.feishu.cn/docx/KyVQdWaACojNyMx1noLcZPjVnSe) · [L13](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) · [L18](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) · [L15](https://my.feishu.cn/docx/EKIqdx7uMovBVLxoudVc47Icnoh) · [L17](https://my.feishu.cn/docx/J8a5dWOv5oJp99xoM6QcPsBinTc)。13 讲全页底稿索引的逐讲飞书链接齐全，见 [飞书总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)。
 
 ## 素材
 
@@ -196,13 +196,13 @@ flowchart TB
 
 
 
-* **十七篇精讲章**：十四篇逐页讲稿已对齐（L01–L13、L18；L13 4 题、L18 10 题，其余各 9 题）；只剩 L15、L17（有录像待对齐）与 L19（无录像）三篇。已对齐章节带 A/B/C 或分层说明，课堂未讲的页单独标注。
+* **十七篇精讲章**：十六篇逐页讲稿已对齐（L01–L13、L15、L17、L18；L13 4 题、L18 10 题，其余各 9 题）；只剩 L19 无录像、只能按讲义页对齐。已对齐章节带 A/B/C 或分层说明，课堂未讲的页单独标注。
 
 * **十七份习题册**：`EXERCISES.md` 只放题面，答案在精讲章内折叠；总索引逐讲挂了入口。
 
-* **全页底稿**：17 讲全部建索引（L09 换源后 125 页），每讲同时产出图文版与文字版；十四讲完成逐页讲稿对齐（L01 59/71 页命中、L02 113/176、L03 56/63、L04 57/68、L05 59/132、L09 93/125、L10 20/64、L12 51/70）。
+* **全页底稿**：17 讲全部建索引（L09 换源后 125 页），每讲同时产出图文版与文字版；十六讲完成逐页讲稿对齐（L01 59/71 页命中、L02 113/176、L03 56/63、L04 57/68、L05 63/132、L09 93/125、L10 30/64、L12 51/70、L15 70/88、L17 60/64）。
 
-* **飞书镜像**：47 篇文档（3 总览 + 17 精讲章 + 14 讲稿 + 13 底稿索引）与仓库同源，图随文走，重复推送原地覆盖。
+* **飞书镜像**：49 篇文档（3 总览 + 17 精讲章 + 16 讲稿 + 13 底稿索引）与仓库同源，图随文走，重复推送原地覆盖。
 
 ## 版权与致谢
 

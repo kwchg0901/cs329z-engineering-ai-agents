@@ -5,7 +5,7 @@
     "url": "https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m",
     "document_id": "KLGZdrQRboNixxxoSZ8c3p5fn2m",
     "source": "README.md",
-    "synced_at": "2026-12-11 13:12"
+    "synced_at": "2026-12-14 09:42"
   },
   "blueprint": {
     "title": "00 课程改造方案 ·《Agent 工程进阶——Stanford CS329Z 中文改编》",
@@ -19,7 +19,7 @@
     "url": "https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe",
     "document_id": "BSbEdOp4KoueWpx7ig3c4L6cnpe",
     "source": "01-page-index.md",
-    "synced_at": "2026-12-11 13:11"
+    "synced_at": "2026-12-14 09:42"
   },
   "L01-page-index": {
     "title": "L01 全页底稿：71 页逐页索引（图文版）",
@@ -313,14 +313,14 @@
     "url": "https://my.feishu.cn/docx/KqJkdG8cpoXnUbxbtgMcifN1nRc",
     "document_id": "KqJkdG8cpoXnUbxbtgMcifN1nRc",
     "source": "L05-frameworks/page_speech.md",
-    "synced_at": "2026-12-11 19:03"
+    "synced_at": "2026-12-14 09:35"
   },
   "L10-page-speech": {
     "title": "L10 全页底稿：64 页逐页讲稿对齐",
     "url": "https://my.feishu.cn/docx/EUFDdc1xVox6Pzxpdk5ckh7gnxh",
     "document_id": "EUFDdc1xVox6Pzxpdk5ckh7gnxh",
     "source": "L10-terminal-bench/page_speech.md",
-    "synced_at": "2026-12-11 19:05"
+    "synced_at": "2026-12-14 09:37"
   },
   "L12-page-speech": {
     "title": "L12 全页底稿：70 页逐页讲稿对齐",
@@ -328,5 +328,19 @@
     "document_id": "KyVQdWaACojNyMx1noLcZPjVnSe",
     "source": "L12-data-selection/page_speech.md",
     "synced_at": "2026-12-11 19:07"
+  },
+  "L15-page-speech": {
+    "title": "L15 全页底稿：88 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/EKIqdx7uMovBVLxoudVc47Icnoh",
+    "document_id": "EKIqdx7uMovBVLxoudVc47Icnoh",
+    "source": "L15-llm-as-judge/page_speech.md",
+    "synced_at": "2026-12-14 09:28"
+  },
+  "L17-page-speech": {
+    "title": "L17 全页底稿：64 页逐页讲稿对齐",
+    "url": "https://my.feishu.cn/docx/J8a5dWOv5oJp99xoM6QcPsBinTc",
+    "document_id": "J8a5dWOv5oJp99xoM6QcPsBinTc",
+    "source": "L17-safety/page_speech.md",
+    "synced_at": "2026-12-14 09:30"
   }
 }
