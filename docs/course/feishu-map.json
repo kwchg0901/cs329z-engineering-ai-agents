@@ -229,14 +229,14 @@
     "url": "https://my.feishu.cn/docx/Myh8dZAg4ovNpYxC2rschIuLnAg",
     "document_id": "Myh8dZAg4ovNpYxC2rschIuLnAg",
     "source": "L05-frameworks/README.images.md",
-    "synced_at": "2026-12-11 08:52"
+    "synced_at": "2026-12-14 18:58"
   },
   "L10-chapter": {
     "title": "L10 精讲章：Terminal-Bench 与 Harbor（Agent 评测怎么搭）",
     "url": "https://my.feishu.cn/docx/FyuBdLXTio4dxnxuUr4cndBonCd",
     "document_id": "FyuBdLXTio4dxnxuUr4cndBonCd",
     "source": "L10-terminal-bench/README.images.md",
-    "synced_at": "2026-12-11 08:52"
+    "synced_at": "2026-12-14 18:58"
   },
   "L12-chapter": {
     "title": "L12 精讲章：数据选择与质量（任务、轨迹与留什么的取舍）",
@@ -356,5 +356,26 @@
     "document_id": "Zg82dDPxYo2nLDxTsF6cMXfbncN",
     "source": "L19-proactive-agents/page_speech.md",
     "synced_at": "2026-12-14 16:05"
+  },
+  "L06-page-index": {
+    "title": "L06 全页底稿：86 页逐页索引（图文版）",
+    "url": "https://my.feishu.cn/docx/AQGRdPgHbouNtWx14nHcFJ1Wnxf",
+    "document_id": "AQGRdPgHbouNtWx14nHcFJ1Wnxf",
+    "source": "L06-design-patterns/page_index.md",
+    "synced_at": "2026-12-14 18:50"
+  },
+  "L11-page-index": {
+    "title": "L11 全页底稿：75 页逐页索引（图文版）",
+    "url": "https://my.feishu.cn/docx/HV4pdLPEKoZhUhxrzVhc30Pcn4b",
+    "document_id": "HV4pdLPEKoZhUhxrzVhc30Pcn4b",
+    "source": "L11-agent-data/page_index.md",
+    "synced_at": "2026-12-14 18:53"
+  },
+  "L13-page-index": {
+    "title": "L13 全页底稿：71 页逐页索引（图文版）",
+    "url": "https://my.feishu.cn/docx/VjD1dIZpEo2V9rx7uNVcDUoYnYc",
+    "document_id": "VjD1dIZpEo2V9rx7uNVcDUoYnYc",
+    "source": "L13-evaluation/page_index.md",
+    "synced_at": "2026-12-14 18:56"
   }
 }

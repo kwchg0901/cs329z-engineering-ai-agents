@@ -313,5 +313,6 @@ Harness：工具/记忆/上下文/执行取舍；Mini SWE-Agent 线性历史独�
 - 源讲：Stanford CS329Z *Frameworks & Orchestration*（W05 · lecture05，132 页；讲义含大量 live demo 备份页，本篇只取主线概念）
 - 讲义 / 视频：`W05-lecture05.pdf`｜视频：`W05-lecture05-Frameworks & Orchestration.mp4`（本地；页面图与 PDF 走离线包与飞书）
 - 全页底稿：[132 页逐页对照](page_index.git.md)；本篇是在此之上的精讲。
+- 逐页讲稿：[132 页逐页讲稿](page_speech.git.md)——每页讲义原文 + 该页每次出现时的原话；70/132 页命中（未命中的多为 live demo 备用页，讲者在课上没翻到）。
 - 课程位置：承接 L04 工具调用，进入 L06 设计模式与脚手架。
 - 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。

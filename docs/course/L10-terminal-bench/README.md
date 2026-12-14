@@ -341,6 +341,7 @@ A. 一次试跑的完整记录　B. 给表现打分的逻辑　C. 评测驱动�
 - 源讲：Stanford CS329Z *Terminal-Bench and Harbor*（W06 · lecture10，客座讲座，64 页，Alex Shaw & Ryan Marten）
 - 讲义 / 视频：`W06-lecture10.pdf`｜视频：`W06-lec10- Guest Lecture Terminal-Bench.mp4`（本地；页面图与 PDF 走离线包与飞书，见 [ASSETS.md](../ASSETS.md)）
 - 全页底稿：[64 页逐页对照](page_index.git.md)——每页一张图、讲义原文、视频原话与出现时段；本篇是在此之上的精讲。
+- 逐页讲稿：[64 页逐页讲稿](page_speech.git.md)——每页讲义原文 + 该页每次出现时的原话（时间码可跳视频），47/64 页命中。
 - 课程位置：评测工程客座讲；上接 L08 多智能体，下接 L11/L12 数据。
 - 许可：Stanford CS329Z 非官方中文改编；讲义、视频与页面图版权归 Stanford 及作者，不随仓库分发。
 - 页面图为本地渲染产物，版权归 Stanford 及作者；`slides/` 不进公开仓库，公开阅读以飞书版为准。
