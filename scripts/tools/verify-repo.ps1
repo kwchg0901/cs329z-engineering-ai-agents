@@ -12,6 +12,7 @@
   1) 跟踪文件无媒体与 .py
   2) 代码块感知的相对/本地死链扫描
   2b) 内链目标必须是已跟踪文件（存在但被 gitignore/未 add → 公开侧 404）
+  2c) 课时标题风格：讲稿 `# LXX 标题 · 全页底稿（N 页逐页讲稿）`、索引 `# LXX 标题`，N 须与正文页数一致
   3) GitHub blob 链接逐条解析
   4) 本地 HEAD / GitHub main / Gitee main 三 SHA 对齐
   5) /releases 无 asset（视频只在飞书 03 Videos）
@@ -135,6 +136,32 @@ foreach ($f in $mdFiles) {
     }
 }
 if ($ghBad.Count -eq 0) { Ok "GitHub blob 链接全部可解析" } else { Bad "GitHub blob 失效 $($ghBad.Count) 条" $ghBad }
+
+# ---------- 2c) 课时标题风格与页数一致 ----------
+$titleBad = @()
+$titleChecked = 0
+$courseFiles = git ls-files 'docs/course/L*' | Where-Object { $_ -match 'page_(speech|index)\.git\.md$' }
+foreach ($rel in $courseFiles) {
+    $full = Join-Path $Root ($rel -replace '/', '\')
+    if (-not (Test-Path -LiteralPath $full)) { continue }
+    $lines = Get-Content -LiteralPath $full -Encoding UTF8
+    $head = ($lines | Where-Object { $_.Trim() -ne '' } | Select-Object -First 1)
+    $pages = ($lines | Where-Object { $_ -match '^### P\d+' }).Count
+    $titleChecked++
+    if ($rel -match 'page_speech\.git\.md$') {
+        if ($head -notmatch '^# (L\d\d) (.+) · 全页底稿（(\d+) 页逐页讲稿）$') {
+            $titleBad += "$rel -> 标题不合讲稿规范：$head"
+        }
+        elseif ([int]$matches[3] -ne $pages) {
+            $titleBad += "$rel -> 标题页数 $($matches[3]) ≠ 正文页数 $pages"
+        }
+    }
+    elseif ($head -notmatch '^# L\d\d .+$' -or $head -match '·') {
+        $titleBad += "$rel -> 标题不合索引规范：$head"
+    }
+}
+if ($titleBad.Count -eq 0) { Ok "课时标题风格统一（$titleChecked 篇，页数与正文一致）" }
+else { Bad "课时标题 $($titleBad.Count) 篇不合规" $titleBad }
 
 # ---------- 6) 侧栏覆盖（docsify 手写清单最容易"书里有、侧栏没有"） ----------
 $gsPath = Join-Path $Root 'scripts/tools/gen-sidebar.ps1'
