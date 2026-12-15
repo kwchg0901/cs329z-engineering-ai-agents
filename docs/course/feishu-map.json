@@ -61,7 +61,7 @@
     "url": "https://my.feishu.cn/docx/Z2y8duZjsoUjiOxgVqHcuouvn0d",
     "document_id": "Z2y8duZjsoUjiOxgVqHcuouvn0d",
     "source": "L06-design-patterns/README.images.md",
-    "synced_at": "2026-12-10 16:08"
+    "synced_at": "2026-12-15 17:59"
   },
   "L06-page-speech": {
     "title": "L06 全页底稿：86 页逐页讲稿对齐",
@@ -103,7 +103,7 @@
     "url": "https://my.feishu.cn/docx/LYyPdl4Yno6QrWxMumKcc58LnHh",
     "document_id": "LYyPdl4Yno6QrWxMumKcc58LnHh",
     "source": "L11-agent-data/README.images.md",
-    "synced_at": "2026-12-10 16:09"
+    "synced_at": "2026-12-15 18:01"
   },
   "L11-page-speech": {
     "title": "L11 全页底稿：75 页逐页讲稿对齐",
@@ -173,7 +173,7 @@
     "url": "https://my.feishu.cn/docx/SHjEde6KzoxuQtxt6PQcm3Yanie",
     "document_id": "SHjEde6KzoxuQtxt6PQcm3Yanie",
     "source": "L07-memory/README.images.md",
-    "synced_at": "2026-12-10 15:45"
+    "synced_at": "2026-12-15 18:03"
   },
   "L07-page-speech": {
     "title": "L07 全页底稿：103 页逐页讲稿对齐",
@@ -208,70 +208,70 @@
     "url": "https://my.feishu.cn/docx/TRTQdGEtCo34HuxzStMcZD6en3e",
     "document_id": "TRTQdGEtCo34HuxzStMcZD6en3e",
     "source": "L02-llms-for-builders/README.images.md",
-    "synced_at": "2026-12-11 08:52"
+    "synced_at": "2026-12-15 17:42"
   },
   "L03-chapter": {
     "title": "L03 精讲章：检索增强生成（RAG）",
     "url": "https://my.feishu.cn/docx/DS41d66vMoZSmZxUMVHc43nqnbf",
     "document_id": "DS41d66vMoZSmZxUMVHc43nqnbf",
     "source": "L03-rag/README.images.md",
-    "synced_at": "2026-12-11 08:52"
+    "synced_at": "2026-12-15 17:44"
   },
   "L04-chapter": {
     "title": "L04 精讲章：工具调用（Tool Use & Function Calling）",
     "url": "https://my.feishu.cn/docx/XEDXdUU1HomMpNxsa3BcLmIon9b",
     "document_id": "XEDXdUU1HomMpNxsa3BcLmIon9b",
     "source": "L04-tool-use/README.images.md",
-    "synced_at": "2026-12-11 08:52"
+    "synced_at": "2026-12-15 17:47"
   },
   "L05-chapter": {
     "title": "L05 精讲章：框架与编排（Frameworks & Orchestration）",
     "url": "https://my.feishu.cn/docx/Myh8dZAg4ovNpYxC2rschIuLnAg",
     "document_id": "Myh8dZAg4ovNpYxC2rschIuLnAg",
     "source": "L05-frameworks/README.images.md",
-    "synced_at": "2026-12-14 18:58"
+    "synced_at": "2026-12-15 17:48"
   },
   "L10-chapter": {
     "title": "L10 精讲章：Terminal-Bench 与 Harbor（Agent 评测怎么搭）",
     "url": "https://my.feishu.cn/docx/FyuBdLXTio4dxnxuUr4cndBonCd",
     "document_id": "FyuBdLXTio4dxnxuUr4cndBonCd",
     "source": "L10-terminal-bench/README.images.md",
-    "synced_at": "2026-12-14 18:58"
+    "synced_at": "2026-12-15 17:52"
   },
   "L12-chapter": {
     "title": "L12 精讲章：数据选择与质量（任务、轨迹与留什么的取舍）",
     "url": "https://my.feishu.cn/docx/AXDIdMLwZovHiYxHiPkcWi1Fnpd",
     "document_id": "AXDIdMLwZovHiYxHiPkcWi1Fnpd",
     "source": "L12-data-selection/README.images.md",
-    "synced_at": "2026-12-11 08:53"
+    "synced_at": "2026-12-15 17:53"
   },
   "L09-chapter": {
     "title": "L09 精讲章：优化（上下文、权重与 agent 自优化）",
     "url": "https://my.feishu.cn/docx/WU8ld1jgposPvlx7dutcm0z0nHc",
     "document_id": "WU8ld1jgposPvlx7dutcm0z0nHc",
     "source": "L09-optimization/README.images.md",
-    "synced_at": "2026-12-11 13:08"
+    "synced_at": "2026-12-15 17:50"
   },
   "L15-chapter": {
     "title": "L15 精讲章：判分（判官选择、偏见与 pass^k）",
     "url": "https://my.feishu.cn/docx/ESwbdujU0oOWZ4xrGN3cPakZnMc",
     "document_id": "ESwbdujU0oOWZ4xrGN3cPakZnMc",
     "source": "L15-llm-as-judge/README.images.md",
-    "synced_at": "2026-12-11 17:34"
+    "synced_at": "2026-12-15 17:54"
   },
   "L17-chapter": {
     "title": "L17 精讲章：安全（事故、注入与防线）",
     "url": "https://my.feishu.cn/docx/XZeDdYrIdoJfZyxB9HlcHVacngc",
     "document_id": "XZeDdYrIdoJfZyxB9HlcHVacngc",
     "source": "L17-safety/README.images.md",
-    "synced_at": "2026-12-11 17:37"
+    "synced_at": "2026-12-15 17:55"
   },
   "L19-chapter": {
     "title": "L19 精讲章：主动式 Agent（何时该开口）",
     "url": "https://my.feishu.cn/docx/VQradOtzMos47dxU05Xc5LHznfb",
     "document_id": "VQradOtzMos47dxU05Xc5LHznfb",
     "source": "L19-proactive-agents/README.images.md",
-    "synced_at": "2026-12-14 17:12"
+    "synced_at": "2026-12-15 17:56"
   },
   "L01-page-speech": {
     "title": "L01 全页底稿：71 页逐页讲稿对齐",
