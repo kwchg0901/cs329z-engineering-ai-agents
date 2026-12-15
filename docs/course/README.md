@@ -156,6 +156,7 @@ flowchart TB
 
 | 资源                                | 位置                                                                              |
 | --------------------------------- | ------------------------------------------------------------------------------- |
+| 17 讲逐讲页图包（页图 + 图文版 md；无讲义页的 L14/L16 不含） | [05 讲义页图（slides PNG）](https://my.feishu.cn/drive/folder/DYhIfnaIBlaoGDdX2UbcvR1YnpD) |
 | L06 离线包（86 张页面图 + 图文版 md，12.3 MB） | [下载 zip](https://my.feishu.cn/file/N3mYbOUAtonJSGx8YhjceTovn8f)                 |
 | L06 页面图（86 张 PNG，可单张取）            | [飞书文件夹](https://my.feishu.cn/drive/folder/XXr0fZEcblw14wdi8YBcvsDHnwg)          |
 | L11 离线包（75 张页面图 + 图文版 md，17.6 MB） | [下载 zip](https://my.feishu.cn/file/WkjlbD8bToySvHxu1wzceY7Fnmh)                 |
