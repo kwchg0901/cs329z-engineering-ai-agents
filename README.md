@@ -110,7 +110,7 @@ cs329z-engineering-ai-agents/
 整包解压是最省事的做法；包内结构镜像仓库路径，不会覆盖仓库里已跟踪的文件。仓库自带一键落位脚本：[`scripts/tools/setup-assets.ps1`](scripts/tools/setup-assets.ps1)（Windows）、[`scripts/tools/setup-assets.sh`](scripts/tools/setup-assets.sh)（macOS/Linux），只补被 `.gitignore` 排除的素材、跳过已存在项。
 
 - 包内结构、单讲取用、打包约定：见 [docs/course/ASSETS.md](docs/course/ASSETS.md)
-- 不想装整包也可以从飞书单取：17 讲逐讲页图离线包在 [05 讲义页图（slides PNG）](https://my.feishu.cn/drive/folder/DYhIfnaIBlaoGDdX2UbcvR1YnpD)，按讲下载对应 zip 解压即可；另有 L06、L11 两讲的原始页图文件夹（[L06](https://my.feishu.cn/drive/folder/XXr0fZEcblw14wdi8YBcvsDHnwg)、[L11](https://my.feishu.cn/drive/folder/J85cfiUnolko9mdqOguczZhwn31)），全部讲义 PDF 见上方「01 Slides 讲义」
+- 不想装整包也可以从飞书单取：17 讲逐讲页图离线包在 [05 讲义页图（slides PNG）](https://my.feishu.cn/drive/folder/DYhIfnaIBlaoGDdX2UbcvR1YnpD)，按讲下载对应 zip 解压即可；全部讲义 PDF 见上方「01 Slides 讲义」
 
 
 ## 使用约定
