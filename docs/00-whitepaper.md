@@ -125,7 +125,7 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 | --- | --- | --- | --- |
 | 01 Slides 讲义 | 讲义 PDF（官网未提供 pptx） | 17 | [01 Slides 讲义](https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc) |
 | 02 Readings 论文与博客 | 论文与博客（PDF） | 57 | [02 Readings 论文与博客](https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc) |
-| 03 Videos 课程视频 | 课程视频（高清 MP4） | 18 | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
+| 03 Videos 课程视频 | 课程视频（高清 MP4，18 条 720p + L19 1080p） | 19 | [03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc) |
 
 | 周次 | 讲义 | 阅读 | 视频 | 本周文档 |
 | --- | --- | --- | --- | --- |

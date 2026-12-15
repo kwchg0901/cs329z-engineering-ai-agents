@@ -16,12 +16,12 @@ An archive of Stanford CS 329Z (Fall 2026): slides, videos, papers and a Chinese
 | --- | --- | --- |
 | 01 Slides 讲义 | 官网讲义 PDF 17 份（官网未提供 pptx） | https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc |
 | 02 Readings 论文与博客 | reading list 去重后 57 篇（PDF） | https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc |
-| 03 Videos 课程视频 | 官网 18 个 YouTube 视频的高清 MP4（720p，单条 90–109 MB） | https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc |
+| 03 Videos 课程视频 | 官网 19 个 YouTube 视频的高清 MP4（18 条 720p 单条 90–109 MB，L19 为 1080p） | https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc |
 | 05 讲义页图（slides PNG） | 17 讲逐讲页图离线包 zip（页图 + 图文版 md，无讲义页的 L14/L16 不含） | https://my.feishu.cn/drive/folder/DYhIfnaIBlaoGDdX2UbcvR1YnpD |
 
 ### 课程视频的取用方式
 
-18 条视频只在飞书云空间归档（720p H.264 + AAC 64kbps，单条 90–109 MB），仓库与 Release 都不托管视频文件：
+19 条视频只在飞书云空间归档（18 条 720p H.264 + AAC 64kbps，单条 90–109 MB；L19 为 1080p），仓库与 Release 都不托管视频文件：
 
 - 目录入口：[03 Videos 课程视频](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)
 - 单讲直达：见 [总索引](docs/course/01-page-index.md) 的「视频」列与各周文档顶部的「资料目录」
