@@ -19,7 +19,7 @@
     "url": "https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe",
     "document_id": "BSbEdOp4KoueWpx7ig3c4L6cnpe",
     "source": "01-page-index.md",
-    "synced_at": "2026-12-14 16:27"
+    "synced_at": "2026-12-15 08:58"
   },
   "L01-page-index": {
     "title": "L01 全页底稿：71 页逐页索引（图文版）",
@@ -377,5 +377,19 @@
     "document_id": "VjD1dIZpEo2V9rx7uNVcDUoYnYc",
     "source": "L13-evaluation/page_index.md",
     "synced_at": "2026-12-14 18:56"
+  },
+  "L14-notes": {
+    "title": "L14 讲座要点笔记：与吴恩达的炉边谈话（无讲义页）",
+    "url": "https://my.feishu.cn/docx/Hw9Wdt9WGog1g9xvG9FcLg6lnQg",
+    "document_id": "Hw9Wdt9WGog1g9xvG9FcLg6lnQg",
+    "source": "L14-fireside-ng/NOTES.md",
+    "synced_at": "2026-12-14 19:26"
+  },
+  "L16-notes": {
+    "title": "L16 讲座要点笔记：SWE-bench 客座讲座（无讲义页）",
+    "url": "https://my.feishu.cn/docx/SY5advgc8oPOFNxQNXTcvoT6ngg",
+    "document_id": "SY5advgc8oPOFNxQNXTcvoT6ngg",
+    "source": "L16-swebench-guest/NOTES.md",
+    "synced_at": "2026-12-15 08:55"
   }
 }

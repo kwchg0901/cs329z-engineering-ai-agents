@@ -47,7 +47,7 @@ $all = if ($trackedDocs.Count) {
 function Section-Of([string]$rel) {
     if ($rel -eq 'README.md') { return 'home' }
     if ($rel -in @('course/README.md', 'course/00-blueprint.md', 'course/01-page-index.md')) { return 'course' }
-    if ($rel -match '^course/L\d+[^/]*/(README|EXERCISES)\.md$') { return 'chapter' }
+    if ($rel -match '^course/L\d+[^/]*/(README|EXERCISES|NOTES)\.md$') { return 'chapter' }
     if ($rel -match '^course/L\d+[^/]*/page_index\.git\.md$') { return 'lecture' }
     if ($rel -in @('course/PIPELINE.md', 'course/ASSETS.md', 'course/CONTRIBUTING.md')) { return 'flow' }
     if ($rel -match '^weeks/[^/]+\.md$') { return 'week' }

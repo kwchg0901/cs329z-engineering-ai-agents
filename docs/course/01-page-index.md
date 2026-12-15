@@ -14,7 +14,7 @@
 >
 > 页面图（`slides/pNNN.png`）版权归 Stanford 及课程作者，不随公开仓库分发。
 
-- 讲义：17 份｜合计 1491 页（L14 吴恩达炉边谈话、L16 SWE-bench 客座无讲义 PDF，未建目录）
+- 讲义：17 份｜合计 1491 页（L14 吴恩达炉边谈话、L16 SWE-bench 客座为纯对话、无讲义 PDF，未建底稿/讲稿，另出「讲座要点笔记」见文末）
 - 视频：19 条｜18 条 720p（单条 90–109MB）+ L19 1080p（240MB）；表里「视频」列的「有」指该讲有官方录像；L19 录像 2026-12-02 已发布，2026-12-14 归档 1080p
 - 视频取用：飞书 [03 Videos](https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc)（逐条归档，可在线预览／下载）；官方原片地址见各周文档表格。仓库与 Release 均不分发视频。
 - 逐页讲稿：17 篇已对齐（L01–L13、L15、L17、L18、L19）。2026-12-14 把 L05、L10 的视觉通道从「dHash 整帧」换成「去黑边 + 64×36 灰度余弦」后：L05 70/132 页命中（未命中的 62 页里 43 页是"会场没开 live demo 才用的备用页"，按实际使用的 89 页算覆盖率 79%）；L10 47/64 页命中（此前 30/64 全靠文本对齐，未命中的多为汇编片段与网页截图页）。L19 视觉时间轴 54/59 页命中，未命中的是封面、公告等未入镜页——未命中页的讲稿按时间顺序落在文末「无投影时段」。
@@ -82,6 +82,17 @@
 | L18 全页底稿：84 页逐页讲稿对齐 | [S8zOd2MJNoR6ORxCzsAczblJnAe](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) |
 | L19 全页底稿：59 页逐页索引（图文版） | [J1BZdsbdBo5NnFxyXRJcQGcKnof](https://my.feishu.cn/docx/J1BZdsbdBo5NnFxyXRJcQGcKnof) |
 | L19 精讲章：主动式 Agent（何时该开口） | [VQradOtzMos47dxU05Xc5LHznfb](https://my.feishu.cn/docx/VQradOtzMos47dxU05Xc5LHznfb) |
+| L14 讲座要点笔记：与吴恩达的炉边谈话（无讲义页） | [Hw9Wdt9WGog1g9xvG9FcLg6lnQg](https://my.feishu.cn/docx/Hw9Wdt9WGog1g9xvG9FcLg6lnQg) |
+| L16 讲座要点笔记：SWE-bench 客座讲座（无讲义页） | [SY5advgc8oPOFNxQNXTcvoT6ngg](https://my.feishu.cn/docx/SY5advgc8oPOFNxQNXTcvoT6ngg) |
+
+## 无讲义页的两讲（L14 / L16）
+
+这两讲是客座对话、全场无投影、无讲义 PDF，结构上无法建全页底稿与逐页讲稿；替代交付为**按主题 + 时间码整理的讲座要点笔记**（非讲稿，不做页级对齐）。
+
+| 讲 | 标题 | 仓库笔记 | 飞书镜像 | 视频 |
+| --- | --- | --- | --- | --- |
+| L14 | 与吴恩达的炉边谈话<br>Fireside Chat with Andrew Ng | [NOTES.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L14-fireside-ng/NOTES.md) | [要点笔记](https://my.feishu.cn/docx/Hw9Wdt9WGog1g9xvG9FcLg6lnQg) | 有 |
+| L16 | SWE-bench 客座讲座<br>Guest Lecture: SWE-bench | [NOTES.md](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/L16-swebench-guest/NOTES.md) | [要点笔记](https://my.feishu.cn/docx/SY5advgc8oPOFNxQNXTcvoT6ngg) | 有 |
 
 ## 说明
 
