@@ -50,11 +50,15 @@ PDF 统一落在 `_assets/pdf/` 一侧，不覆盖仓库目录。
 
 整包按日期命名，产物落在 `_assets/dist/`，已被 `.gitignore` 排除。支持三种粒度：全量、只打某一讲、单讲外加全部 PDF。打包脚本是 `scripts/tools/pack-assets.ps1`，随仓库分发。
 
+另有逐讲分包：`scripts/tools/pack-slides.ps1` 把每一讲的页图（可选连同图文版 md）单独打成 `cs329-slides-Lxx.zip`，产物在 `_assets/dist/slides/`，用于逐讲上传飞书 Drive、只取一讲；无讲义页的 L14/L16 自动跳过。
+
+从 PDF 重新拆页用 `scripts/tools/render_slides.py`（PyMuPDF，`pip install pymupdf`）：单讲 `--pdf <PDF> --out docs/course/<讲目录>`，批量 `--batch-attach-dir <附件目录>` 按 `lectureNN` 编号自动匹配本地讲目录，输出 `slides/pNNN.png`，命名与其他脚本一致。
+
 ## 发布渠道
 
 | 渠道 | 适用 | 备注 |
 | --- | --- | --- |
-| 飞书 Drive（唯一渠道） | 离线包 zip、页面图文件夹、讲义 PDF、课程视频 | 18 条视频归档在 03 Videos；L06 / L11 两个单讲包与页面图文件夹也在同一空间。分片上传临时令牌约 300 秒，批量上传一条一冷却 |
+| 飞书 Drive（唯一渠道） | 离线包 zip、逐讲页图包、页面图文件夹、讲义 PDF、课程视频 | 18 条视频归档在 03 Videos；17 讲逐讲页图包在 05 讲义页图；L06 / L11 两个单讲原始页图文件夹也在同一空间。分片上传临时令牌约 300 秒，批量上传一条一冷却 |
 | 仓库 | 只放 Markdown 与索引 | 不含任何媒体文件 |
 | Release 附件 | **不使用** | 视频与素材包都不挂 Release：版权限于个人学习，公开再分发不合适；仓库页面也不该承担素材站的体积 |
 

@@ -17,6 +17,7 @@ An archive of Stanford CS 329Z (Fall 2026): slides, videos, papers and a Chinese
 | 01 Slides 讲义 | 官网讲义 PDF 17 份（官网未提供 pptx） | https://my.feishu.cn/drive/folder/MJ56fiLAHlaIbsdt1NqcW96Gnyc |
 | 02 Readings 论文与博客 | reading list 去重后 57 篇（PDF） | https://my.feishu.cn/drive/folder/Kd8kfotVjlgzYJduUe6ciZObnyc |
 | 03 Videos 课程视频 | 官网 18 个 YouTube 视频的高清 MP4（720p，单条 90–109 MB） | https://my.feishu.cn/drive/folder/Fxy8fUzFIlxAzUddOPecHakqnOc |
+| 05 讲义页图（slides PNG） | 17 讲逐讲页图离线包 zip（页图 + 图文版 md，无讲义页的 L14/L16 不含） | https://my.feishu.cn/drive/folder/DYhIfnaIBlaoGDdX2UbcvR1YnpD |
 
 ### 课程视频的取用方式
 
@@ -60,7 +61,9 @@ cs329z-engineering-ai-agents/
 └── scripts/tools/                    随仓库分发的脚本
     ├── setup-assets.ps1              Windows 一键落位
     ├── setup-assets.sh               macOS / Linux 一键落位
-    ├── pack-assets.ps1               重新打离线包
+    ├── pack-assets.ps1               整包离线包（全部讲 + PDF + 图文 md）
+    ├── pack-slides.ps1               逐讲页图分包（每讲一个 zip）
+    ├── render_slides.py              讲义 PDF 拆页到 slides/ 目录
     ├── gen-sidebar.ps1               按 docs/ 重建侧栏
     └── verify-repo.ps1               质量门：体量/死链/blob/SHA/Release/侧栏
 ```
@@ -107,7 +110,7 @@ cs329z-engineering-ai-agents/
 整包解压是最省事的做法；包内结构镜像仓库路径，不会覆盖仓库里已跟踪的文件。仓库自带一键落位脚本：[`scripts/tools/setup-assets.ps1`](scripts/tools/setup-assets.ps1)（Windows）、[`scripts/tools/setup-assets.sh`](scripts/tools/setup-assets.sh)（macOS/Linux），只补被 `.gitignore` 排除的素材、跳过已存在项。
 
 - 包内结构、单讲取用、打包约定：见 [docs/course/ASSETS.md](docs/course/ASSETS.md)
-- 不想装包也可以从飞书单取：L06 页面图见 [飞书文件夹](https://my.feishu.cn/drive/folder/XXr0fZEcblw14wdi8YBcvsDHnwg)，L11 页面图见 [飞书文件夹](https://my.feishu.cn/drive/folder/J85cfiUnolko9mdqOguczZhwn31)，单讲离线包：[L06（12.3 MB）](https://my.feishu.cn/file/N3mYbOUAtonJSGx8YhjceTovn8f)、[L11（17.6 MB）](https://my.feishu.cn/file/WkjlbD8bToySvHxu1wzceY7Fnmh)，全部讲义 PDF 见上方「01 Slides 讲义」
+- 不想装整包也可以从飞书单取：17 讲逐讲页图离线包在 [05 讲义页图（slides PNG）](https://my.feishu.cn/drive/folder/DYhIfnaIBlaoGDdX2UbcvR1YnpD)，按讲下载对应 zip 解压即可；另有 L06、L11 两讲的原始页图文件夹（[L06](https://my.feishu.cn/drive/folder/XXr0fZEcblw14wdi8YBcvsDHnwg)、[L11](https://my.feishu.cn/drive/folder/J85cfiUnolko9mdqOguczZhwn31)），全部讲义 PDF 见上方「01 Slides 讲义」
 
 
 ## 使用约定

@@ -76,11 +76,15 @@ Write-Host "   repo: github=$GithubRepo gitee=$GiteeRepo" -ForegroundColor DarkG
 
 Write-Host "== verify-repo: $Root ==" -ForegroundColor Cyan
 
-# ---------- 1) 跟踪文件无媒体 / .py ----------
+# ---------- 1) 跟踪文件无媒体；.py 仅允许在 scripts/tools/（随仓库分发的工具） ----------
 $tracked = @(git ls-files)
-$leak = @($tracked | Where-Object { $_ -match '\.(png|jpe?g|gif|pdf|mp4|mov|zip|py)$' })
-if ($leak.Count -eq 0) { Ok "跟踪文件 $($tracked.Count) 个，无 图片/PDF/视频/压缩包/.py" }
-else { Bad "跟踪文件里混入媒体或 .py（$($leak.Count) 个）" $leak }
+$leak = @($tracked | Where-Object {
+    if ($_ -match '\.(png|jpe?g|gif|pdf|mp4|mov|zip)$') { $true }
+    elseif ($_ -match '\.py$' -and $_ -notmatch '^scripts/tools/') { $true }
+    else { $false }
+})
+if ($leak.Count -eq 0) { Ok "跟踪文件 $($tracked.Count) 个，无 图片/PDF/视频/压缩包；.py 仅在 tools/" }
+else { Bad "跟踪文件里混入媒体或私有 .py（$($leak.Count) 个）" $leak }
 
 # ---------- 2) 代码块感知的死链扫描 ----------
 $mdFiles = @($tracked | Where-Object { $_ -match '\.md$' })
