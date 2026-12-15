@@ -10,6 +10,7 @@
 凭据：仓库根 .env 里的 GITHUB_OWNER / GITHUB_PAT / GITEE_OWNER / GITEE_TOKEN（.env 已 gitignore）。
 断言：
   1) 跟踪文件无媒体与 .py
+  1b) 文件/目录名不含空格，分词只用 _ 或 -
   2) 代码块感知的相对/本地死链扫描
   2b) 内链目标必须是已跟踪文件（存在但被 gitignore/未 add → 公开侧 404）
   2c) 课时标题风格：讲稿 `# LXX 标题 · 全页底稿（N 页逐页讲稿）`、索引 `# LXX 标题`，N 须与正文页数一致
@@ -85,6 +86,14 @@ $leak = @($tracked | Where-Object {
 })
 if ($leak.Count -eq 0) { Ok "跟踪文件 $($tracked.Count) 个，无 图片/PDF/视频/压缩包；.py 仅在 tools/" }
 else { Bad "跟踪文件里混入媒体或私有 .py（$($leak.Count) 个）" $leak }
+
+# ---------- 1b) 文件名规范：不含空格，分词只用 _ 或 - ----------
+$badName = @($tracked | Where-Object {
+    ($_ -split '[/\\]') | Where-Object { $_ -match '\s' }
+})
+if ($badName.Count -eq 0) { Ok "文件名/目录名无空格，分词仅用 _ / -" }
+else { Bad "路径含空格（$($badName.Count) 个）" $badName }
+
 
 # ---------- 2) 代码块感知的死链扫描 ----------
 $mdFiles = @($tracked | Where-Object { $_ -match '\.md$' })
