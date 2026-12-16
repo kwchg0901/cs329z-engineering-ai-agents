@@ -15,9 +15,9 @@
 | --- | --- |
 | 讲义页数 | 176 |
 | 命中页 / 未命中页 | 111 / 65 |
-| 页面出现次数 | 128 |
+| 页面出现次数 | 125 |
 | 剔除的低质量命中 | 34 |
-| 无投影时段 | 30 段 / 25.6 分钟 |
+| 无投影时段 | 29 段 / 27.0 分钟 |
 
 </details>
 
@@ -42,7 +42,7 @@
 | P12 | Knowledge Check | 2 | 06:10 |
 | P13 | LMs are generative, which means | 1 | 06:45 |
 | P14 | Language Model Sampling | 0 | — |
-| P15 | class · was | 3 | 07:48 |
+| P15 | class · was | 1 | 07:48 |
 | P16 | about · to | 1 | 08:20 |
 | P17 | about · to | 2 | 08:32 |
 | P18 | about · to | 1 | 08:58 |
@@ -163,7 +163,7 @@
 | P133 | was · class | 1 | 56:38 |
 | P134 | Roofline Performance Model | 1 | 56:54 |
 | P135 | Metrics | 1 | 57:28 |
-| P136 | Speculative Decoding | 2 | 57:38 |
+| P136 | Speculative Decoding | 1 | 57:38 |
 | P137 | Speculative Decoding | 2 | 59:06 |
 | P138 | Inference Time Scaling (Test Time Scaling) | 0 | — |
 | P139 | Chain of Thought | 1 | 60:20 |
@@ -378,18 +378,6 @@
 - **本页讲解**：[07:47] and then what we can do is we can have our entire vocabulary of [07:52] all possible things that we could say next. [07:55] Uh, now, if we were saying, uh,
 - **页前语境**：[07:36] uh, from the language model. [07:39] Uh, so let me explain how we can sample from language models. [07:43] Uh, so I had this sequence of tokens, [07:45] the class was about, um,
 - **页后语境**：[07:57] that the, uh, the class was about to or as, you know, [08:01] if we trained a model specifically for that, [08:03] that would be more of like a discriminative model. [08:05] But because we say the entire vocabulary, [08:08] again, the discriminative and generative is a little bit of a fuzzy term. [08:12] But we can say we're measuring the probability of all of these things. [08:16] And so what we'll do is we will take this and we will say,
-
-**出现 2 · 14:02–14:26**（置信距离 8）
-
-- **本页讲解**：[13:58] For instance, I might have a external verifier, [14:02] so I could be trying to solve a math problem [14:05] or something like that, [14:06] and I could have some value function [14:07] that's steering me or something like that, [14:09] but that is a good question [14:11] that I kind of didn't talk about in detail, [14:13] but you can have some way of selecting which beam is best, [14:16] and you could also use the language model itself [14:19] to try to say if the probability of this sequence [14:21] when we look five tokens into the future [14:23] was actually better, but yeah, that's a good question.
-- **页前语境**：[13:42] I think that'd be fine. [13:45] In this context, how could you possibly discriminate [13:47] between means and means range? [13:49] Because in a traditional search context, [13:51] it's a particular way to get to, [13:52] but here, you can't really compare it, right? [13:54] With conditional probability. [13:55] Yeah, so it could be dependent on your tasks.
-- **页后语境**：[14:28] or does it work? [14:30] Not typically. [14:32] Yeah, it's typically something you set afterwards. [14:35] You train with a certain temperature. [14:37] You don't use temperature in training at all. [14:38] But yeah, you use temperature for RL, actually,
-
-**出现 3 · 14:40–15:00**（置信距离 8）
-
-- **本页讲解**：[14:38] But yeah, you use temperature for RL, actually, [14:43] because you have to inference the model. [14:45] And so you'll produce, you'll use a certain temperature [14:48] when you're doing RL for a model. [14:50] But it's not usually something that you learn, [14:55] because I guess there isn't a gradient signal for that [14:57] since we're using it for inference primarily.
-- **页前语境**：[14:23] was actually better, but yeah, that's a good question. [14:28] or does it work? [14:30] Not typically. [14:32] Yeah, it's typically something you set afterwards. [14:35] You train with a certain temperature. [14:37] You don't use temperature in training at all.
-- **页后语境**：[15:01] When you're talking about sampling in this class, [15:03] are we referring to that it's usability and ROHF, [15:08] or your training, or inference? [15:11] Sampling is important in every aspect of the language model, [15:14] because it's going to be used for generating [15:17] text from the language model, which obviously the agent needs [15:19] to be able to generate text.
 
 ### P16 — about · to
 
@@ -1681,12 +1669,6 @@
 - **页前语境**：（无）
 - **页后语境**：[58:15] There's different tricks that you can use to try to get [58:18] more efficiency out of things. [58:19] But this is all sort of this philosophy I have of [58:23] We're peeling it back, because if you want to make things faster, [58:25] maybe you can use speculative decoding, for instance. [58:28] And that's a tool. [58:28] Yeah? [58:29] Should it be the work of the strong model? [58:33] Exactly. [58:34] So what we do is we run it the same way,
 
-**出现 2 · 58:41–59:06**（文本对齐）
-
-- **本页讲解**：[58:38] And then we'll see, depending on our decoding strategy, [58:41] let's say we were using greedy decoding, where [58:44] the most probable next, the thing that we always pick [58:50] is the thing that was most likely to be generated, [58:53] then we would check for all of these [58:54] was that actually the thing that would have been most likely [58:56] to be generated in that position? [58:59] And then you could reject. [59:01] If I rejected it at the A spot instead of there, [59:05] then I would have gone back to the draft model
-- **页前语境**：[58:19] But this is all sort of this philosophy I have of [58:23] We're peeling it back, because if you want to make things faster, [58:25] maybe you can use speculative decoding, for instance. [58:28] And that's a tool. [58:28] Yeah? [58:29] Should it be the work of the strong model? [58:33] Exactly. [58:34] So what we do is we run it the same way, [58:36] and we get the log props for each of these things.
-- **页后语境**：（无）
-
 ### P137 — Speculative Decoding
 
 页面图：`slides/p137.png`（本地）｜飞书图文版 P137
@@ -1696,13 +1678,13 @@
 **出现 1 · 59:06–59:24**（文本对齐）
 
 - **本页讲解**：[59:05] then I would have gone back to the draft model [59:06] and continued from there instead of. [59:08] So this is how we can speed things up, [59:11] because we reject it at a certain point in the decoding, [59:15] if that makes sense. [59:17] Any other questions? [59:20] Cool. [59:20] So speculative decoding, it leads to nice results here. [59:24] We can see that changing the number of draft tokens, which
-- **页前语境**：（无）
+- **页前语境**：[58:44] the most probable next, the thing that we always pick [58:50] is the thing that was most likely to be generated, [58:53] then we would check for all of these [58:54] was that actually the thing that would have been most likely [58:56] to be generated in that position? [58:59] And then you could reject. [59:01] If I rejected it at the A spot instead of there,
 - **页后语境**：[59:27] is how many things we generate with that smaller model, [59:30] allows us to improve the sampling time. [59:34] And we can see the acceptance rate between human eval [59:38] confusingly is a coding benchmark, [59:40] and xsum is a summarization benchmark. [59:43] So you can see that some domains are [59:44] more predictable because we actually accept more code
 
 **出现 2 · 59:22–59:52**（置信距离 6）
 
 - **本页讲解**：[59:20] So speculative decoding, it leads to nice results here. [59:24] We can see that changing the number of draft tokens, which [59:27] is how many things we generate with that smaller model, [59:30] allows us to improve the sampling time. [59:34] And we can see the acceptance rate between human eval [59:38] confusingly is a coding benchmark, [59:40] and xsum is a summarization benchmark. [59:43] So you can see that some domains are [59:44] more predictable because we actually accept more code [59:47] than we do like summarizations, [59:49] because maybe code is actually a more compressible and easy
-- **页前语境**：[59:05] then I would have gone back to the draft model [59:06] and continued from there instead of. [59:08] So this is how we can speed things up, [59:11] because we reject it at a certain point in the decoding, [59:15] if that makes sense. [59:17] Any other questions? [59:20] Cool.
+- **页前语境**：[59:01] If I rejected it at the A spot instead of there, [59:05] then I would have gone back to the draft model [59:06] and continued from there instead of. [59:08] So this is how we can speed things up, [59:11] because we reject it at a certain point in the decoding, [59:15] if that makes sense. [59:17] Any other questions? [59:20] Cool.
 - **页后语境**：[59:52] to model thing. [59:55] So the last inference thing I want to talk about is inference [59:58] time scaling or test time scaling. [60:00] yelling. [60:00] and now we're getting back to reasoning models which was brought up earlier. [60:03] So the first thing is chain of thought prompting. [60:06] Uh, so this is kind of a class- it feels classic to me at this point technique, [60:11] where basically, uh, [60:12] you have your prompt and you want the model to reason about generating an answer.
 
 ### P138 — Inference Time Scaling (Test Time Scaling)
@@ -2185,13 +2167,9 @@
 
 [07:55] Uh, now, if we were saying, uh, [07:57] that the, uh, the class was about to or as, you know, [08:01] if we trained a model specifically for that, [08:03] that would be more of like a discriminative model. [08:05] But because we say the entire vocabulary, [08:08] again, the discriminative and generative is a little bit of a fuzzy term. [08:12] But we can say we're measuring the probability of all of these things. [08:16] And so what we'll do is we will take this and we will say, [08:19] what is the probability of two given the class was about?
 
-### 12:00–14:02（2.0 分钟）
+### 12:00–15:56（3.9 分钟）
 
-[12:00] Specifically, you're using that to divide the probability. [12:05] So it's not extremely interpretable. [12:08] To say a temperature of 5 means you'll see this. [12:14] But basically, it's just a scaling factor. [12:16] So you can kind of see that how we had NAP was very, very spiky here. [12:21] But as we divide and spread out the probability mass, it becomes lower. [12:25] So it's just basically a factor that we are dividing the probabilities by. [12:29] and it allows us to smooth out the distribution. [12:33] Yes. [12:34] If you can confirm those over all possible [12:38] to prove that we have stored English language every time. [12:41] Yes, so this is your vocabulary size. [12:44] And so I kind of glossed over tokenization, [12:47] but basically I, and I called it kind of words, [12:50] but what we actually do is split language [12:53] into like these small chunks and those are tokens. [12:56] And so you might have a tokenize, [12:57] So you might have a vocabulary of like 128,000 possible things. [13:02] And that's what we're doing the probability over. [13:04] So it is this fixed set of things. …（另有 25 句）
-
-### 15:00–15:56（0.9 分钟）
-
-[15:01] When you're talking about sampling in this class, [15:03] are we referring to that it's usability and ROHF, [15:08] or your training, or inference? [15:11] Sampling is important in every aspect of the language model, [15:14] because it's going to be used for generating [15:17] text from the language model, which obviously the agent needs [15:19] to be able to generate text. [15:21] We will use it for RL, because you generate rollouts. [15:24] So yeah, we'll use it. [15:26] Any time you use a language model, we have to, [15:28] in the context of this class, we'll be sampling from it. [15:31] Yeah. Cool. Uh, maybe if there's one more question I'll take it and then I think I should move on. Yeah. [15:37] Uh, but currently the model will sink or do some reasoning first before answering a question. [15:44] So, I wonder if the temperature still recorded? [15:47] Uh, good question about reasoning. So we're gonna actually cover reasoning models in a bit. [15:51] Uh, but yeah, so it actually, um, it does affect the reasoning as well. [15:56] But, um, I think it's, uh, yeah, another one of the design decisions is like tuning the temperature for a reasoning model too.
+[12:00] Specifically, you're using that to divide the probability. [12:05] So it's not extremely interpretable. [12:08] To say a temperature of 5 means you'll see this. [12:14] But basically, it's just a scaling factor. [12:16] So you can kind of see that how we had NAP was very, very spiky here. [12:21] But as we divide and spread out the probability mass, it becomes lower. [12:25] So it's just basically a factor that we are dividing the probabilities by. [12:29] and it allows us to smooth out the distribution. [12:33] Yes. [12:34] If you can confirm those over all possible [12:38] to prove that we have stored English language every time. [12:41] Yes, so this is your vocabulary size. [12:44] And so I kind of glossed over tokenization, [12:47] but basically I, and I called it kind of words, [12:50] but what we actually do is split language [12:53] into like these small chunks and those are tokens. [12:56] And so you might have a tokenize, [12:57] So you might have a vocabulary of like 128,000 possible things. [13:02] And that's what we're doing the probability over. [13:04] So it is this fixed set of things. …（另有 65 句）
 
 ### 17:14–17:34（0.3 分钟）
 
@@ -2261,9 +2239,9 @@
 
 [54:20] to get the data there. [54:21] So if I need to pulse my KV cache from a different part of [54:30] memory and stuff, like this is how much it takes to move the data onto the GPU. [54:35] And so when we have fewer gigabytes per second getting to the GPU than it can actually process, [54:44] we are bound by memory and it's about how much time it takes to actually transfer the [54:50] memory into the GPU.
 
-### 58:14–58:41（0.4 分钟）
+### 58:14–59:06（0.9 分钟）
 
-[58:14] And so this is one of these ways. [58:15] There's different tricks that you can use to try to get [58:18] more efficiency out of things. [58:19] But this is all sort of this philosophy I have of [58:23] We're peeling it back, because if you want to make things faster, [58:25] maybe you can use speculative decoding, for instance. [58:28] And that's a tool. [58:28] Yeah? [58:29] Should it be the work of the strong model? [58:33] Exactly. [58:34] So what we do is we run it the same way, [58:36] and we get the log props for each of these things. [58:38] And then we'll see, depending on our decoding strategy,
+[58:14] And so this is one of these ways. [58:15] There's different tricks that you can use to try to get [58:18] more efficiency out of things. [58:19] But this is all sort of this philosophy I have of [58:23] We're peeling it back, because if you want to make things faster, [58:25] maybe you can use speculative decoding, for instance. [58:28] And that's a tool. [58:28] Yeah? [58:29] Should it be the work of the strong model? [58:33] Exactly. [58:34] So what we do is we run it the same way, [58:36] and we get the log props for each of these things. [58:38] And then we'll see, depending on our decoding strategy, [58:41] let's say we were using greedy decoding, where [58:44] the most probable next, the thing that we always pick [58:50] is the thing that was most likely to be generated, [58:53] then we would check for all of these [58:54] was that actually the thing that would have been most likely [58:56] to be generated in that position? [58:59] And then you could reject. …（另有 2 句）
 
 ### 59:52–60:20（0.5 分钟）
 
