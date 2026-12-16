@@ -14,10 +14,10 @@
 | 指标 | 值 |
 | --- | --- |
 | 讲义页数 | 176 |
-| 命中页 / 未命中页 | 113 / 63 |
-| 页面出现次数 | 130 |
-| 剔除的低质量命中 | 35 |
-| 无投影时段 | 30 段 / 25.5 分钟 |
+| 命中页 / 未命中页 | 111 / 65 |
+| 页面出现次数 | 128 |
+| 剔除的低质量命中 | 34 |
+| 无投影时段 | 30 段 / 25.6 分钟 |
 
 </details>
 
@@ -90,7 +90,7 @@
 | P60 | was · class | 0 | — |
 | P61 | Attention vs Recurrence | 2 | 28:40 |
 | P62 | Transformers were better and cheaper | 1 | 29:46 |
-| P63 | Linear Attention | 1 | 00:40 |
+| P63 | Linear Attention | 0 | — |
 | P64 | )= · The | 2 | 30:16 |
 | P65 | )= · The | 0 | — |
 | P66 | The · … | 2 | 30:30 |
@@ -187,7 +187,7 @@
 | P157 | Constrain the Model: Classifiers | 1 | 67:58 |
 | P158 | Constrain the Model: System One Models | 1 | 68:48 |
 | P159 | Example: Tool Calling | 2 | 69:38 |
-| P160 | Context Engineering | 1 | 07:42 |
+| P160 | Context Engineering | 0 | — |
 | P161 | effective-context-engineering-for-ai-agents | 1 | 70:48 |
 | P162 | What goes in the context of an agent? | 1 | 71:00 |
 | P163 | Why not just put everything? Context Rot | 1 | 71:34 |
@@ -219,7 +219,7 @@
 
 - **本页讲解**：[00:29] because I'm learning here too and I'd appreciate your feedback afterwards too. [00:33] Great. Okay. [00:35] So today we're talking about large language models, [00:37] which I'm sure you're all aware of what a large language model is,
 - **页前语境**：[00:11] I'm Michael, I'm another one of the instructors. [00:14] I'm super excited to give this lecture because a little bit of inside lore. [00:18] This is the first time I've prepared a lecture and given it. [00:21] So, I am really excited to share it with you all, [00:24] but if there's anything at all that's confusing, [00:26] please stop me, let me know, raise your hand,
-- **页后语境**：（无）
+- **页后语境**：[00:41] but language models have a lot of depth to them. [00:43] So we're going to talk about what I consider it to be the large language model stack. [00:47] There's three layers here, [00:49] but this is arbitrary, [00:50] this is my own little creation here. [00:52] So I'd say there's these three levels, [00:55] LLM engineering, LLM adaptation where you swap it to work in [00:59] your setting and then applications you build on top of large language models.
 
 ### P02 — LLM
 
@@ -357,7 +357,7 @@
 
 - **本页讲解**：[06:45] uh, the definition of generative means that any, [06:48] um, you can basically model the probability of any, [06:52] um, uh, input here. [06:54] And so because the tokens, [06:56] we are deciding between the tokens, [06:58] which is why it's a little bit fuzzy that it's a- you could think of it as a discriminative model. [07:02] But because we can model any token sequence and find the probability of it, [07:05] given a token sequence, [07:06] we can just say, what's the probability of this token sequence? [07:08] So we're not necessarily saying like, [07:10] what is the difference between this token and this token? [07:13] We're just modeling the probability of the token sequence. …（另有 8 句）
 - **页前语境**：（无）
-- **页后语境**：[07:39] Uh, so let me explain how we can sample from language models.
+- **页后语境**：[07:39] Uh, so let me explain how we can sample from language models. [07:43] Uh, so I had this sequence of tokens, [07:45] the class was about, um, [07:47] and then what we can do is we can have our entire vocabulary of
 
 ### P14 — Language Model Sampling
 
@@ -376,7 +376,7 @@
 **出现 1 · 07:48–07:56**（置信距离 8）
 
 - **本页讲解**：[07:47] and then what we can do is we can have our entire vocabulary of [07:52] all possible things that we could say next. [07:55] Uh, now, if we were saying, uh,
-- **页前语境**：（无）
+- **页前语境**：[07:36] uh, from the language model. [07:39] Uh, so let me explain how we can sample from language models. [07:43] Uh, so I had this sequence of tokens, [07:45] the class was about, um,
 - **页后语境**：[07:57] that the, uh, the class was about to or as, you know, [08:01] if we trained a model specifically for that, [08:03] that would be more of like a discriminative model. [08:05] But because we say the entire vocabulary, [08:08] again, the discriminative and generative is a little bit of a fuzzy term. [08:12] But we can say we're measuring the probability of all of these things. [08:16] And so what we'll do is we will take this and we will say,
 
 **出现 2 · 14:02–14:26**（置信距离 8）
@@ -903,11 +903,7 @@
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Linear Attention Figure Credit: DeltaNet Explained (Part III) |  Songlin Yang
 
-**出现 1 · 00:40–00:46**（置信距离 8）
-
-- **本页讲解**：[00:37] which I'm sure you're all aware of what a large language model is, [00:41] but language models have a lot of depth to them. [00:43] So we're going to talk about what I consider it to be the large language model stack.
-- **页前语境**：（无）
-- **页后语境**：[00:47] There's three layers here, [00:49] but this is arbitrary, [00:50] this is my own little creation here. [00:52] So I'd say there's these three levels, [00:55] LLM engineering, LLM adaptation where you swap it to work in [00:59] your setting and then applications you build on top of large language models. [01:03] And so what does this actually contain? [01:06] Well, LLM engineering is all of these things
+- 视频中**未稳定命中**该页，讲义文字（节选）：CS329Z: Engineering AI Agents Linear Attention Figure Credit: DeltaNet Explained (Part III) |  Songlin Yang
 
 ### P64 — )= · The
 
@@ -1979,11 +1975,7 @@
 
 > 讲义文字（节选）：CS329Z: Engineering AI Agents Context Engineering
 
-**出现 1 · 07:42–07:48**（置信距离 3）
-
-- **本页讲解**：[07:39] Uh, so let me explain how we can sample from language models. [07:43] Uh, so I had this sequence of tokens, [07:45] the class was about, um, [07:47] and then what we can do is we can have our entire vocabulary of
-- **页前语境**：[07:36] uh, from the language model.
-- **页后语境**：（无）
+- 视频中**未稳定命中**该页，讲义文字（节选）：CS329Z: Engineering AI Agents Context Engineering
 
 ### P161 — effective-context-engineering-for-ai-agents
 
@@ -2177,9 +2169,9 @@
 
 [00:05] So, first of all, welcome to the second lecture of CS329Z, Engineering AI Agents. [00:11] I'm Michael, I'm another one of the instructors. [00:14] I'm super excited to give this lecture because a little bit of inside lore. [00:18] This is the first time I've prepared a lecture and given it. [00:21] So, I am really excited to share it with you all, [00:24] but if there's anything at all that's confusing, [00:26] please stop me, let me know, raise your hand, [00:29] because I'm learning here too and I'd appreciate your feedback afterwards too.
 
-### 00:46–02:10（1.4 分钟）
+### 00:40–02:10（1.5 分钟）
 
-[00:43] So we're going to talk about what I consider it to be the large language model stack. [00:47] There's three layers here, [00:49] but this is arbitrary, [00:50] this is my own little creation here. [00:52] So I'd say there's these three levels, [00:55] LLM engineering, LLM adaptation where you swap it to work in [00:59] your setting and then applications you build on top of large language models. [01:03] And so what does this actually contain? [01:06] Well, LLM engineering is all of these things [01:08] that you're seeing here. [01:09] How do you set up distributed compute to train [01:11] models on massive clusters? [01:12] How do you write GPU kernels that can efficiently [01:15] do all of the matrix multiplications [01:17] that we need to process text? [01:20] You have architecture, scaling laws, post-training. [01:23] Then on the LLM adaptation layer, [01:26] this is about adapting LLMs to work [01:28] in your context and your situation. [01:30] So we have things like fine tuning, distillation, …（另有 13 句）
+[00:37] which I'm sure you're all aware of what a large language model is, [00:41] but language models have a lot of depth to them. [00:43] So we're going to talk about what I consider it to be the large language model stack. [00:47] There's three layers here, [00:49] but this is arbitrary, [00:50] this is my own little creation here. [00:52] So I'd say there's these three levels, [00:55] LLM engineering, LLM adaptation where you swap it to work in [00:59] your setting and then applications you build on top of large language models. [01:03] And so what does this actually contain? [01:06] Well, LLM engineering is all of these things [01:08] that you're seeing here. [01:09] How do you set up distributed compute to train [01:11] models on massive clusters? [01:12] How do you write GPU kernels that can efficiently [01:15] do all of the matrix multiplications [01:17] that we need to process text? [01:20] You have architecture, scaling laws, post-training. [01:23] Then on the LLM adaptation layer, [01:26] this is about adapting LLMs to work …（另有 15 句）
 
 ### 03:16–03:38（0.4 分钟）
 

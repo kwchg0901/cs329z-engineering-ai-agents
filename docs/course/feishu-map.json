@@ -208,56 +208,56 @@
     "url": "https://my.feishu.cn/docx/TRTQdGEtCo34HuxzStMcZD6en3e",
     "document_id": "TRTQdGEtCo34HuxzStMcZD6en3e",
     "source": "L02-llms-for-builders/README.images.md",
-    "synced_at": "2026-12-15 17:42"
+    "synced_at": "2026-12-16 08:48"
   },
   "L03-chapter": {
     "title": "L03 精讲章：检索增强生成（RAG）",
     "url": "https://my.feishu.cn/docx/DS41d66vMoZSmZxUMVHc43nqnbf",
     "document_id": "DS41d66vMoZSmZxUMVHc43nqnbf",
     "source": "L03-rag/README.images.md",
-    "synced_at": "2026-12-15 17:44"
+    "synced_at": "2026-12-16 08:47"
   },
   "L04-chapter": {
     "title": "L04 精讲章：工具调用（Tool Use & Function Calling）",
     "url": "https://my.feishu.cn/docx/XEDXdUU1HomMpNxsa3BcLmIon9b",
     "document_id": "XEDXdUU1HomMpNxsa3BcLmIon9b",
     "source": "L04-tool-use/README.images.md",
-    "synced_at": "2026-12-15 17:47"
+    "synced_at": "2026-12-16 08:49"
   },
   "L05-chapter": {
     "title": "L05 精讲章：框架与编排（Frameworks & Orchestration）",
     "url": "https://my.feishu.cn/docx/Myh8dZAg4ovNpYxC2rschIuLnAg",
     "document_id": "Myh8dZAg4ovNpYxC2rschIuLnAg",
     "source": "L05-frameworks/README.images.md",
-    "synced_at": "2026-12-15 17:48"
+    "synced_at": "2026-12-16 08:50"
   },
   "L10-chapter": {
     "title": "L10 精讲章：Terminal-Bench 与 Harbor（Agent 评测怎么搭）",
     "url": "https://my.feishu.cn/docx/FyuBdLXTio4dxnxuUr4cndBonCd",
     "document_id": "FyuBdLXTio4dxnxuUr4cndBonCd",
     "source": "L10-terminal-bench/README.images.md",
-    "synced_at": "2026-12-15 17:52"
+    "synced_at": "2026-12-16 08:53"
   },
   "L12-chapter": {
     "title": "L12 精讲章：数据选择与质量（任务、轨迹与留什么的取舍）",
     "url": "https://my.feishu.cn/docx/AXDIdMLwZovHiYxHiPkcWi1Fnpd",
     "document_id": "AXDIdMLwZovHiYxHiPkcWi1Fnpd",
     "source": "L12-data-selection/README.images.md",
-    "synced_at": "2026-12-15 17:53"
+    "synced_at": "2026-12-16 08:54"
   },
   "L09-chapter": {
     "title": "L09 精讲章：优化（上下文、权重与 agent 自优化）",
     "url": "https://my.feishu.cn/docx/WU8ld1jgposPvlx7dutcm0z0nHc",
     "document_id": "WU8ld1jgposPvlx7dutcm0z0nHc",
     "source": "L09-optimization/README.images.md",
-    "synced_at": "2026-12-15 17:50"
+    "synced_at": "2026-12-16 08:52"
   },
   "L15-chapter": {
     "title": "L15 精讲章：判分（判官选择、偏见与 pass^k）",
     "url": "https://my.feishu.cn/docx/ESwbdujU0oOWZ4xrGN3cPakZnMc",
     "document_id": "ESwbdujU0oOWZ4xrGN3cPakZnMc",
     "source": "L15-llm-as-judge/README.images.md",
-    "synced_at": "2026-12-15 17:54"
+    "synced_at": "2026-12-16 08:55"
   },
   "L17-chapter": {
     "title": "L17 精讲章：安全（事故、注入与防线）",
@@ -292,7 +292,7 @@
     "url": "https://my.feishu.cn/docx/N8oOdFkw2oqRbXxZr3CcZ9amnY8",
     "document_id": "N8oOdFkw2oqRbXxZr3CcZ9amnY8",
     "source": "L02-llms-for-builders/page_speech.md",
-    "synced_at": "2026-12-11 18:43"
+    "synced_at": "2026-12-16 09:03"
   },
   "L03-page-speech": {
     "title": "L03 全页底稿：63 页逐页讲稿对齐",

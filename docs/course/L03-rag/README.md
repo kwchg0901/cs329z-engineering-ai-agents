@@ -327,7 +327,7 @@ Agentic RAG：检索是回路动作——查不查、查什么、够不够；Sel
 | p.045–048 | 指标 / DPR 胜 BM25 | 56:22–60:02 |
 | p.049–054 | Hybrid/RRF、Cross-encoder、ColBERT | 60:48–67:28 |
 | p.056–061 | Self-RAG / CRAG / Search-R1 | 68:56–73:04 |
-| p.063 | RAG 问题清单 | 待回填 |
+| p.063 | RAG 问题清单 | 74:46 |
 
 ---
 
