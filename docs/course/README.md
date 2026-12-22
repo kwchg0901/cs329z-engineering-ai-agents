@@ -145,7 +145,7 @@ flowchart TB
 | 17 篇精讲章 | 十七份 `README.md` + 十七份习题册（`EXERCISES.md`） | 见上表 | 见上表 | 见上表 |
 | `L*/page_speech.git.md` | 十七讲逐页讲稿（文字版），每页：图位 + 原文 + 原话 + 出现时段 | 见[总索引](01-page-index.md) | 见上表（本机不入库） | 见下 |
 
-逐页讲稿飞书正本：[L01](https://my.feishu.cn/docx/IPkzdqLs6oFo0bxg3TncHxULnJg) · [L02](https://my.feishu.cn/docx/N8oOdFkw2oqRbXxZr3CcZ9amnY8) · [L03](https://my.feishu.cn/docx/BdVfdMMBSoQJ4UxFLxSczVC6nJh) · [L04](https://my.feishu.cn/docx/Ar57dvt4joRcDgxzOM7cOcAvn8b) · [L05](https://my.feishu.cn/docx/KqJkdG8cpoXnUbxbtgMcifN1nRc) · [L06](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) · [L07](https://my.feishu.cn/docx/YhF4dYGfBoWbkOxA1TOc4BLynNe) · [L08](https://my.feishu.cn/docx/Y1EndueghoCT5GxG8Zhc0CGynnh) · [L09](https://my.feishu.cn/docx/O9a4df2FdoBn9jxjqa2cJhK9nNe) · [L10](https://my.feishu.cn/docx/EUFDdc1xVox6Pzxpdk5ckh7gnxh) · [L11](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) · [L12](https://my.feishu.cn/docx/KyVQdWaACojNyMx1noLcZPjVnSe) · [L13](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) · [L18](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) · [L15](https://my.feishu.cn/docx/EKIqdx7uMovBVLxoudVc47Icnoh) · [L17](https://my.feishu.cn/docx/J8a5dWOv5oJp99xoM6QcPsBinTc)。14 讲全页底稿索引的逐讲飞书链接齐全，见 [飞书总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)。
+逐页讲稿飞书正本：[L01](https://my.feishu.cn/docx/IPkzdqLs6oFo0bxg3TncHxULnJg) · [L02](https://my.feishu.cn/docx/N8oOdFkw2oqRbXxZr3CcZ9amnY8) · [L03](https://my.feishu.cn/docx/BdVfdMMBSoQJ4UxFLxSczVC6nJh) · [L04](https://my.feishu.cn/docx/Ar57dvt4joRcDgxzOM7cOcAvn8b) · [L05](https://my.feishu.cn/docx/KqJkdG8cpoXnUbxbtgMcifN1nRc) · [L06](https://my.feishu.cn/docx/MxMedwAZuogjyRxLCiGcBAren5e) · [L07](https://my.feishu.cn/docx/YhF4dYGfBoWbkOxA1TOc4BLynNe) · [L08](https://my.feishu.cn/docx/Y1EndueghoCT5GxG8Zhc0CGynnh) · [L09](https://my.feishu.cn/docx/O9a4df2FdoBn9jxjqa2cJhK9nNe) · [L10](https://my.feishu.cn/docx/EUFDdc1xVox6Pzxpdk5ckh7gnxh) · [L11](https://my.feishu.cn/docx/Cb3JdrdCZomeyBxJWRgcTcI3nVh) · [L12](https://my.feishu.cn/docx/KyVQdWaACojNyMx1noLcZPjVnSe) · [L13](https://my.feishu.cn/docx/I24rd2zOCoreLJxZCmwcmHMIneh) · [L18](https://my.feishu.cn/docx/S8zOd2MJNoR6ORxCzsAczblJnAe) · [L15](https://my.feishu.cn/docx/EKIqdx7uMovBVLxoudVc47Icnoh) · [L17](https://my.feishu.cn/docx/J8a5dWOv5oJp99xoM6QcPsBinTc)。17 讲全页底稿索引的逐讲飞书链接齐全，见 [飞书总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe)。
 
 ## 素材
 
@@ -176,7 +176,7 @@ flowchart TB
 
 
 
-* 链接分轨：仓库列写 **GitHub blob 绝对地址**（`README.md` / `EXERCISES.md` / `page_index.git.md` / `page_speech.git.md`）；飞书镜像列写 **飞书 docx URL**；素材（PDF / 视频 / 页图包）链飞书 Drive。规则底稿见 `.zcode/rules/cs329z-link-routing.md`。
+* 链接分轨：仓库列写 **GitHub blob 绝对地址**（`README.md` / `EXERCISES.md` / `page_index.git.md` / `page_speech.git.md`）；飞书镜像列写 **飞书 docx URL**；素材（PDF / 视频 / 页图包）链飞书 Drive。规则底稿沉淀在项目五层体系 rules（`cs329z-link-routing`）。
 
 * 站内相对 `*.md` 路径只有在 `feishu-map.json` 有映射时才能写进表格：同步第二遍会改写成飞书 URL；未映射的相对链接在飞书侧会被剥成纯文本、撑破表格。没有飞书镜像的文件（习题册等）直接写 GitHub 绝对地址。
 
