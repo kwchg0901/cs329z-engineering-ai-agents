@@ -99,7 +99,7 @@ cs329z-engineering-ai-agents/
 | 00 改造方案 | [00 课程改造方案](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc) | [00-blueprint.md](docs/course/00-blueprint.md) |
 | 01 全页底稿索引 | [全页底稿总索引](https://my.feishu.cn/docx/BSbEdOp4KoueWpx7ig3c4L6cnpe) | [01-page-index.md](docs/course/01-page-index.md) |
 
-逐讲入口不在这张表里复述：**17 讲全页底稿（L01–L19，L14/L16 无讲义 PDF）**；其中 **14 讲另有精讲章与习题册**，**L06 / L07 / L08 / L11 / L13 / L18** 六讲同时含逐页讲稿，全部在 [总索引](docs/course/01-page-index.md) 一表列全（17 份讲义 / 1491 页）。
+逐讲入口不在这张表里复述：**17 讲全页底稿（L01–L19，L14/L16 无讲义 PDF）**；其中 **17 讲（L01–L13、L15、L17、L18、L19）配精讲章与习题册**，并完成逐页讲稿对齐，全部在 [总索引](docs/course/01-page-index.md) 一表列全（17 份讲义 / 1491 页）。
 
 图片与整页讲义不在仓库里：页面图、PDF、视频统一走离线包与飞书，见下方「课程资料离线包」。仓库里的 Markdown 只保留图文结构，页面图按需取。
 

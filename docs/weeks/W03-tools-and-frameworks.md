@@ -82,6 +82,9 @@
 
 ## 本周节点
 
+> **作业提示**：HW1 本周发布：从零手搓 agent harness——不用框架，只给 chat-completion 接口与自写代码；先在企业邮件档案上做分级、摘要、手写 BM25 检索与多跳问答，再长成带工具、终端、记忆与人机审批的完整系统。
+
+
 | 事项 | 日期 | 时间（太平洋时间） |
 | --- | --- | --- |
 | [HW1 Released](https://github.com/cs329z/assignment1-harness) | Mon Oct 5 | — |

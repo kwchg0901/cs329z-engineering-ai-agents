@@ -33,6 +33,9 @@
 
 ## 本周节点
 
+> **作业提示**：HW2 任务提交截止（感恩节假期内）；互评在下一周进行。
+
+
 | 事项 | 日期 | 时间（太平洋时间） |
 | --- | --- | --- |
 | HW2 Task Submission Due (during Thanksgiving Break) | Mon Nov 23 | 11:59 p.m. |

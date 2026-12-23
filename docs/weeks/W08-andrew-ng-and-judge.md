@@ -78,6 +78,9 @@
 
 ## 本周节点
 
+> **作业提示**：论文视频截止：录制 10–15 分钟自选 agent 论文精讲。
+
+
 | 事项 | 日期 | 时间（太平洋时间） |
 | --- | --- | --- |
 | [Paper Video Due (10–15 min)](https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf) | Fri Nov 13 | 11:59 p.m. |

@@ -6,7 +6,7 @@
 
 **入口**：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md)
 
-> 框架定位：本文件是**逐讲台账**（每讲页数 / 底稿 / 精讲 / 讲稿 / 视频状态）；写作规范与验收口径见[改造蓝图](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc)，学习者入口见[仓库总目录](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/README.md)，对外课程全貌见[白皮书](https://my.feishu.cn/docx/GFDFdx7TLoZ3Krxoj7FcTfGenkf)。
+> 框架定位：本文件是**逐讲台账**（每讲页数 / 底稿 / 精讲 / 讲稿 / 视频状态）；写作规范与验收口径见[改造蓝图](https://my.feishu.cn/docx/QGEWdoDEjon6erxKkL0c689nnXc)，学习者入口见[仓库总目录](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/README.md)，对外课程全貌见[白皮书](https://my.feishu.cn/docx/GFDFdx7TLoZ3Krxoj7FcTfGenkf)。
 
 > 每一讲对应一份**全页底稿**：PDF 的每一页都有标题、文字节选和批注位。
 >

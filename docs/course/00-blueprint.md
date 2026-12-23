@@ -6,7 +6,7 @@
 >
 > 定位：不是翻译课，是给“学过 LLM 基础、动手写过一两个 demo”的中文学习者，补上工程判断力。
 
-> 框架定位：本文件是**课程开发蓝图**（怎么造、规范与验收）；对外课程全貌见[白皮书](../00-whitepaper.md)，学习者入口见[仓库总目录](../README.md)，逐讲页数与完成度台账见[底稿总索引](01-page-index.md)。
+> 框架定位：本文件是**课程开发蓝图**（怎么造、规范与验收）；对外课程全貌见[白皮书](../00-whitepaper.md)，学习者入口见[仓库总目录](../course/README.md)，逐讲页数与完成度台账见[底稿总索引](01-page-index.md)。
 
 ## 一、要解决的真问题
 
@@ -28,7 +28,7 @@
 | 文档 | 本地 md | 飞书正本 | 定位与读者 |
 | --- | --- | --- | --- |
 | 白皮书 | `docs/00-whitepaper.md` | GFDFdx7TLoZ3Krxoj7FcTfGenkf | 对外方向门面：课程全貌、全季课表、关键节点、资料存档、目标 vs 现状进度；由 `scripts/sync.py` 模板生成，禁止手改 md |
-| 仓库总目录 | `docs/README.md` | （仓库首页，不进飞书） | 学习者入口：先修→主干的学习路径、交付物分层、讲次完成度 |
+| 仓库总目录 | `docs/course/README.md` | KLGZdrQRboNixxxoSZ8c3p5fn2m | 学习者入口：先修→主干的学习路径、交付物分层、讲次完成度 |
 | 改造蓝图（本文） | `docs/course/00-blueprint.md` | QGEWdoDEjon6erxKkL0c689nnXc | 课程开发规范：受众、单章模板、练习体系、交付物口径、验收标准 |
 | 底稿总索引 | `docs/course/01-page-index.md` | BSbEdOp4KoueWpx7ig3c4L6cnpe | 逐讲完成度台账：页数、底稿/精讲/讲稿/视频状态，逐讲挂入口 |
 
@@ -47,7 +47,7 @@
 | 次受众 | 刚入门 agent、能跑通框架 demo 的学习者 | 先修速通 + 每讲的最小实现 + 练习阶梯 |
 | 进阶受众 | 已做过 agent 产品、想补评测与安全 | 评测设计、judge 偏差、编码/主动 agent 的失败模式 |
 
-先修要求写死三条：Python 基础；知道 token、embedding、tool call 是什么；能读懂英文技术博客（课程保留英文术语）。
+先修要求写死三条：Python 基础；知道 token、embedding、tool call 是什么；能读懂英文技术博客（课程保留英文术语）。源课官方先修为 CS224N / CS224U / CS224V / CS336 或同等 NLP 背景（见官网 Logistics）；中文改编课在速通段补足缺失的 NLP 术语。
 
 ## 三、课程地图：L05 之后为核心
 

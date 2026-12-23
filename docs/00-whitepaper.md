@@ -6,7 +6,7 @@
 
 > 代码仓库：[GitHub](https://github.com/kwchg0901/cs329z-engineering-ai-agents) ｜ [Gitee](https://gitee.com/chg0901/cs329z-engineering-ai-agents)
 
-> 框架文档：[仓库总目录](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/README.md) ｜ [改造蓝图](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/00-blueprint.md) ｜ [底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ [中文进阶课总目录（飞书）](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m)
+> 框架文档：[仓库总目录](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/README.md) ｜ [改造蓝图](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/00-blueprint.md) ｜ [底稿总索引](https://github.com/kwchg0901/cs329z-engineering-ai-agents/blob/main/docs/course/01-page-index.md) ｜ [中文进阶课总目录（飞书）](https://my.feishu.cn/docx/KLGZdrQRboNixxxoSZ8c3p5fn2m)
 
 ## 一、课程定位
 
@@ -24,10 +24,12 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 
 | 角色 | 姓名 |
 | --- | --- |
-| Instructor | Diyi Yang, Michael Ryan, John Yang |
-| TA | Owen Queen, Anusheh Chaudry, Shreyas Sharma, Houjun Liu |
+| Instructor | [Diyi Yang](https://cs.stanford.edu/~diyiy/)、[Michael Ryan](https://michryan.com/)、[John Yang](https://john-b-yang.github.io/) |
+| TA | Owen Queen、Anusheh Chaudry、Shreyas Sharma、Houjun Liu |
 
-课程作业、答疑与后勤信息见官网 Logistics 页，课程日期可在 Google Calendar 订阅。
+课程作业、答疑与后勤信息见官网 [Logistics 页](https://cs329z.stanford.edu/logistics.html)，课程日期可在 Google Calendar 订阅。
+
+**先修要求**：CS224N / CS224U / CS224V / CS336 或同等水平的 NLP 背景；实操以 Python 编程、调用过 LLM API、能读懂英文技术文档为前提。课程重心在 agent 系统的工程取舍，模型内部机制按构建者视角讲，不要求读者具备预训练或推理引擎开发经验。
 
 ## 三、课程地图
 
@@ -86,7 +88,27 @@ CS329Z 讨论的是 AI 应用构建方式的一次结构性变化：从单体大
 | Finals | Final System Demo (Demo Day) | Wed Dec 9 | 3:30–6:30 p.m. |
 | Finals | Final Report Due | Fri Dec 11 | 11:59 p.m. |
 
-两项作业的初始代码仓库：[HW1 harness](https://github.com/cs329z/assignment1-harness) ｜ [HW2 harness](https://github.com/cs329z/assignment2-harness)。
+### 作业与考核
+
+**HW1: Build an Agentic Harness**（W3–6，[assignment1-harness](https://github.com/cs329z/assignment1-harness)，Michael Ryan 设计）：不用任何 agent 框架，只给 chat-completion 调用接口和自己写的代码；从真实企业邮件档案的检索、推理流水线起步，逐步长成带工具、终端、跨会话记忆与人机审批的完整 agent harness。
+
+**HW2: Evaluate an Agent**（W6–9，[assignment2-evals](https://github.com/cs329z/assignment2-evals)，John Yang 设计）：给定一个预构建的 agent，设计一套评测套件——代码评分器、至少一个 LLM-as-judge 评测、按四元组（请求 / 环境 / 停止条件 / 评分器）构造的基准任务，以及错误分析。
+
+**考核占比**（官网 Logistics Grading）：
+
+| 板块 | 占比 | 明细 |
+| --- | --- | --- |
+| 期末项目 | 40% | Proposal 5% ｜ 中期报告 5% ｜ 中期 Demo 5% ｜ 最终提交 15% ｜ 最终系统 Demo 10% |
+| 作业 | 15% | HW1 7.5% ｜ HW2 7.5% |
+| 作业测验 | 15% | Quiz 1（HW1 后）7.5% ｜ Quiz 2（HW2 后）7.5%，各 10 分钟闭卷问答，当面追问架构取舍与代码细节 |
+| 论文视频 | 10% | 10–15 分钟自选 agent 论文精讲 |
+| 同行评审 | 20% | 论文视频互评、中期 Demo 互评、HW2 评测互评、期末系统 Demo 互评，各 5% |
+
+**AI 使用政策**：可以用生成式 AI 辅助解释概念、调试代码、批判设计；作业与项目允许 AI 生成代码，但必须能验证并解释全部代码，这一点由口试核验；项目报告不允许 AI 代写；作业测验为个人闭卷；禁止抄袭他人或网上现成解答。
+
+**实操前置**：两份作业都需自备 API Key（写入本地 `.env`，不入库）；HW2 依赖 Docker 与 uv；Apple Silicon 芯片跑 SWE-bench 镜像前需先设置 `export DOCKER_DEFAULT_PLATFORM=linux/amd64`。
+
+HW2 学生提交并脱敏的评测任务已开源在 [hw2-submissions](https://github.com/cs329z/hw2-submissions)（104 道，含环境、评分脚本、参考解与运行轨迹），可作为排查线上 agent 失败轨迹的参考。
 
 ## 六、每周文档索引
 
